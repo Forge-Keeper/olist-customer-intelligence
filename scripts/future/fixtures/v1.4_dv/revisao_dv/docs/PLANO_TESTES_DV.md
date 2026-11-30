@@ -1,0 +1,13 @@
+# Plano de testes integrados — DV v1.5
+
+## Escopo
+217 casos, 237 etapas, quatro ações e tipos convencionais 1, 5 e 6. 21 rodadas integradas e 6 trilhas de ensaio isolado. Não há execução em outro ambiente.
+
+## Massa
+Preservar integralmente os cadastros PF, PJ e responsabilidade. A evidência contém 100 PF, 99 PJ distintas (ID 100 ausente) e 70 operações (40 PF e 30 PJ); não completar identidade ausente por inferência. Preparar somente QSA, grupos ativos e componentes ativos. Cada rodada contém massas auxiliares completas para seus casos integrados, por IDs. Para cada caso, as identidades de suporte e solicitadas são reservadas de forma disjunta em relação aos outros casos da rodada. Os documentos são resolvidos do cadastro fixo no ambiente autorizado. Para exclusão de composição, BAIXADA/INAPTA são equivalentes quanto ao predicado recuperado; os testes específicos de situação mantêm o literal. Natureza não permitida pode usar Associação Privada. Não alterar dados fixos para fabricar condições. A trilha isolada preserva casos que demandam estado não disponível, duplicatas, reuso ou injeções; não registra solicitações no Backend.
+
+## Procedimento
+Conferir disponibilidade dos documentos antes de cada rodada e cada envio, inclusive consumo histórico. Só iniciar nova rodada se os documentos reservados estiverem liberados oficialmente. Preparar três massas auxiliares no ambiente autorizado, validar chaves, integridade e condições dos cadastros fixos, confirmar roteamento DV, manter ordem de passos sequenciais e estado intermediário; aplicar somente QSA intermediário necessário ao passo. Registrar número de solicitação, resultado por componente, decisão agregada, efeitos e evidências. Não repetir pedido; reprocessamento usa a mesma solicitação. Não restaurar estado entre passos de sequência.
+
+## Critérios de aceite
+Nenhuma colisão de CPF/CNPJ entre pedidos de uma rodada, nenhuma alteração nos três dados fixos; ausência de registros fora do destino autorizado. O filtro recuperado para responsabilidade utiliza filial 1 enquanto a massa utiliza filial 0: confirmar o filtro vigente e o valor derivado antes de homologar exclusões relacionadas à responsabilidade. A geração de código de novo grupo e o fluxo de saída devem estar comprovadamente restritos a DV. Oráculos derivados/hipóteses devem ser revisados, incluindo valores nulos, agregação, deduplicação, composição e efeitos de eventos. Testes isolados exigem execução em estrutura de teste separada, sem alterar os cadastros fixos nem submeter repetidamente documentos. Sem evidência de execução, NOT_RUN; candidato não equivale a aprovação. Não flexibilizar nenhum bloqueio para cumprir cobertura.

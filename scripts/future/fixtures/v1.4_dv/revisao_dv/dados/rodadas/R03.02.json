@@ -1,0 +1,507 @@
+{
+  "versao": "1.5",
+  "rodada": "R03.02",
+  "ambiente": "DV",
+  "fase": 3,
+  "objetivo": "Inclusão",
+  "rota": "E2E_DV",
+  "estado": "PLANEJADO_NAO_EXECUTADO",
+  "casos": [
+    {
+      "cenario": "I02",
+      "descricao": "PF majoritária 50% na PJ de referência",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 1,
+      "identidades_reservadas": [
+        74,
+        76,
+        101,
+        103,
+        107
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 103,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 74,
+          "tipo": "PJ"
+        },
+        {
+          "id": 76,
+          "tipo": "PJ"
+        },
+        {
+          "id": 107,
+          "tipo": "PF"
+        },
+        {
+          "id": 101,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [
+        "QSA auxiliar de referência criado para titular sem quadro recuperado"
+      ],
+      "impedimentos": [],
+      "gates": [],
+      "passos": [
+        {
+          "etapa": "E2E-I02-01",
+          "passo": 1,
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo": 920040,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            103
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "valida_socio_major",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 103,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              74,
+              76,
+              107
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 74,
+                "socios": [
+                  {
+                    "id": 107,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 103,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "IX02",
+      "descricao": "PF  de referência% em PJ de referência; isolando participação",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 2,
+      "identidades_reservadas": [
+        62,
+        64,
+        105,
+        109,
+        111
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 111,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 64,
+          "tipo": "PJ"
+        },
+        {
+          "id": 62,
+          "tipo": "PJ"
+        },
+        {
+          "id": 105,
+          "tipo": "PF"
+        },
+        {
+          "id": 109,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [
+        "QSA auxiliar de referência criado para titular sem quadro recuperado"
+      ],
+      "impedimentos": [],
+      "gates": [],
+      "passos": [
+        {
+          "etapa": "E2E-IX02-01",
+          "passo": 1,
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo": 920041,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            111
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "valida_socio_major",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 111,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              64,
+              62,
+              105
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 64,
+                "socios": [
+                  {
+                    "id": 105,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 111,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "I04",
+      "descricao": "PF majoritária 50% em Isolado; manter tipo 5?",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 3,
+      "identidades_reservadas": [
+        98,
+        121,
+        297
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 297,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 98,
+          "tipo": "PJ"
+        },
+        {
+          "id": 121,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-I04-01",
+          "passo": 1,
+          "acao": 2,
+          "tipo_grupo": 5,
+          "grupo": 920042,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            297
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "valida_socio_major",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 297,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              98,
+              121
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 98,
+                "socios": [
+                  {
+                    "id": 121,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 297,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "I16",
+      "descricao": "PF participa com 40% na PJ de referência",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 4,
+      "identidades_reservadas": [
+        66,
+        113,
+        115
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 115,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 66,
+          "tipo": "PJ"
+        },
+        {
+          "id": 113,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [],
+      "passos": [
+        {
+          "etapa": "E2E-I16-01",
+          "passo": 1,
+          "acao": 2,
+          "tipo_grupo": 5,
+          "grupo": 920043,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            115
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_socio_major",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 115,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              66,
+              113
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 66,
+                "socios": [
+                  {
+                    "id": 113,
+                    "percentual": "60.00"
+                  },
+                  {
+                    "id": 115,
+                    "percentual": "40.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    }
+  ],
+  "quantidade_casos": 4,
+  "quantidade_etapas": 4,
+  "quantidade_documentos_submissao": 4,
+  "identidades_reservadas": [
+    62,
+    64,
+    66,
+    74,
+    76,
+    98,
+    101,
+    103,
+    105,
+    107,
+    109,
+    111,
+    113,
+    115,
+    121,
+    297
+  ],
+  "massa_auxiliar": {
+    "grupos": [
+      {
+        "id": 920040,
+        "tipo": 1,
+        "nome": "GE TESTE 920040"
+      },
+      {
+        "id": 920041,
+        "tipo": 1,
+        "nome": "GE TESTE 920041"
+      },
+      {
+        "id": 920042,
+        "tipo": 5,
+        "nome": "GE TESTE 920042"
+      },
+      {
+        "id": 920043,
+        "tipo": 5,
+        "nome": "GE TESTE 920043"
+      }
+    ],
+    "componentes": [
+      {
+        "grupo": 920040,
+        "id": 74
+      },
+      {
+        "grupo": 920040,
+        "id": 76
+      },
+      {
+        "grupo": 920040,
+        "id": 107
+      },
+      {
+        "grupo": 920041,
+        "id": 64
+      },
+      {
+        "grupo": 920041,
+        "id": 62
+      },
+      {
+        "grupo": 920041,
+        "id": 105
+      },
+      {
+        "grupo": 920042,
+        "id": 98
+      },
+      {
+        "grupo": 920042,
+        "id": 121
+      },
+      {
+        "grupo": 920043,
+        "id": 66
+      },
+      {
+        "grupo": 920043,
+        "id": 113
+      }
+    ],
+    "qsa": [
+      {
+        "titular": 74,
+        "socio": 107,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 74,
+        "socio": 103,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 76,
+        "socio": 101,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 64,
+        "socio": 105,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 64,
+        "socio": 111,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 62,
+        "socio": 109,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 98,
+        "socio": 121,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 98,
+        "socio": 297,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 66,
+        "socio": 113,
+        "percentual": "60.00"
+      },
+      {
+        "titular": 66,
+        "socio": 115,
+        "percentual": "40.00"
+      }
+    ]
+  },
+  "politica": "Somente os três conjuntos auxiliares podem ser preparados. Dados fixos são somente leitura. Não há repetição de documento entre solicitações distintas da mesma rodada integrada; trilha isolada não cria solicitações no Backend."
+}

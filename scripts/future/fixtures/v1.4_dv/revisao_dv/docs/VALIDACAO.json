@@ -1,0 +1,25 @@
+{
+  "versao": "1.5",
+  "ambiente": "DV",
+  "casos": 217,
+  "etapas": 237,
+  "rodadas_integradas": 21,
+  "rodadas_tecnicas": 6,
+  "casos_integrados": 174,
+  "etapas_integradas": 181,
+  "casos_tecnicos": 43,
+  "etapas_tecnicas": 56,
+  "pf_fixos": 100,
+  "pj_confirmadas": 99,
+  "pj_ausente": 100,
+  "responsabilidade_referencia": 70,
+  "colisoes_submissao": 0,
+  "resultado": "PASS_ESTRUTURAL",
+  "execucao_funcional": "NOT_RUN",
+  "avisos": [
+    "Disponibilidade e liberação de documentos entre rodadas exigem confirmação",
+    "Nenhuma alteração dos três dados fixos; responsabilidade depende de conciliação do filtro de filial",
+    "Oráculos e efeitos não homologados; situações de ausência, duplicatas e reuso usam ensaios isolados",
+    "A trilha técnica contém modelos de ensaio, não solicitações para registro no Backend"
+  ]
+}

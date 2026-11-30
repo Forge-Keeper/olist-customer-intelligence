@@ -1,0 +1,5584 @@
+{
+  "versao": "1.5",
+  "rodada": "R02.01",
+  "ambiente": "DV",
+  "fase": 2,
+  "objetivo": "Formalização",
+  "rota": "E2E_DV",
+  "estado": "PLANEJADO_NAO_EXECUTADO",
+  "casos": [
+    {
+      "cenario": "FX05",
+      "descricao": "Natureza jurídica não permitida",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 1,
+      "identidades_reservadas": [
+        72,
+        101
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 72,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": false
+        },
+        {
+          "id": 101,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [
+        "Natureza não permitida: utilizar Associação Privada existente, sem mudar natureza cadastral"
+      ],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-FX05-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            72,
+            101
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_cnpj_natureza_jurid",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 72,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 101,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 72,
+                "socios": [
+                  {
+                    "id": 101,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 72,
+                "campo": "rnatur_jurid",
+                "valor": "Organização Religiosa"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "FX10",
+      "descricao": "Propagação: uma PJ irregular recusa toda solicitação",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 2,
+      "identidades_reservadas": [
+        103,
+        112,
+        116
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 112,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 116,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "INAPTA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 103,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [
+        "Propagação de recusa: PJ INAPTA em vez de indicador 0; ramo indicador 0 coberto em ensaio isolado"
+      ],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-FX10-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            112,
+            116,
+            103
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_status_componente_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 112,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 116,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 103,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 112,
+                "socios": [
+                  {
+                    "id": 103,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 116,
+                "socios": [
+                  {
+                    "id": 103,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 116,
+                "campo": "rsit_docto_recta",
+                "valor": "INAPTA"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "FX03",
+      "descricao": "CNPJ inativo",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 3,
+      "identidades_reservadas": [
+        105,
+        150
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 150,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "INAPTA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 105,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-FX03-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            150,
+            105
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_cnpj_ativo_receita",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 150,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 105,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 150,
+                "socios": [
+                  {
+                    "id": 105,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 150,
+                "campo": "rsit_docto_recta",
+                "valor": "INAPTA"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "FX08",
+      "descricao": "CPF com indicador inválido",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 4,
+      "identidades_reservadas": [
+        62,
+        281
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 62,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 281,
+          "tipo": "PF",
+          "valid": 0
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-FX08-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            62,
+            281
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_cpf_ativo_receita",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 62,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 281,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 62,
+                "socios": [
+                  {
+                    "id": 281,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 281,
+                "campo": "cindcd_cpf_valid",
+                "valor": "0"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "FX11",
+      "descricao": "Duas solicitações de Formalização independentes devem produzir códigos distintos",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 5,
+      "identidades_reservadas": [
+        64,
+        66,
+        68,
+        107,
+        109,
+        111,
+        113,
+        120
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 68,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 66,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 111,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 120,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 109,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 64,
+          "tipo": "PJ"
+        },
+        {
+          "id": 107,
+          "tipo": "PF"
+        },
+        {
+          "id": 113,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar",
+        "Confirmar geração de código no ambiente DV",
+        "Preservar estado efetivo e resolver grupo dinâmico entre passos"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-FX11-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            68,
+            66,
+            111
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "gera_codigo_grupo_formalizacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 68,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 66,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 111,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 68,
+                "socios": [
+                  {
+                    "id": 111,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 66,
+                "socios": [
+                  {
+                    "id": 111,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        },
+        {
+          "etapa": "E2E-FX11-02",
+          "passo": 2,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            120,
+            109
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "gera_codigo_grupo_formalizacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 120,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 109,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 120,
+                "socios": [
+                  {
+                    "id": 109,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": {
+            "preservar_estado": true,
+            "qsa_substituir": [
+              {
+                "titular": 120,
+                "socios": [
+                  {
+                    "id": 109,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "resolver_ge_dinamico": false
+          },
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F16",
+      "descricao": "Uma ou mais PFs são minoritárias; composição também inválida",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 6,
+      "identidades_reservadas": [
+        70,
+        76,
+        80,
+        115,
+        117,
+        285
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 80,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 76,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 70,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 117,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 115,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 285,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F16-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            80,
+            76,
+            70,
+            117,
+            115,
+            285
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 80,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 76,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 70,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 117,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 115,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 285,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 80,
+                "socios": [
+                  {
+                    "id": 117,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 115,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 285,
+                    "percentual": "25.00"
+                  }
+                ]
+              },
+              {
+                "titular": 76,
+                "socios": [
+                  {
+                    "id": 117,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 115,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 285,
+                    "percentual": "25.00"
+                  }
+                ]
+              },
+              {
+                "titular": 70,
+                "socios": [
+                  {
+                    "id": 117,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 115,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 285,
+                    "percentual": "25.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F32",
+      "descricao": "Uma ou mais PFs são minoritárias; composição também inválida",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 7,
+      "identidades_reservadas": [
+        82,
+        86,
+        88,
+        119,
+        121,
+        123
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 88,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 86,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 82,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 123,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 121,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 119,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F32-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            88,
+            86,
+            82,
+            123,
+            121,
+            119
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 88,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 86,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 82,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 123,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 121,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 119,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 88,
+                "socios": [
+                  {
+                    "id": 123,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 121,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 119,
+                    "percentual": "25.00"
+                  }
+                ]
+              },
+              {
+                "titular": 86,
+                "socios": [
+                  {
+                    "id": 123,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 121,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 119,
+                    "percentual": "25.00"
+                  }
+                ]
+              },
+              {
+                "titular": 82,
+                "socios": [
+                  {
+                    "id": 123,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 121,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 119,
+                    "percentual": "25.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F48",
+      "descricao": "Uma ou mais PFs são minoritárias; composição também inválida",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 8,
+      "identidades_reservadas": [
+        92,
+        94,
+        96,
+        125,
+        127,
+        129
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 96,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 94,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 92,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 129,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 127,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 125,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F48-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            96,
+            94,
+            92,
+            129,
+            127,
+            125
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 96,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 94,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 92,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 129,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 127,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 125,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 96,
+                "socios": [
+                  {
+                    "id": 129,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 127,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 125,
+                    "percentual": "25.00"
+                  }
+                ]
+              },
+              {
+                "titular": 94,
+                "socios": [
+                  {
+                    "id": 129,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 127,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 125,
+                    "percentual": "25.00"
+                  }
+                ]
+              },
+              {
+                "titular": 92,
+                "socios": [
+                  {
+                    "id": 129,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 127,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 125,
+                    "percentual": "25.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F12",
+      "descricao": "Uma ou mais PFs são minoritárias; composição também inválida",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 9,
+      "identidades_reservadas": [
+        98,
+        102,
+        131,
+        133,
+        135
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 102,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 98,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 135,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 133,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 131,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F12-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            102,
+            98,
+            135,
+            133,
+            131
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 102,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 98,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 135,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 133,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 131,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 102,
+                "socios": [
+                  {
+                    "id": 135,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 133,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 131,
+                    "percentual": "25.00"
+                  }
+                ]
+              },
+              {
+                "titular": 98,
+                "socios": [
+                  {
+                    "id": 135,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 133,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 131,
+                    "percentual": "25.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F13",
+      "descricao": "valida_composicao_formalizacao",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 10,
+      "identidades_reservadas": [
+        104,
+        106,
+        108,
+        114,
+        137
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 114,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 108,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 106,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 104,
+          "tipo": "PJ"
+        },
+        {
+          "id": 137,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F13-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            114,
+            108,
+            106
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 114,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 108,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 106,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 114,
+                "socios": [
+                  {
+                    "id": 104,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 108,
+                "socios": [
+                  {
+                    "id": 104,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 106,
+                "socios": [
+                  {
+                    "id": 104,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F15",
+      "descricao": "valida_composicao_formalizacao",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 11,
+      "identidades_reservadas": [
+        122,
+        124,
+        126,
+        139,
+        141
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 126,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 124,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 122,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 141,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 139,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F15-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            126,
+            124,
+            122,
+            141,
+            139
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 126,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 124,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 122,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 141,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 139,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 126,
+                "socios": [
+                  {
+                    "id": 141,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 139,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 124,
+                "socios": [
+                  {
+                    "id": 141,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 139,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 122,
+                "socios": [
+                  {
+                    "id": 141,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 139,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F28",
+      "descricao": "Uma ou mais PFs são minoritárias; composição também inválida",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 12,
+      "identidades_reservadas": [
+        128,
+        130,
+        143,
+        145,
+        147
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 130,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 128,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 147,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 145,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 143,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F28-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            130,
+            128,
+            147,
+            145,
+            143
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 130,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 128,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 147,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 145,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 143,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 130,
+                "socios": [
+                  {
+                    "id": 147,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 145,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 143,
+                    "percentual": "25.00"
+                  }
+                ]
+              },
+              {
+                "titular": 128,
+                "socios": [
+                  {
+                    "id": 147,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 145,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 143,
+                    "percentual": "25.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F29",
+      "descricao": "valida_composicao_formalizacao",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 13,
+      "identidades_reservadas": [
+        132,
+        134,
+        138,
+        140,
+        149
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 140,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 138,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 134,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 132,
+          "tipo": "PJ"
+        },
+        {
+          "id": 149,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F29-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            140,
+            138,
+            134
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 140,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 138,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 134,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 140,
+                "socios": [
+                  {
+                    "id": 132,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 138,
+                "socios": [
+                  {
+                    "id": 132,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 134,
+                "socios": [
+                  {
+                    "id": 132,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F31",
+      "descricao": "valida_composicao_formalizacao",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 14,
+      "identidades_reservadas": [
+        142,
+        144,
+        148,
+        151,
+        153
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 148,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 144,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 142,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 153,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 151,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F31-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            148,
+            144,
+            142,
+            153,
+            151
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 148,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 144,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 142,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 153,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 151,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 148,
+                "socios": [
+                  {
+                    "id": 153,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 151,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 144,
+                "socios": [
+                  {
+                    "id": 153,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 151,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 142,
+                "socios": [
+                  {
+                    "id": 153,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 151,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F44",
+      "descricao": "Uma ou mais PFs são minoritárias; composição também inválida",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 15,
+      "identidades_reservadas": [
+        152,
+        154,
+        155,
+        157,
+        159
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 154,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 152,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 159,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 157,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 155,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F44-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            154,
+            152,
+            159,
+            157,
+            155
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 154,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 152,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 159,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 157,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 155,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 154,
+                "socios": [
+                  {
+                    "id": 159,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 157,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 155,
+                    "percentual": "25.00"
+                  }
+                ]
+              },
+              {
+                "titular": 152,
+                "socios": [
+                  {
+                    "id": 159,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 157,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 155,
+                    "percentual": "25.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F45",
+      "descricao": "Não há ramo de aprovação tipo 6 no código recuperado",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 16,
+      "identidades_reservadas": [
+        156,
+        160,
+        161,
+        162,
+        164
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 164,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 162,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 160,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 156,
+          "tipo": "PJ"
+        },
+        {
+          "id": 161,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F45-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            164,
+            162,
+            160
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 164,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 162,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 160,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 164,
+                "socios": [
+                  {
+                    "id": 156,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 162,
+                "socios": [
+                  {
+                    "id": 156,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 160,
+                "socios": [
+                  {
+                    "id": 156,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F47",
+      "descricao": "Não há ramo de aprovação tipo 6 no código recuperado",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 17,
+      "identidades_reservadas": [
+        163,
+        165,
+        166,
+        170,
+        172
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 172,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 170,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 166,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 165,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 163,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F47-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            172,
+            170,
+            166,
+            165,
+            163
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 172,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 170,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 166,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 165,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 163,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 172,
+                "socios": [
+                  {
+                    "id": 165,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 163,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 170,
+                "socios": [
+                  {
+                    "id": 165,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 163,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 166,
+                "socios": [
+                  {
+                    "id": 165,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 163,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "FX01",
+      "descricao": "PJ já em GE ativo (910106)",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 18,
+      "identidades_reservadas": [
+        167,
+        169,
+        174,
+        176,
+        178
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 178,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 169,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 174,
+          "tipo": "PJ"
+        },
+        {
+          "id": 167,
+          "tipo": "PF"
+        },
+        {
+          "id": 176,
+          "tipo": "PJ"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-FX01-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            178,
+            169
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_cnpj_em_outro_grupo",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 178,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 169,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 178,
+                "socios": [
+                  {
+                    "id": 169,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "B26",
+      "descricao": "Formalização com três PFs",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 19,
+      "identidades_reservadas": [
+        171,
+        173,
+        175,
+        182
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 182,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 175,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 173,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 171,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [
+        "Tipo definido para cenário de composição negativa: 5"
+      ],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-B26-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            182,
+            175,
+            173,
+            171
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 182,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 175,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 173,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 171,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 182,
+                "socios": [
+                  {
+                    "id": 175,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 173,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 171,
+                    "percentual": "25.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F08",
+      "descricao": "Uma ou mais PFs são minoritárias; composição também inválida",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 20,
+      "identidades_reservadas": [
+        177,
+        179,
+        181,
+        184
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 184,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 181,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 179,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 177,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F08-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            184,
+            181,
+            179,
+            177
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 184,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 181,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 179,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 177,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 184,
+                "socios": [
+                  {
+                    "id": 181,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 179,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 177,
+                    "percentual": "25.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F09",
+      "descricao": "valida_composicao_formalizacao",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 21,
+      "identidades_reservadas": [
+        183,
+        186,
+        190,
+        192
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 192,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 190,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 186,
+          "tipo": "PJ"
+        },
+        {
+          "id": 183,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F09-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            192,
+            190
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 192,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 190,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 192,
+                "socios": [
+                  {
+                    "id": 186,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 190,
+                "socios": [
+                  {
+                    "id": 186,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F11",
+      "descricao": "valida_composicao_formalizacao",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 22,
+      "identidades_reservadas": [
+        185,
+        187,
+        194,
+        196
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 196,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 194,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 187,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 185,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F11-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            196,
+            194,
+            187,
+            185
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 196,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 194,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 187,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 185,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 196,
+                "socios": [
+                  {
+                    "id": 187,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 185,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 194,
+                "socios": [
+                  {
+                    "id": 187,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 185,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F14",
+      "descricao": "valida_composicao_formalizacao",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 23,
+      "identidades_reservadas": [
+        189,
+        198,
+        200,
+        202
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 202,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 200,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 198,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 189,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F14-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            202,
+            200,
+            198,
+            189
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 202,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 200,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 198,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 189,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 202,
+                "socios": [
+                  {
+                    "id": 189,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 200,
+                "socios": [
+                  {
+                    "id": 189,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 198,
+                "socios": [
+                  {
+                    "id": 189,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F24",
+      "descricao": "Uma ou mais PFs são minoritárias; composição também inválida",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 24,
+      "identidades_reservadas": [
+        191,
+        193,
+        195,
+        204
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 204,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 195,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 193,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 191,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F24-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            204,
+            195,
+            193,
+            191
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 204,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 195,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 193,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 191,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 204,
+                "socios": [
+                  {
+                    "id": 195,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 193,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 191,
+                    "percentual": "25.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F25",
+      "descricao": "valida_composicao_formalizacao",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 25,
+      "identidades_reservadas": [
+        197,
+        208,
+        210,
+        212
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 212,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 210,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 208,
+          "tipo": "PJ"
+        },
+        {
+          "id": 197,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F25-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            212,
+            210
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 212,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 210,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 212,
+                "socios": [
+                  {
+                    "id": 208,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 210,
+                "socios": [
+                  {
+                    "id": 208,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F27",
+      "descricao": "valida_composicao_formalizacao",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 26,
+      "identidades_reservadas": [
+        199,
+        201,
+        214,
+        218
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 218,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 214,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 201,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 199,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F27-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            218,
+            214,
+            201,
+            199
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 218,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 214,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 201,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 199,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 218,
+                "socios": [
+                  {
+                    "id": 201,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 199,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 214,
+                "socios": [
+                  {
+                    "id": 201,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 199,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F30",
+      "descricao": "valida_composicao_formalizacao",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 27,
+      "identidades_reservadas": [
+        203,
+        220,
+        222,
+        224
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 224,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 222,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 220,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 203,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F30-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            224,
+            222,
+            220,
+            203
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 224,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 222,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 220,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 203,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 224,
+                "socios": [
+                  {
+                    "id": 203,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 222,
+                "socios": [
+                  {
+                    "id": 203,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 220,
+                "socios": [
+                  {
+                    "id": 203,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F40",
+      "descricao": "Uma ou mais PFs são minoritárias; composição também inválida",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 28,
+      "identidades_reservadas": [
+        205,
+        207,
+        209,
+        230
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 230,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 209,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 207,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 205,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F40-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            230,
+            209,
+            207,
+            205
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 230,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 209,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 207,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 205,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 230,
+                "socios": [
+                  {
+                    "id": 209,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 207,
+                    "percentual": "25.00"
+                  },
+                  {
+                    "id": 205,
+                    "percentual": "25.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F41",
+      "descricao": "Não há ramo de aprovação tipo 6 no código recuperado",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 29,
+      "identidades_reservadas": [
+        211,
+        232,
+        234,
+        236
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 236,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 234,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 232,
+          "tipo": "PJ"
+        },
+        {
+          "id": 211,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F41-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            236,
+            234
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 236,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 234,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 236,
+                "socios": [
+                  {
+                    "id": 232,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 234,
+                "socios": [
+                  {
+                    "id": 232,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F43",
+      "descricao": "Não há ramo de aprovação tipo 6 no código recuperado",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 30,
+      "identidades_reservadas": [
+        213,
+        217,
+        238,
+        242
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 242,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 238,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 217,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 213,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F43-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            242,
+            238,
+            217,
+            213
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 242,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 238,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 217,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 213,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 242,
+                "socios": [
+                  {
+                    "id": 217,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 213,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 238,
+                "socios": [
+                  {
+                    "id": 217,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 213,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F46",
+      "descricao": "Não há ramo de aprovação tipo 6 no código recuperado",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 31,
+      "identidades_reservadas": [
+        219,
+        244,
+        246,
+        248
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 248,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 246,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 244,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 219,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F46-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            248,
+            246,
+            244,
+            219
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 248,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 246,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 244,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 219,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 248,
+                "socios": [
+                  {
+                    "id": 219,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 246,
+                "socios": [
+                  {
+                    "id": 219,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 244,
+                "socios": [
+                  {
+                    "id": 219,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "FX07",
+      "descricao": "PF já ativa em GE de referência",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 32,
+      "identidades_reservadas": [
+        90,
+        221,
+        250,
+        252
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 252,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 221,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 90,
+          "tipo": "PJ"
+        },
+        {
+          "id": 250,
+          "tipo": "PJ"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-FX07-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            252,
+            221
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_cpf_em_outro_grupo",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 252,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 221,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 252,
+                "socios": [
+                  {
+                    "id": 221,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F04",
+      "descricao": "Uma ou mais PFs são minoritárias; composição também inválida",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 33,
+      "identidades_reservadas": [
+        223,
+        225,
+        229
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 229,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 225,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 223,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F04-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            229,
+            225,
+            223
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 229,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 225,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 223,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F20",
+      "descricao": "Uma ou mais PFs são minoritárias; composição também inválida",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 34,
+      "identidades_reservadas": [
+        231,
+        233,
+        235
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 235,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 233,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 231,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F20-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            235,
+            233,
+            231
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 235,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 233,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 231,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F36",
+      "descricao": "Uma ou mais PFs são minoritárias; composição também inválida",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 35,
+      "identidades_reservadas": [
+        237,
+        239,
+        241
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 241,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 239,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 237,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F36-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            241,
+            239,
+            237
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 241,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 239,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 237,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F03",
+      "descricao": "valida_composicao_formalizacao",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 36,
+      "identidades_reservadas": [
+        243,
+        245
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 245,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 243,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F03-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            245,
+            243
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 245,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 243,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F19",
+      "descricao": "valida_composicao_formalizacao",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 37,
+      "identidades_reservadas": [
+        247,
+        249
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 249,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 247,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F19-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            249,
+            247
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 249,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 247,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F35",
+      "descricao": "Não há ramo de aprovação tipo 6 no código recuperado",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 38,
+      "identidades_reservadas": [
+        251,
+        253
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 253,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 251,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F35-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            253,
+            251
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 253,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 251,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "B24",
+      "descricao": "Formalização sem PJ",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 39,
+      "identidades_reservadas": [
+        255
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 255,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [
+        "Tipo definido para cenário de composição negativa: 1"
+      ],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-B24-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            255
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 255,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F02",
+      "descricao": "valida_composicao_formalizacao",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 40,
+      "identidades_reservadas": [
+        257
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 257,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F02-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            257
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 257,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F18",
+      "descricao": "valida_composicao_formalizacao",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 41,
+      "identidades_reservadas": [
+        259
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 259,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F18-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            259
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 259,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "F34",
+      "descricao": "Não há ramo de aprovação tipo 6 no código recuperado",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 42,
+      "identidades_reservadas": [
+        261
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 261,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F34-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            261
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 261,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    }
+  ],
+  "quantidade_casos": 42,
+  "quantidade_etapas": 43,
+  "quantidade_documentos_submissao": 140,
+  "identidades_reservadas": [
+    62,
+    64,
+    66,
+    68,
+    70,
+    72,
+    76,
+    80,
+    82,
+    86,
+    88,
+    90,
+    92,
+    94,
+    96,
+    98,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    255,
+    257,
+    259,
+    261,
+    281,
+    285
+  ],
+  "massa_auxiliar": {
+    "grupos": [
+      {
+        "id": 920008,
+        "tipo": 1,
+        "nome": "GE TESTE 920008"
+      },
+      {
+        "id": 920009,
+        "tipo": 5,
+        "nome": "GE TESTE 920009"
+      }
+    ],
+    "componentes": [
+      {
+        "grupo": 920008,
+        "id": 178
+      },
+      {
+        "grupo": 920008,
+        "id": 174
+      },
+      {
+        "grupo": 920008,
+        "id": 167
+      },
+      {
+        "grupo": 920009,
+        "id": 90
+      },
+      {
+        "grupo": 920009,
+        "id": 221
+      }
+    ],
+    "qsa": [
+      {
+        "titular": 72,
+        "socio": 101,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 112,
+        "socio": 103,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 116,
+        "socio": 103,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 150,
+        "socio": 105,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 62,
+        "socio": 281,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 68,
+        "socio": 111,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 66,
+        "socio": 111,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 120,
+        "socio": 64,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 120,
+        "socio": 107,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 120,
+        "socio": 113,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 80,
+        "socio": 117,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 80,
+        "socio": 115,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 80,
+        "socio": 285,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 76,
+        "socio": 117,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 76,
+        "socio": 115,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 76,
+        "socio": 285,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 70,
+        "socio": 117,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 70,
+        "socio": 115,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 70,
+        "socio": 285,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 88,
+        "socio": 123,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 88,
+        "socio": 121,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 88,
+        "socio": 119,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 86,
+        "socio": 123,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 86,
+        "socio": 121,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 86,
+        "socio": 119,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 82,
+        "socio": 123,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 82,
+        "socio": 121,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 82,
+        "socio": 119,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 96,
+        "socio": 129,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 96,
+        "socio": 127,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 96,
+        "socio": 125,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 94,
+        "socio": 129,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 94,
+        "socio": 127,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 94,
+        "socio": 125,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 92,
+        "socio": 129,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 92,
+        "socio": 127,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 92,
+        "socio": 125,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 102,
+        "socio": 135,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 102,
+        "socio": 133,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 102,
+        "socio": 131,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 98,
+        "socio": 135,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 98,
+        "socio": 133,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 98,
+        "socio": 131,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 114,
+        "socio": 104,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 108,
+        "socio": 104,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 106,
+        "socio": 104,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 104,
+        "socio": 137,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 126,
+        "socio": 141,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 126,
+        "socio": 139,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 124,
+        "socio": 141,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 124,
+        "socio": 139,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 122,
+        "socio": 141,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 122,
+        "socio": 139,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 130,
+        "socio": 147,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 130,
+        "socio": 145,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 130,
+        "socio": 143,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 128,
+        "socio": 147,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 128,
+        "socio": 145,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 128,
+        "socio": 143,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 140,
+        "socio": 132,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 138,
+        "socio": 132,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 134,
+        "socio": 132,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 132,
+        "socio": 149,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 148,
+        "socio": 153,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 148,
+        "socio": 151,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 144,
+        "socio": 153,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 144,
+        "socio": 151,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 142,
+        "socio": 153,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 142,
+        "socio": 151,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 154,
+        "socio": 159,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 154,
+        "socio": 157,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 154,
+        "socio": 155,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 152,
+        "socio": 159,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 152,
+        "socio": 157,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 152,
+        "socio": 155,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 164,
+        "socio": 156,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 162,
+        "socio": 156,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 160,
+        "socio": 156,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 156,
+        "socio": 161,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 172,
+        "socio": 165,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 172,
+        "socio": 163,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 170,
+        "socio": 165,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 170,
+        "socio": 163,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 166,
+        "socio": 165,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 166,
+        "socio": 163,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 178,
+        "socio": 169,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 174,
+        "socio": 176,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 182,
+        "socio": 175,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 182,
+        "socio": 173,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 182,
+        "socio": 171,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 184,
+        "socio": 181,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 184,
+        "socio": 179,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 184,
+        "socio": 177,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 192,
+        "socio": 186,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 190,
+        "socio": 186,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 186,
+        "socio": 183,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 196,
+        "socio": 187,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 196,
+        "socio": 185,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 194,
+        "socio": 187,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 194,
+        "socio": 185,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 202,
+        "socio": 189,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 200,
+        "socio": 189,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 198,
+        "socio": 189,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 204,
+        "socio": 195,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 204,
+        "socio": 193,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 204,
+        "socio": 191,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 212,
+        "socio": 208,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 210,
+        "socio": 208,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 208,
+        "socio": 197,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 218,
+        "socio": 201,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 218,
+        "socio": 199,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 214,
+        "socio": 201,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 214,
+        "socio": 199,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 224,
+        "socio": 203,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 222,
+        "socio": 203,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 220,
+        "socio": 203,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 230,
+        "socio": 209,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 230,
+        "socio": 207,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 230,
+        "socio": 205,
+        "percentual": "25.00"
+      },
+      {
+        "titular": 236,
+        "socio": 232,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 234,
+        "socio": 232,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 232,
+        "socio": 211,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 242,
+        "socio": 217,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 242,
+        "socio": 213,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 238,
+        "socio": 217,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 238,
+        "socio": 213,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 248,
+        "socio": 219,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 246,
+        "socio": 219,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 244,
+        "socio": 219,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 252,
+        "socio": 221,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 90,
+        "socio": 250,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 90,
+        "socio": 221,
+        "percentual": "50.00"
+      }
+    ]
+  },
+  "politica": "Somente os três conjuntos auxiliares podem ser preparados. Dados fixos são somente leitura. Não há repetição de documento entre solicitações distintas da mesma rodada integrada; trilha isolada não cria solicitações no Backend."
+}
