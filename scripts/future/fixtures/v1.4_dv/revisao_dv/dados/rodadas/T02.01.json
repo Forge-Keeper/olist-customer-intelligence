@@ -1,0 +1,582 @@
+{
+  "versao": "1.5",
+  "rodada": "T02.01",
+  "ambiente": "DV",
+  "fase": 2,
+  "objetivo": "Formalização — ensaio isolado",
+  "rota": "ENSAIO_ISOLADO_DV",
+  "estado": "PLANEJADO_NAO_EXECUTADO",
+  "casos": [
+    {
+      "cenario": "F01",
+      "descricao": "valida_composicao_formalizacao",
+      "rota": "ENSAIO_ISOLADO_DV",
+      "estado": "NAO_SUBMETER_BACKEND",
+      "lote": 1,
+      "identidades_reservadas": [],
+      "condicoes_dados_fixos": [],
+      "adaptacoes": [],
+      "impedimentos": [
+        "Pedido vazio: teste de barreira sem submissão ao fluxo normal"
+      ],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F01-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [],
+          "componentes_simulados": [],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Modelo de ensaio isolado; não criar pedido no Backend."
+        }
+      ],
+      "massa_auxiliar_simulada": {
+        "grupos": [],
+        "componentes": [],
+        "qsa": []
+      }
+    },
+    {
+      "cenario": "F17",
+      "descricao": "valida_composicao_formalizacao",
+      "rota": "ENSAIO_ISOLADO_DV",
+      "estado": "NAO_SUBMETER_BACKEND",
+      "lote": 2,
+      "identidades_reservadas": [],
+      "condicoes_dados_fixos": [],
+      "adaptacoes": [],
+      "impedimentos": [
+        "Pedido vazio: teste de barreira sem submissão ao fluxo normal"
+      ],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F17-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [],
+          "componentes_simulados": [],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Modelo de ensaio isolado; não criar pedido no Backend."
+        }
+      ],
+      "massa_auxiliar_simulada": {
+        "grupos": [],
+        "componentes": [],
+        "qsa": []
+      }
+    },
+    {
+      "cenario": "F33",
+      "descricao": "Não há ramo de aprovação tipo 6 no código recuperado",
+      "rota": "ENSAIO_ISOLADO_DV",
+      "estado": "NAO_SUBMETER_BACKEND",
+      "lote": 3,
+      "identidades_reservadas": [],
+      "condicoes_dados_fixos": [],
+      "adaptacoes": [],
+      "impedimentos": [
+        "Pedido vazio: teste de barreira sem submissão ao fluxo normal"
+      ],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F33-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [],
+          "componentes_simulados": [],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Modelo de ensaio isolado; não criar pedido no Backend."
+        }
+      ],
+      "massa_auxiliar_simulada": {
+        "grupos": [],
+        "componentes": [],
+        "qsa": []
+      }
+    },
+    {
+      "cenario": "FX02",
+      "descricao": "Indicador CNPJ inválido",
+      "rota": "ENSAIO_ISOLADO_DV",
+      "estado": "NAO_SUBMETER_BACKEND",
+      "lote": 4,
+      "identidades_reservadas": [
+        112,
+        281
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 112,
+          "tipo": "PJ",
+          "valid": 0,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 281,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [
+        "Perfil fixo inexistente: PJ {\"valid\":0,\"status\":\"ATIVA\",\"mat\":\"1\",\"natureAllowed\":true}"
+      ],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-FX02-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [],
+          "componentes_simulados": [
+            112,
+            281
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_cnpj_ativo_receita",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 112,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 281,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 112,
+                "socios": [
+                  {
+                    "id": 281,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 112,
+                "campo": "cindcd_cnpj_valid",
+                "valor": "0"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Modelo de ensaio isolado; não criar pedido no Backend."
+        }
+      ],
+      "massa_auxiliar_simulada": {
+        "grupos": [],
+        "componentes": [],
+        "qsa": [
+          {
+            "titular": 112,
+            "socio": 281,
+            "percentual": "100.00"
+          }
+        ]
+      }
+    },
+    {
+      "cenario": "FX04",
+      "descricao": "PJ filial",
+      "rota": "ENSAIO_ISOLADO_DV",
+      "estado": "NAO_SUBMETER_BACKEND",
+      "lote": 5,
+      "identidades_reservadas": [
+        62,
+        101
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 62,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "2",
+          "natureAllowed": true
+        },
+        {
+          "id": 101,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [
+        "Perfil fixo inexistente: PJ {\"valid\":1,\"status\":\"ATIVA\",\"mat\":\"2\",\"natureAllowed\":true}"
+      ],
+      "gates": [
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-FX04-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [],
+          "componentes_simulados": [
+            62,
+            101
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_cnpj_matriz",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 62,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 101,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 62,
+                "socios": [
+                  {
+                    "id": 101,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 62,
+                "campo": "rmtriz_flial_cnpj",
+                "valor": "2"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Modelo de ensaio isolado; não criar pedido no Backend."
+        }
+      ],
+      "massa_auxiliar_simulada": {
+        "grupos": [],
+        "componentes": [],
+        "qsa": [
+          {
+            "titular": 62,
+            "socio": 101,
+            "percentual": "100.00"
+          }
+        ]
+      }
+    },
+    {
+      "cenario": "FX12",
+      "descricao": "Flag de CPF nula e sem resultado explícito de null",
+      "rota": "ENSAIO_ISOLADO_DV",
+      "estado": "NAO_SUBMETER_BACKEND",
+      "lote": 6,
+      "identidades_reservadas": [
+        64,
+        103
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 64,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 103,
+          "tipo": "PF",
+          "valid": null
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [
+        "Perfil fixo inexistente: PF {\"valid\":null}"
+      ],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar",
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-FX12-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [],
+          "componentes_simulados": [
+            64,
+            103
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_cpf_ativo_receita",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "esperado_por_componente": [
+            {
+              "id": 64,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 103,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 64,
+                "socios": [
+                  {
+                    "id": 103,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 103,
+                "campo": "cindcd_cpf_valid",
+                "valor": "null"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Modelo de ensaio isolado; não criar pedido no Backend."
+        }
+      ],
+      "massa_auxiliar_simulada": {
+        "grupos": [],
+        "componentes": [],
+        "qsa": [
+          {
+            "titular": 64,
+            "socio": 103,
+            "percentual": "100.00"
+          }
+        ]
+      }
+    },
+    {
+      "cenario": "FX13",
+      "descricao": "Natureza jurídica nula",
+      "rota": "ENSAIO_ISOLADO_DV",
+      "estado": "NAO_SUBMETER_BACKEND",
+      "lote": 7,
+      "identidades_reservadas": [
+        66,
+        105
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 66,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "nature": null
+        },
+        {
+          "id": 105,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [
+        "Perfil fixo inexistente: PJ {\"valid\":1,\"status\":\"ATIVA\",\"mat\":\"1\",\"nature\":null}"
+      ],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar",
+        "Confirmar geração de código no ambiente DV"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-FX13-01",
+          "passo": 1,
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [],
+          "componentes_simulados": [
+            66,
+            105
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_cnpj_natureza_jurid",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "esperado_por_componente": [
+            {
+              "id": 66,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 105,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 66,
+                "socios": [
+                  {
+                    "id": 105,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 66,
+                "campo": "rnatur_jurid",
+                "valor": "null"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Modelo de ensaio isolado; não criar pedido no Backend."
+        }
+      ],
+      "massa_auxiliar_simulada": {
+        "grupos": [],
+        "componentes": [],
+        "qsa": [
+          {
+            "titular": 66,
+            "socio": 105,
+            "percentual": "100.00"
+          }
+        ]
+      }
+    }
+  ],
+  "quantidade_casos": 7,
+  "quantidade_etapas": 7,
+  "quantidade_documentos_submissao": 0,
+  "identidades_reservadas": [
+    62,
+    64,
+    66,
+    101,
+    103,
+    105,
+    112,
+    281
+  ],
+  "massa_auxiliar": null,
+  "politica": "Somente os três conjuntos auxiliares podem ser preparados. Dados fixos são somente leitura. Não há repetição de documento entre solicitações distintas da mesma rodada integrada; trilha isolada não cria solicitações no Backend."
+}

@@ -1,0 +1,1503 @@
+{
+  "versao": "1.5",
+  "rodada": "T03.01",
+  "ambiente": "DV",
+  "fase": 3,
+  "objetivo": "Inclusão — ensaio isolado",
+  "rota": "ENSAIO_ISOLADO_DV",
+  "estado": "PLANEJADO_NAO_EXECUTADO",
+  "casos": [
+    {
+      "cenario": "I11",
+      "descricao": "CNPJ inválido e demais condições favoráveis",
+      "rota": "ENSAIO_ISOLADO_DV",
+      "estado": "NAO_SUBMETER_BACKEND",
+      "lote": 1,
+      "identidades_reservadas": [
+        64,
+        70,
+        72,
+        101,
+        105,
+        112,
+        113,
+        115
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 112,
+          "tipo": "PJ",
+          "valid": 0,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 70,
+          "tipo": "PJ"
+        },
+        {
+          "id": 72,
+          "tipo": "PJ"
+        },
+        {
+          "id": 105,
+          "tipo": "PF"
+        },
+        {
+          "id": 64,
+          "tipo": "PJ"
+        },
+        {
+          "id": 101,
+          "tipo": "PF"
+        },
+        {
+          "id": 113,
+          "tipo": "PF"
+        },
+        {
+          "id": 115,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [
+        "QSA auxiliar de referência criado para titular sem quadro recuperado"
+      ],
+      "impedimentos": [
+        "Perfil fixo inexistente: PJ {\"valid\":0,\"status\":\"ATIVA\",\"mat\":\"1\",\"natureAllowed\":true}"
+      ],
+      "gates": [],
+      "passos": [
+        {
+          "etapa": "E2E-I11-01",
+          "passo": 1,
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo": 920157,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [],
+          "componentes_simulados": [
+            112
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_cnpj_ativo_receita",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 112,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              70,
+              72,
+              105
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 112,
+                "campo": "cindcd_cnpj_valid",
+                "valor": "0"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Modelo de ensaio isolado; não criar pedido no Backend."
+        }
+      ],
+      "massa_auxiliar_simulada": {
+        "grupos": [
+          {
+            "id": 920157,
+            "tipo": 1,
+            "nome": "GE TESTE 920157"
+          }
+        ],
+        "componentes": [
+          {
+            "grupo": 920157,
+            "id": 70
+          },
+          {
+            "grupo": 920157,
+            "id": 72
+          },
+          {
+            "grupo": 920157,
+            "id": 105
+          }
+        ],
+        "qsa": [
+          {
+            "titular": 112,
+            "socio": 64,
+            "percentual": "100.00"
+          },
+          {
+            "titular": 70,
+            "socio": 101,
+            "percentual": "100.00"
+          },
+          {
+            "titular": 72,
+            "socio": 113,
+            "percentual": "60.00"
+          },
+          {
+            "titular": 72,
+            "socio": 115,
+            "percentual": "40.00"
+          }
+        ]
+      }
+    },
+    {
+      "cenario": "I13",
+      "descricao": "PJ filial",
+      "rota": "ENSAIO_ISOLADO_DV",
+      "estado": "NAO_SUBMETER_BACKEND",
+      "lote": 2,
+      "identidades_reservadas": [
+        62,
+        66,
+        68,
+        84,
+        88,
+        107,
+        111
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 62,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "2",
+          "natureAllowed": true
+        },
+        {
+          "id": 84,
+          "tipo": "PJ"
+        },
+        {
+          "id": 88,
+          "tipo": "PJ"
+        },
+        {
+          "id": 111,
+          "tipo": "PF"
+        },
+        {
+          "id": 66,
+          "tipo": "PJ"
+        },
+        {
+          "id": 107,
+          "tipo": "PF"
+        },
+        {
+          "id": 68,
+          "tipo": "PJ"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [
+        "Perfil fixo inexistente: PJ {\"valid\":1,\"status\":\"ATIVA\",\"mat\":\"2\",\"natureAllowed\":true}"
+      ],
+      "gates": [],
+      "passos": [
+        {
+          "etapa": "E2E-I13-01",
+          "passo": 1,
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo": 920158,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [],
+          "componentes_simulados": [
+            62
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_cnpj_matriz",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 62,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              84,
+              88,
+              111
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 62,
+                "campo": "rmtriz_flial_cnpj",
+                "valor": "2"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Modelo de ensaio isolado; não criar pedido no Backend."
+        }
+      ],
+      "massa_auxiliar_simulada": {
+        "grupos": [
+          {
+            "id": 920158,
+            "tipo": 1,
+            "nome": "GE TESTE 920158"
+          }
+        ],
+        "componentes": [
+          {
+            "grupo": 920158,
+            "id": 84
+          },
+          {
+            "grupo": 920158,
+            "id": 88
+          },
+          {
+            "grupo": 920158,
+            "id": 111
+          }
+        ],
+        "qsa": [
+          {
+            "titular": 62,
+            "socio": 66,
+            "percentual": "100.00"
+          },
+          {
+            "titular": 84,
+            "socio": 66,
+            "percentual": "70.00"
+          },
+          {
+            "titular": 84,
+            "socio": 107,
+            "percentual": "30.00"
+          },
+          {
+            "titular": 88,
+            "socio": 68,
+            "percentual": "100.00"
+          }
+        ]
+      }
+    },
+    {
+      "cenario": "B05",
+      "descricao": "CPF com indicador nulo",
+      "rota": "ENSAIO_ISOLADO_DV",
+      "estado": "NAO_SUBMETER_BACKEND",
+      "lote": 3,
+      "identidades_reservadas": [
+        74,
+        76,
+        103,
+        109,
+        299
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 299,
+          "tipo": "PF",
+          "valid": null
+        },
+        {
+          "id": 74,
+          "tipo": "PJ"
+        },
+        {
+          "id": 76,
+          "tipo": "PJ"
+        },
+        {
+          "id": 103,
+          "tipo": "PF"
+        },
+        {
+          "id": 109,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [
+        "QSA auxiliar de referência criado para titular sem quadro recuperado"
+      ],
+      "impedimentos": [
+        "Perfil fixo inexistente: PF {\"valid\":null}"
+      ],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-B05-01",
+          "passo": 1,
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo": 920159,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [],
+          "componentes_simulados": [
+            299
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_cpf_ativo_receita",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "esperado_por_componente": [
+            {
+              "id": 299,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              74,
+              76,
+              103
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 74,
+                "socios": [
+                  {
+                    "id": 103,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 299,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 299,
+                "campo": "cindcd_cpf_valid",
+                "valor": "null"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Modelo de ensaio isolado; não criar pedido no Backend."
+        }
+      ],
+      "massa_auxiliar_simulada": {
+        "grupos": [
+          {
+            "id": 920159,
+            "tipo": 1,
+            "nome": "GE TESTE 920159"
+          }
+        ],
+        "componentes": [
+          {
+            "grupo": 920159,
+            "id": 74
+          },
+          {
+            "grupo": 920159,
+            "id": 76
+          },
+          {
+            "grupo": 920159,
+            "id": 103
+          }
+        ],
+        "qsa": [
+          {
+            "titular": 74,
+            "socio": 103,
+            "percentual": "50.00"
+          },
+          {
+            "titular": 74,
+            "socio": 299,
+            "percentual": "50.00"
+          },
+          {
+            "titular": 76,
+            "socio": 109,
+            "percentual": "100.00"
+          }
+        ]
+      }
+    },
+    {
+      "cenario": "B06",
+      "descricao": "CPF não cadastrado; join vazio",
+      "rota": "ENSAIO_ISOLADO_DV",
+      "estado": "NAO_SUBMETER_BACKEND",
+      "lote": 4,
+      "identidades_reservadas": [
+        80,
+        82,
+        117,
+        119,
+        121,
+        123,
+        293
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 293,
+          "tipo": "PF",
+          "valid": 1,
+          "ausente": true
+        },
+        {
+          "id": 82,
+          "tipo": "PJ"
+        },
+        {
+          "id": 80,
+          "tipo": "PJ"
+        },
+        {
+          "id": 117,
+          "tipo": "PF"
+        },
+        {
+          "id": 121,
+          "tipo": "PF"
+        },
+        {
+          "id": 119,
+          "tipo": "PF"
+        },
+        {
+          "id": 123,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [
+        "QSA auxiliar de referência criado para titular sem quadro recuperado"
+      ],
+      "impedimentos": [
+        "Perfil fixo inexistente: PF {\"valid\":1,\"ausente\":true}"
+      ],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-B06-01",
+          "passo": 1,
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo": 920160,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [],
+          "componentes_simulados": [
+            293
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "ORACULO_CPF_AUSENTE",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "esperado_por_componente": [
+            {
+              "id": 293,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              82,
+              80,
+              117
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 293,
+                "campo": "remover_cadastro",
+                "valor": "true"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Modelo de ensaio isolado; não criar pedido no Backend."
+        }
+      ],
+      "massa_auxiliar_simulada": {
+        "grupos": [
+          {
+            "id": 920160,
+            "tipo": 1,
+            "nome": "GE TESTE 920160"
+          }
+        ],
+        "componentes": [
+          {
+            "grupo": 920160,
+            "id": 82
+          },
+          {
+            "grupo": 920160,
+            "id": 80
+          },
+          {
+            "grupo": 920160,
+            "id": 117
+          }
+        ],
+        "qsa": [
+          {
+            "titular": 82,
+            "socio": 121,
+            "percentual": "60.00"
+          },
+          {
+            "titular": 82,
+            "socio": 119,
+            "percentual": "40.00"
+          },
+          {
+            "titular": 80,
+            "socio": 123,
+            "percentual": "100.00"
+          }
+        ]
+      }
+    },
+    {
+      "cenario": "B08",
+      "descricao": "CNPJ com validade 0",
+      "rota": "ENSAIO_ISOLADO_DV",
+      "estado": "NAO_SUBMETER_BACKEND",
+      "lote": 5,
+      "identidades_reservadas": [
+        86,
+        92,
+        94,
+        125,
+        127,
+        129
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 86,
+          "tipo": "PJ",
+          "valid": 0,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 94,
+          "tipo": "PJ"
+        },
+        {
+          "id": 92,
+          "tipo": "PJ"
+        },
+        {
+          "id": 129,
+          "tipo": "PF"
+        },
+        {
+          "id": 127,
+          "tipo": "PF"
+        },
+        {
+          "id": 125,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [
+        "Perfil fixo inexistente: PJ {\"valid\":0,\"status\":\"ATIVA\",\"mat\":\"1\",\"natureAllowed\":true}"
+      ],
+      "gates": [],
+      "passos": [
+        {
+          "etapa": "E2E-B08-01",
+          "passo": 1,
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo": 920161,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [],
+          "componentes_simulados": [
+            86
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_cnpj_ativo_receita",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 86,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              94,
+              92,
+              129
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 86,
+                "campo": "cindcd_cnpj_valid",
+                "valor": "0"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Modelo de ensaio isolado; não criar pedido no Backend."
+        }
+      ],
+      "massa_auxiliar_simulada": {
+        "grupos": [
+          {
+            "id": 920161,
+            "tipo": 1,
+            "nome": "GE TESTE 920161"
+          }
+        ],
+        "componentes": [
+          {
+            "grupo": 920161,
+            "id": 94
+          },
+          {
+            "grupo": 920161,
+            "id": 92
+          },
+          {
+            "grupo": 920161,
+            "id": 129
+          }
+        ],
+        "qsa": [
+          {
+            "titular": 86,
+            "socio": 92,
+            "percentual": "100.00"
+          },
+          {
+            "titular": 94,
+            "socio": 127,
+            "percentual": "100.00"
+          },
+          {
+            "titular": 92,
+            "socio": 125,
+            "percentual": "100.00"
+          }
+        ]
+      }
+    },
+    {
+      "cenario": "B11",
+      "descricao": "PJ filial",
+      "rota": "ENSAIO_ISOLADO_DV",
+      "estado": "NAO_SUBMETER_BACKEND",
+      "lote": 6,
+      "identidades_reservadas": [
+        96,
+        98,
+        102,
+        131,
+        133,
+        135
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 96,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "2",
+          "natureAllowed": true
+        },
+        {
+          "id": 102,
+          "tipo": "PJ"
+        },
+        {
+          "id": 98,
+          "tipo": "PJ"
+        },
+        {
+          "id": 135,
+          "tipo": "PF"
+        },
+        {
+          "id": 133,
+          "tipo": "PF"
+        },
+        {
+          "id": 131,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [
+        "Perfil fixo inexistente: PJ {\"valid\":1,\"status\":\"ATIVA\",\"mat\":\"2\",\"natureAllowed\":true}"
+      ],
+      "gates": [],
+      "passos": [
+        {
+          "etapa": "E2E-B11-01",
+          "passo": 1,
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo": 920162,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [],
+          "componentes_simulados": [
+            96
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_cnpj_matriz",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 96,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              102,
+              98,
+              135
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 96,
+                "campo": "rmtriz_flial_cnpj",
+                "valor": "2"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Modelo de ensaio isolado; não criar pedido no Backend."
+        }
+      ],
+      "massa_auxiliar_simulada": {
+        "grupos": [
+          {
+            "id": 920162,
+            "tipo": 1,
+            "nome": "GE TESTE 920162"
+          }
+        ],
+        "componentes": [
+          {
+            "grupo": 920162,
+            "id": 102
+          },
+          {
+            "grupo": 920162,
+            "id": 98
+          },
+          {
+            "grupo": 920162,
+            "id": 135
+          }
+        ],
+        "qsa": [
+          {
+            "titular": 96,
+            "socio": 98,
+            "percentual": "100.00"
+          },
+          {
+            "titular": 102,
+            "socio": 133,
+            "percentual": "100.00"
+          },
+          {
+            "titular": 98,
+            "socio": 131,
+            "percentual": "100.00"
+          }
+        ]
+      }
+    },
+    {
+      "cenario": "B13",
+      "descricao": "Natureza jurídica nula",
+      "rota": "ENSAIO_ISOLADO_DV",
+      "estado": "NAO_SUBMETER_BACKEND",
+      "lote": 7,
+      "identidades_reservadas": [
+        104,
+        106,
+        108,
+        137,
+        139,
+        141
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 104,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "nature": null
+        },
+        {
+          "id": 108,
+          "tipo": "PJ"
+        },
+        {
+          "id": 106,
+          "tipo": "PJ"
+        },
+        {
+          "id": 141,
+          "tipo": "PF"
+        },
+        {
+          "id": 139,
+          "tipo": "PF"
+        },
+        {
+          "id": 137,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [
+        "Perfil fixo inexistente: PJ {\"valid\":1,\"status\":\"ATIVA\",\"mat\":\"1\",\"nature\":null}"
+      ],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-B13-01",
+          "passo": 1,
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo": 920163,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [],
+          "componentes_simulados": [
+            104
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_cnpj_natureza_jurid",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "esperado_por_componente": [
+            {
+              "id": 104,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              108,
+              106,
+              141
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 104,
+                "campo": "rnatur_jurid",
+                "valor": "null"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Modelo de ensaio isolado; não criar pedido no Backend."
+        }
+      ],
+      "massa_auxiliar_simulada": {
+        "grupos": [
+          {
+            "id": 920163,
+            "tipo": 1,
+            "nome": "GE TESTE 920163"
+          }
+        ],
+        "componentes": [
+          {
+            "grupo": 920163,
+            "id": 108
+          },
+          {
+            "grupo": 920163,
+            "id": 106
+          },
+          {
+            "grupo": 920163,
+            "id": 141
+          }
+        ],
+        "qsa": [
+          {
+            "titular": 104,
+            "socio": 106,
+            "percentual": "100.00"
+          },
+          {
+            "titular": 108,
+            "socio": 139,
+            "percentual": "100.00"
+          },
+          {
+            "titular": 106,
+            "socio": 137,
+            "percentual": "100.00"
+          }
+        ]
+      }
+    },
+    {
+      "cenario": "B19",
+      "descricao": "PF duplicada no QSA",
+      "rota": "ENSAIO_ISOLADO_DV",
+      "estado": "NAO_SUBMETER_BACKEND",
+      "lote": 8,
+      "identidades_reservadas": [
+        114,
+        120,
+        143,
+        145,
+        147
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 143,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 120,
+          "tipo": "PJ"
+        },
+        {
+          "id": 114,
+          "tipo": "PJ"
+        },
+        {
+          "id": 145,
+          "tipo": "PF"
+        },
+        {
+          "id": 147,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [
+        "QSA auxiliar de referência criado para titular sem quadro recuperado"
+      ],
+      "impedimentos": [
+        "QSA duplicado: ensaio isolado de deduplicação sem violar chave física"
+      ],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-B19-01",
+          "passo": 1,
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo": 920164,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [],
+          "componentes_simulados": [
+            143
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_socio_major",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "esperado_por_componente": [
+            {
+              "id": 143,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              120,
+              114,
+              145
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [
+              {
+                "titular": 120,
+                "socios": [
+                  {
+                    "id": 143,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 143,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Modelo de ensaio isolado; não criar pedido no Backend."
+        }
+      ],
+      "massa_auxiliar_simulada": {
+        "grupos": [
+          {
+            "id": 920164,
+            "tipo": 1,
+            "nome": "GE TESTE 920164"
+          }
+        ],
+        "componentes": [
+          {
+            "grupo": 920164,
+            "id": 120
+          },
+          {
+            "grupo": 920164,
+            "id": 114
+          },
+          {
+            "grupo": 920164,
+            "id": 145
+          }
+        ],
+        "qsa": [
+          {
+            "titular": 120,
+            "socio": 143,
+            "percentual": "50.00"
+          },
+          {
+            "titular": 120,
+            "socio": 143,
+            "percentual": "50.00"
+          },
+          {
+            "titular": 114,
+            "socio": 147,
+            "percentual": "100.00"
+          }
+        ]
+      }
+    },
+    {
+      "cenario": "I18",
+      "descricao": "PJ duplicada em uma única solicitação",
+      "rota": "ENSAIO_ISOLADO_DV",
+      "estado": "NAO_SUBMETER_BACKEND",
+      "lote": 9,
+      "identidades_reservadas": [
+        122,
+        124,
+        126,
+        128,
+        130,
+        149,
+        151
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 122,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 126,
+          "tipo": "PJ"
+        },
+        {
+          "id": 124,
+          "tipo": "PJ"
+        },
+        {
+          "id": 149,
+          "tipo": "PF"
+        },
+        {
+          "id": 130,
+          "tipo": "PJ"
+        },
+        {
+          "id": 151,
+          "tipo": "PF"
+        },
+        {
+          "id": 128,
+          "tipo": "PJ"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [
+        "Documento duplicado no mesmo pedido: ensaio de entrada isolado"
+      ],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-I18-01",
+          "passo": 1,
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo": 920165,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [],
+          "componentes_simulados": [
+            122,
+            122
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "deduplicacao_solicitacao_inclusao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 122,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 122,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              126,
+              124,
+              149
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Modelo de ensaio isolado; não criar pedido no Backend."
+        }
+      ],
+      "massa_auxiliar_simulada": {
+        "grupos": [
+          {
+            "id": 920165,
+            "tipo": 1,
+            "nome": "GE TESTE 920165"
+          }
+        ],
+        "componentes": [
+          {
+            "grupo": 920165,
+            "id": 126
+          },
+          {
+            "grupo": 920165,
+            "id": 124
+          },
+          {
+            "grupo": 920165,
+            "id": 149
+          }
+        ],
+        "qsa": [
+          {
+            "titular": 122,
+            "socio": 130,
+            "percentual": "100.00"
+          },
+          {
+            "titular": 126,
+            "socio": 130,
+            "percentual": "70.00"
+          },
+          {
+            "titular": 126,
+            "socio": 151,
+            "percentual": "30.00"
+          },
+          {
+            "titular": 124,
+            "socio": 128,
+            "percentual": "100.00"
+          }
+        ]
+      }
+    },
+    {
+      "cenario": "B35",
+      "descricao": "Mesmo documento repetido em um lote",
+      "rota": "ENSAIO_ISOLADO_DV",
+      "estado": "NAO_SUBMETER_BACKEND",
+      "lote": 10,
+      "identidades_reservadas": [
+        132,
+        134,
+        138,
+        153,
+        155,
+        157
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 132,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 138,
+          "tipo": "PJ"
+        },
+        {
+          "id": 134,
+          "tipo": "PJ"
+        },
+        {
+          "id": 157,
+          "tipo": "PF"
+        },
+        {
+          "id": 155,
+          "tipo": "PF"
+        },
+        {
+          "id": 153,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [
+        "Documento duplicado no mesmo pedido: ensaio de entrada isolado"
+      ],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-B35-01",
+          "passo": 1,
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo": 920166,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [],
+          "componentes_simulados": [
+            132,
+            132
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "ORACULO_DEDUPLICACAO_SOLICITACAO",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 132,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 132,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              138,
+              134,
+              157
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Modelo de ensaio isolado; não criar pedido no Backend."
+        }
+      ],
+      "massa_auxiliar_simulada": {
+        "grupos": [
+          {
+            "id": 920166,
+            "tipo": 1,
+            "nome": "GE TESTE 920166"
+          }
+        ],
+        "componentes": [
+          {
+            "grupo": 920166,
+            "id": 138
+          },
+          {
+            "grupo": 920166,
+            "id": 134
+          },
+          {
+            "grupo": 920166,
+            "id": 157
+          }
+        ],
+        "qsa": [
+          {
+            "titular": 132,
+            "socio": 134,
+            "percentual": "100.00"
+          },
+          {
+            "titular": 138,
+            "socio": 155,
+            "percentual": "100.00"
+          },
+          {
+            "titular": 134,
+            "socio": 153,
+            "percentual": "100.00"
+          }
+        ]
+      }
+    }
+  ],
+  "quantidade_casos": 10,
+  "quantidade_etapas": 10,
+  "quantidade_documentos_submissao": 0,
+  "identidades_reservadas": [
+    62,
+    64,
+    66,
+    68,
+    70,
+    72,
+    74,
+    76,
+    80,
+    82,
+    84,
+    86,
+    88,
+    92,
+    94,
+    96,
+    98,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    111,
+    112,
+    113,
+    114,
+    115,
+    117,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    137,
+    138,
+    139,
+    141,
+    143,
+    145,
+    147,
+    149,
+    151,
+    153,
+    155,
+    157,
+    293,
+    299
+  ],
+  "massa_auxiliar": null,
+  "politica": "Somente os três conjuntos auxiliares podem ser preparados. Dados fixos são somente leitura. Não há repetição de documento entre solicitações distintas da mesma rodada integrada; trilha isolada não cria solicitações no Backend."
+}

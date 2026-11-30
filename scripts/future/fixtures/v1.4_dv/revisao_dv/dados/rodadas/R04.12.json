@@ -1,0 +1,272 @@
+{
+  "versao": "1.5",
+  "rodada": "R04.12",
+  "ambiente": "DV",
+  "fase": 4,
+  "objetivo": "Exclusão",
+  "rota": "E2E_DV",
+  "estado": "PLANEJADO_NAO_EXECUTADO",
+  "casos": [
+    {
+      "cenario": "E07",
+      "descricao": "Isolado com 1 PJ, remove última",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 1,
+      "identidades_reservadas": [
+        68,
+        110,
+        115
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 110,
+          "tipo": "PJ",
+          "resp": false,
+          "statusQualquer": [
+            "BAIXADA",
+            "INAPTA"
+          ]
+        },
+        {
+          "id": 115,
+          "tipo": "PF"
+        },
+        {
+          "id": 68,
+          "tipo": "PJ"
+        }
+      ],
+      "adaptacoes": [
+        "Composição/exclusão: BAIXADA ou INAPTA são equivalentes para a regra de elegibilidade; testes literais separados preservados"
+      ],
+      "impedimentos": [],
+      "gates": [
+        "Conferir flag de responsabilidade no enriquecimento; filtro de filial recuperado não coincide com a massa fixa",
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-E07-01",
+          "passo": 1,
+          "acao": 3,
+          "tipo_grupo": 5,
+          "grupo": 920077,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            110
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "cancelamento_ge_sem_pj",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 110,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              110,
+              115
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 110,
+                "campo": "rsit_docto_recta",
+                "valor": "BAIXADA"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [
+              {
+                "id": 110,
+                "modo": "SEM_REGISTRO",
+                "flag_esperada": false
+              }
+            ],
+            "acoes_mesmo_pedido": [
+              {
+                "id": 110,
+                "inclusao": false,
+                "grupo_destino": null
+              }
+            ],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "E20",
+      "descricao": "Excluir grupo todo PJ+PF",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 2,
+      "identidades_reservadas": [
+        62,
+        101,
+        206
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 206,
+          "tipo": "PJ",
+          "resp": false,
+          "statusQualquer": [
+            "BAIXADA",
+            "INAPTA"
+          ]
+        },
+        {
+          "id": 101,
+          "tipo": "PF"
+        },
+        {
+          "id": 62,
+          "tipo": "PJ"
+        }
+      ],
+      "adaptacoes": [
+        "Composição/exclusão: BAIXADA ou INAPTA são equivalentes para a regra de elegibilidade; testes literais separados preservados"
+      ],
+      "impedimentos": [],
+      "gates": [
+        "Conferir flag de responsabilidade no enriquecimento; filtro de filial recuperado não coincide com a massa fixa",
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-E20-01",
+          "passo": 1,
+          "acao": 3,
+          "tipo_grupo": 5,
+          "grupo": 920078,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            206,
+            101
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "cancelamento_ge_sem_pj",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 206,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 101,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              206,
+              101
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 206,
+                "campo": "rsit_docto_recta",
+                "valor": "BAIXADA"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [
+              {
+                "id": 206,
+                "modo": "SEM_REGISTRO",
+                "flag_esperada": false
+              }
+            ],
+            "acoes_mesmo_pedido": [
+              {
+                "id": 206,
+                "inclusao": false,
+                "grupo_destino": null
+              }
+            ],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    }
+  ],
+  "quantidade_casos": 2,
+  "quantidade_etapas": 2,
+  "quantidade_documentos_submissao": 3,
+  "identidades_reservadas": [
+    62,
+    68,
+    101,
+    110,
+    115,
+    206
+  ],
+  "massa_auxiliar": {
+    "grupos": [
+      {
+        "id": 920077,
+        "tipo": 5,
+        "nome": "GE TESTE 920077"
+      },
+      {
+        "id": 920078,
+        "tipo": 5,
+        "nome": "GE TESTE 920078"
+      }
+    ],
+    "componentes": [
+      {
+        "grupo": 920077,
+        "id": 110
+      },
+      {
+        "grupo": 920077,
+        "id": 115
+      },
+      {
+        "grupo": 920078,
+        "id": 206
+      },
+      {
+        "grupo": 920078,
+        "id": 101
+      }
+    ],
+    "qsa": [
+      {
+        "titular": 110,
+        "socio": 115,
+        "percentual": "60.00"
+      },
+      {
+        "titular": 110,
+        "socio": 68,
+        "percentual": "40.00"
+      },
+      {
+        "titular": 206,
+        "socio": 101,
+        "percentual": "60.00"
+      },
+      {
+        "titular": 206,
+        "socio": 62,
+        "percentual": "40.00"
+      }
+    ]
+  },
+  "politica": "Somente os três conjuntos auxiliares podem ser preparados. Dados fixos são somente leitura. Não há repetição de documento entre solicitações distintas da mesma rodada integrada; trilha isolada não cria solicitações no Backend."
+}

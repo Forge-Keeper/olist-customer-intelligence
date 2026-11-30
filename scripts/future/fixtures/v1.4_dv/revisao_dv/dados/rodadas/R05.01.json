@@ -1,0 +1,4625 @@
+{
+  "versao": "1.5",
+  "rodada": "R05.01",
+  "ambiente": "DV",
+  "fase": 5,
+  "objetivo": "Unificação",
+  "rota": "E2E_DV",
+  "estado": "PLANEJADO_NAO_EXECUTADO",
+  "casos": [
+    {
+      "cenario": "UX02",
+      "descricao": "CNPJ INAPTA na unificação",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 1,
+      "identidades_reservadas": [
+        62,
+        88,
+        111,
+        115,
+        116
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 116,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "INAPTA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 115,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 62,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 88,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 111,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [],
+      "passos": [
+        {
+          "etapa": "E2E-UX02-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo": 920079,
+          "grupos_secundarios": [
+            920080
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            116,
+            115
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_cnpj_ativo_receita",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 116,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 115,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              62,
+              88,
+              111
+            ],
+            "vinculos_secundarios_antes": [
+              116,
+              115
+            ],
+            "qsa": [
+              {
+                "titular": 62,
+                "socios": [
+                  {
+                    "id": 111,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 115,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 88,
+                "socios": [
+                  {
+                    "id": 111,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 115,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 116,
+                "socios": [
+                  {
+                    "id": 111,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 115,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 116,
+                "campo": "rsit_docto_recta",
+                "valor": "INAPTA"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "UX05",
+      "descricao": "CPF do primário inválido",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 2,
+      "identidades_reservadas": [
+        64,
+        66,
+        92,
+        101,
+        215
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 92,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 101,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 215,
+          "tipo": "PF",
+          "valid": 0
+        },
+        {
+          "id": 66,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 64,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [],
+      "passos": [
+        {
+          "etapa": "E2E-UX05-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo": 920081,
+          "grupos_secundarios": [
+            920082
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            92,
+            101
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_cpf_ativo_receita",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 92,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 101,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              66,
+              64,
+              215
+            ],
+            "vinculos_secundarios_antes": [
+              92,
+              101
+            ],
+            "qsa": [
+              {
+                "titular": 66,
+                "socios": [
+                  {
+                    "id": 215,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 101,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 64,
+                "socios": [
+                  {
+                    "id": 215,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 101,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 92,
+                "socios": [
+                  {
+                    "id": 215,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 101,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 215,
+                "campo": "cindcd_cpf_valid",
+                "valor": "0"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "B34",
+      "descricao": "Unificação de três GEs, migração e parcialidade",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 3,
+      "identidades_reservadas": [
+        68,
+        70,
+        76,
+        80,
+        82,
+        103,
+        104,
+        105,
+        106,
+        107,
+        109,
+        113,
+        125
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 82,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 103,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 104,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 106,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 125,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 80,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 76,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 105,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 68,
+          "tipo": "PJ"
+        },
+        {
+          "id": 109,
+          "tipo": "PF"
+        },
+        {
+          "id": 113,
+          "tipo": "PF"
+        },
+        {
+          "id": 70,
+          "tipo": "PJ"
+        },
+        {
+          "id": 107,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar grupos secundários e resultado esperado",
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-B34-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo": 920083,
+          "grupos_secundarios": [
+            920084,
+            920085
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            82,
+            103,
+            104,
+            106,
+            125
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 82,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 103,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 104,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 106,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 125,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              80,
+              76,
+              105
+            ],
+            "vinculos_secundarios_antes": [
+              82,
+              103
+            ],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "B20",
+      "descricao": "Controle indireto PJ-PJ; sem PF comum demonstrada",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 4,
+      "identidades_reservadas": [
+        86,
+        94,
+        96,
+        98,
+        102,
+        117,
+        119,
+        121
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 102,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 119,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 98,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 96,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 121,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 94,
+          "tipo": "PJ"
+        },
+        {
+          "id": 86,
+          "tipo": "PJ"
+        },
+        {
+          "id": 117,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar grupos secundários e resultado esperado",
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-B20-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo": 920086,
+          "grupos_secundarios": [
+            920087
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            102,
+            119
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 102,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 119,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              98,
+              96,
+              121
+            ],
+            "vinculos_secundarios_antes": [
+              102,
+              119
+            ],
+            "qsa": [
+              {
+                "titular": 98,
+                "socios": [
+                  {
+                    "id": 94,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "B33",
+      "descricao": "Primário Isolado 1 PJ com composição exigida >=2",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 5,
+      "identidades_reservadas": [
+        108,
+        112,
+        114,
+        120,
+        122,
+        123,
+        127,
+        129
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 122,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 120,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 129,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 114,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 127,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 112,
+          "tipo": "PJ"
+        },
+        {
+          "id": 123,
+          "tipo": "PF"
+        },
+        {
+          "id": 108,
+          "tipo": "PJ"
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Confirmar grupos secundários e resultado esperado"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-B33-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 5,
+          "grupo": 920089,
+          "grupos_secundarios": [
+            920088
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            122,
+            120,
+            129
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_grupo_economico",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 122,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 120,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 129,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              114,
+              127
+            ],
+            "vinculos_secundarios_antes": [
+              122,
+              120,
+              129
+            ],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "U01",
+      "descricao": "Controle comum 50/50 em todas as PJs; conferir eventos e tipo final",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 6,
+      "identidades_reservadas": [
+        124,
+        126,
+        128,
+        130,
+        131,
+        132,
+        133,
+        135
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 132,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 135,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 130,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 128,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 126,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 133,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 124,
+          "tipo": "PJ"
+        },
+        {
+          "id": 131,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [
+        "QSA auxiliar de referência criado para titular sem quadro recuperado"
+      ],
+      "impedimentos": [],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-U01-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo": 920091,
+          "grupos_secundarios": [
+            920090
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            132,
+            135,
+            130
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "valida_composicao_grupo_economico",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 132,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 135,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 130,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              128,
+              126,
+              133
+            ],
+            "vinculos_secundarios_antes": [
+              132,
+              135,
+              130
+            ],
+            "qsa": [
+              {
+                "titular": 128,
+                "socios": [
+                  {
+                    "id": 133,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 135,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 126,
+                "socios": [
+                  {
+                    "id": 133,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 135,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 132,
+                "socios": [
+                  {
+                    "id": 133,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 135,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 130,
+                "socios": [
+                  {
+                    "id": 133,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 135,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": [
+              {
+                "id": 130,
+                "grupo": 920090,
+                "operacao": "ADICIONAR"
+              },
+              {
+                "id": 124,
+                "grupo": 920090,
+                "operacao": "REMOVER"
+              }
+            ]
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "U20",
+      "descricao": "Unificação de três grupos com terceira PF potencialmente não elegível",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 7,
+      "identidades_reservadas": [
+        134,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        144
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 144,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 139,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 142,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 140,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 137,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 138,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 134,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 141,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-U20-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo": 920092,
+          "grupos_secundarios": [
+            920093,
+            920094
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            144,
+            139,
+            142,
+            140,
+            137
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 144,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 139,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 142,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 140,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 137,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              138,
+              134,
+              141
+            ],
+            "vinculos_secundarios_antes": [
+              144,
+              139
+            ],
+            "qsa": [
+              {
+                "titular": 138,
+                "socios": [
+                  {
+                    "id": 141,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 139,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 134,
+                "socios": [
+                  {
+                    "id": 141,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 139,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 144,
+                "socios": [
+                  {
+                    "id": 141,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 139,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 142,
+                "socios": [
+                  {
+                    "id": 141,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 139,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 140,
+                "socios": [
+                  {
+                    "id": 141,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 139,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "U03",
+      "descricao": "Controle comum 50/50 em todas as PJs; conferir eventos e tipo final",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 8,
+      "identidades_reservadas": [
+        143,
+        145,
+        148,
+        152,
+        154,
+        156
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 156,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 154,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 143,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 152,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 148,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 145,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-U03-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo": 920095,
+          "grupos_secundarios": [
+            920096
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            156,
+            154,
+            143
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "valida_composicao_grupo_economico",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 156,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 154,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 143,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              152,
+              148,
+              145
+            ],
+            "vinculos_secundarios_antes": [
+              156,
+              154,
+              143
+            ],
+            "qsa": [
+              {
+                "titular": 152,
+                "socios": [
+                  {
+                    "id": 145,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 143,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 148,
+                "socios": [
+                  {
+                    "id": 145,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 143,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 156,
+                "socios": [
+                  {
+                    "id": 145,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 143,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 154,
+                "socios": [
+                  {
+                    "id": 145,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 143,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "U07",
+      "descricao": "Controle comum 50/50 em todas as PJs; conferir eventos e tipo final",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 9,
+      "identidades_reservadas": [
+        147,
+        149,
+        160,
+        162,
+        164,
+        166
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 166,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 164,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 149,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 162,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 160,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 147,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-U07-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 6,
+          "grupo": 920098,
+          "grupos_secundarios": [
+            920097
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            166,
+            164,
+            149
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "valida_composicao_grupo_economico",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 166,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 164,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 149,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              162,
+              160,
+              147
+            ],
+            "vinculos_secundarios_antes": [
+              166,
+              164,
+              149
+            ],
+            "qsa": [
+              {
+                "titular": 162,
+                "socios": [
+                  {
+                    "id": 147,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 149,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 160,
+                "socios": [
+                  {
+                    "id": 147,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 149,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 166,
+                "socios": [
+                  {
+                    "id": 147,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 149,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 164,
+                "socios": [
+                  {
+                    "id": 147,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 149,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "U09",
+      "descricao": "Controle comum 50/50 em todas as PJs; conferir eventos e tipo final",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 10,
+      "identidades_reservadas": [
+        151,
+        153,
+        170,
+        172,
+        174,
+        176
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 176,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 174,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 151,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 172,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 170,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 153,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-U09-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 6,
+          "grupo": 920099,
+          "grupos_secundarios": [
+            920100
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            176,
+            174,
+            151
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "valida_composicao_grupo_economico",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 176,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 174,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 151,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              172,
+              170,
+              153
+            ],
+            "vinculos_secundarios_antes": [
+              176,
+              174,
+              151
+            ],
+            "qsa": [
+              {
+                "titular": 172,
+                "socios": [
+                  {
+                    "id": 153,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 151,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 170,
+                "socios": [
+                  {
+                    "id": 153,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 151,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 176,
+                "socios": [
+                  {
+                    "id": 153,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 151,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 174,
+                "socios": [
+                  {
+                    "id": 153,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 151,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "U06",
+      "descricao": "Primário Isolado não atende o requisito atual de >=2 PJ no próprio GE",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 11,
+      "identidades_reservadas": [
+        155,
+        157,
+        178,
+        182,
+        184
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 184,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 182,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 155,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 178,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 157,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [],
+      "passos": [
+        {
+          "etapa": "E2E-U06-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 5,
+          "grupo": 920101,
+          "grupos_secundarios": [
+            920102
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            184,
+            182,
+            155
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_grupo_economico",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 184,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 182,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 155,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              178,
+              157
+            ],
+            "vinculos_secundarios_antes": [
+              184,
+              182,
+              155
+            ],
+            "qsa": [
+              {
+                "titular": 178,
+                "socios": [
+                  {
+                    "id": 157,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 155,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 184,
+                "socios": [
+                  {
+                    "id": 157,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 155,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 182,
+                "socios": [
+                  {
+                    "id": 157,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 155,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "U08",
+      "descricao": "Controle comum 50/50 em todas as PJs; conferir eventos e tipo final",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 12,
+      "identidades_reservadas": [
+        159,
+        161,
+        186,
+        190,
+        192
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 192,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 161,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 190,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 186,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 159,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-U08-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 6,
+          "grupo": 920104,
+          "grupos_secundarios": [
+            920103
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            192,
+            161
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "valida_composicao_grupo_economico",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 192,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 161,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              190,
+              186,
+              159
+            ],
+            "vinculos_secundarios_antes": [
+              192,
+              161
+            ],
+            "qsa": [
+              {
+                "titular": 190,
+                "socios": [
+                  {
+                    "id": 159,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 161,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 186,
+                "socios": [
+                  {
+                    "id": 159,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 161,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 192,
+                "socios": [
+                  {
+                    "id": 159,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 161,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "U10",
+      "descricao": "Apenas a PF primária controla todas as PJs",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 13,
+      "identidades_reservadas": [
+        163,
+        165,
+        194,
+        196,
+        198
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 198,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 163,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 196,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 194,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 165,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-U10-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo": 920105,
+          "grupos_secundarios": [
+            920106
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            198,
+            163
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 198,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 163,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              196,
+              194,
+              165
+            ],
+            "vinculos_secundarios_antes": [
+              198,
+              163
+            ],
+            "qsa": [
+              {
+                "titular": 196,
+                "socios": [
+                  {
+                    "id": 165,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 194,
+                "socios": [
+                  {
+                    "id": 165,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 198,
+                "socios": [
+                  {
+                    "id": 165,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "U11",
+      "descricao": "Duas PFs com 50% em todas as PJs",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 14,
+      "identidades_reservadas": [
+        167,
+        169,
+        200,
+        202,
+        204
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 204,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 167,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 202,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 200,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 169,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-U11-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo": 920107,
+          "grupos_secundarios": [
+            920108
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            204,
+            167
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 204,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 167,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              202,
+              200,
+              169
+            ],
+            "vinculos_secundarios_antes": [
+              204,
+              167
+            ],
+            "qsa": [
+              {
+                "titular": 202,
+                "socios": [
+                  {
+                    "id": 169,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 167,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 200,
+                "socios": [
+                  {
+                    "id": 169,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 167,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 204,
+                "socios": [
+                  {
+                    "id": 169,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 167,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "U12",
+      "descricao": "PF primária 49,99% em uma PJ; não controla todas — QSA corrigido para alternância de controle: nenhuma PF possui >=50% em todas as PJs.",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 15,
+      "identidades_reservadas": [
+        171,
+        173,
+        208,
+        210,
+        212
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 212,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 171,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 210,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 208,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 173,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [],
+      "passos": [
+        {
+          "etapa": "E2E-U12-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo": 920109,
+          "grupos_secundarios": [
+            920110
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            212,
+            171
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_unificacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 212,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 171,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              210,
+              208,
+              173
+            ],
+            "vinculos_secundarios_antes": [
+              212,
+              171
+            ],
+            "qsa": [
+              {
+                "titular": 210,
+                "socios": [
+                  {
+                    "id": 173,
+                    "percentual": "49.99"
+                  },
+                  {
+                    "id": 171,
+                    "percentual": "50.01"
+                  }
+                ]
+              },
+              {
+                "titular": 208,
+                "socios": [
+                  {
+                    "id": 173,
+                    "percentual": "50.01"
+                  },
+                  {
+                    "id": 171,
+                    "percentual": "49.99"
+                  }
+                ]
+              },
+              {
+                "titular": 212,
+                "socios": [
+                  {
+                    "id": 173,
+                    "percentual": "50.01"
+                  },
+                  {
+                    "id": 171,
+                    "percentual": "49.99"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "U13",
+      "descricao": "Sem controlador comum para todas as PJs",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 16,
+      "identidades_reservadas": [
+        175,
+        177,
+        214,
+        218,
+        220
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 220,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 175,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 218,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 214,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 177,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [],
+      "passos": [
+        {
+          "etapa": "E2E-U13-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo": 920111,
+          "grupos_secundarios": [
+            920112
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            220,
+            175
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_unificacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 220,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 175,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              218,
+              214,
+              177
+            ],
+            "vinculos_secundarios_antes": [
+              220,
+              175
+            ],
+            "qsa": [
+              {
+                "titular": 218,
+                "socios": [
+                  {
+                    "id": 175,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 214,
+                "socios": [
+                  {
+                    "id": 177,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 220,
+                "socios": [
+                  {
+                    "id": 175,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "U14",
+      "descricao": "Dois controladores 50/50",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 17,
+      "identidades_reservadas": [
+        179,
+        181,
+        222,
+        224,
+        230
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 230,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 179,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 224,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 222,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 181,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-U14-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo": 920113,
+          "grupos_secundarios": [
+            920114
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            230,
+            179
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 230,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 179,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              224,
+              222,
+              181
+            ],
+            "vinculos_secundarios_antes": [
+              230,
+              179
+            ],
+            "qsa": [
+              {
+                "titular": 224,
+                "socios": [
+                  {
+                    "id": 181,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 179,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 222,
+                "socios": [
+                  {
+                    "id": 181,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 179,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 230,
+                "socios": [
+                  {
+                    "id": 181,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 179,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "U15",
+      "descricao": "QSA ausente de uma PJ",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 18,
+      "identidades_reservadas": [
+        183,
+        185,
+        232,
+        234,
+        236
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 236,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 183,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 234,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 232,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 185,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [],
+      "passos": [
+        {
+          "etapa": "E2E-U15-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo": 920115,
+          "grupos_secundarios": [
+            920116
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            236,
+            183
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_qsa",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 236,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 183,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              234,
+              232,
+              185
+            ],
+            "vinculos_secundarios_antes": [
+              236,
+              183
+            ],
+            "qsa": [
+              {
+                "titular": 234,
+                "socios": []
+              },
+              {
+                "titular": 232,
+                "socios": [
+                  {
+                    "id": 185,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 183,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 236,
+                "socios": [
+                  {
+                    "id": 185,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 183,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "U16",
+      "descricao": "QSA 99% de uma PJ",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 19,
+      "identidades_reservadas": [
+        187,
+        189,
+        238,
+        242,
+        244
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 244,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 187,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 242,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 238,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 189,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [],
+      "passos": [
+        {
+          "etapa": "E2E-U16-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo": 920117,
+          "grupos_secundarios": [
+            920118
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            244,
+            187
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_qsa",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "esperado_por_componente": [
+            {
+              "id": 244,
+              "esperado": "REPROVADO"
+            },
+            {
+              "id": 187,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              242,
+              238,
+              189
+            ],
+            "vinculos_secundarios_antes": [
+              244,
+              187
+            ],
+            "qsa": [
+              {
+                "titular": 242,
+                "socios": [
+                  {
+                    "id": 189,
+                    "percentual": "49.00"
+                  },
+                  {
+                    "id": 187,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 238,
+                "socios": [
+                  {
+                    "id": 189,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 187,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 244,
+                "socios": [
+                  {
+                    "id": 189,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 187,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "U18",
+      "descricao": "Parcial: PF secundária não elegível",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 20,
+      "identidades_reservadas": [
+        191,
+        193,
+        246,
+        248,
+        250
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 250,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 191,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 248,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 246,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 193,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [],
+      "impedimentos": [],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-U18-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo": 920119,
+          "grupos_secundarios": [
+            920120
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            250,
+            191
+          ],
+          "esperado_motor": "REPROVADO",
+          "regra_referencia": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 250,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 191,
+              "esperado": "REPROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              248,
+              246,
+              193
+            ],
+            "vinculos_secundarios_antes": [
+              250,
+              191
+            ],
+            "qsa": [
+              {
+                "titular": 248,
+                "socios": [
+                  {
+                    "id": 193,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 246,
+                "socios": [
+                  {
+                    "id": 193,
+                    "percentual": "100.00"
+                  }
+                ]
+              },
+              {
+                "titular": 250,
+                "socios": [
+                  {
+                    "id": 193,
+                    "percentual": "100.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "U19",
+      "descricao": "Sobreposição PJ de referência entre primário e secundário no snapshot",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 21,
+      "identidades_reservadas": [
+        72,
+        90,
+        195,
+        197,
+        252
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 252,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1",
+          "natureAllowed": true
+        },
+        {
+          "id": 195,
+          "tipo": "PF",
+          "valid": 1
+        },
+        {
+          "id": 90,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 72,
+          "tipo": "PJ",
+          "valid": 1,
+          "status": "ATIVA",
+          "mat": "1"
+        },
+        {
+          "id": 197,
+          "tipo": "PF",
+          "valid": 1
+        }
+      ],
+      "adaptacoes": [
+        "Sobreposição intencional preservada conforme overlay explícito"
+      ],
+      "impedimentos": [],
+      "gates": [
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-U19-01",
+          "passo": 1,
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo": 920121,
+          "grupos_secundarios": [
+            920122
+          ],
+          "grupo_dinamico": null,
+          "componentes": [
+            252,
+            195
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "left_anti_componentes_unificacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 252,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 195,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              90,
+              72,
+              197
+            ],
+            "vinculos_secundarios_antes": [
+              252,
+              195
+            ],
+            "qsa": [
+              {
+                "titular": 90,
+                "socios": [
+                  {
+                    "id": 197,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 195,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 72,
+                "socios": [
+                  {
+                    "id": 197,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 195,
+                    "percentual": "50.00"
+                  }
+                ]
+              },
+              {
+                "titular": 252,
+                "socios": [
+                  {
+                    "id": 197,
+                    "percentual": "50.00"
+                  },
+                  {
+                    "id": 195,
+                    "percentual": "50.00"
+                  }
+                ]
+              }
+            ],
+            "cadastro_referencia_nao_alterar": [],
+            "responsabilidade_referencia_nao_alterar": [],
+            "acoes_mesmo_pedido": [],
+            "vinculos": [
+              {
+                "id": 90,
+                "grupo": 920122,
+                "operacao": "ADICIONAR"
+              }
+            ]
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    }
+  ],
+  "quantidade_casos": 21,
+  "quantidade_etapas": 21,
+  "quantidade_documentos_submissao": 54,
+  "identidades_reservadas": [
+    62,
+    64,
+    66,
+    68,
+    70,
+    72,
+    76,
+    80,
+    82,
+    86,
+    88,
+    90,
+    92,
+    94,
+    96,
+    98,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    147,
+    148,
+    149,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    200,
+    202,
+    204,
+    208,
+    210,
+    212,
+    214,
+    215,
+    218,
+    220,
+    222,
+    224,
+    230,
+    232,
+    234,
+    236,
+    238,
+    242,
+    244,
+    246,
+    248,
+    250,
+    252
+  ],
+  "massa_auxiliar": {
+    "grupos": [
+      {
+        "id": 920079,
+        "tipo": 1,
+        "nome": "GE TESTE 920079"
+      },
+      {
+        "id": 920080,
+        "tipo": 5,
+        "nome": "GE TESTE 920080"
+      },
+      {
+        "id": 920081,
+        "tipo": 1,
+        "nome": "GE TESTE 920081"
+      },
+      {
+        "id": 920082,
+        "tipo": 5,
+        "nome": "GE TESTE 920082"
+      },
+      {
+        "id": 920083,
+        "tipo": 1,
+        "nome": "GE TESTE 920083"
+      },
+      {
+        "id": 920084,
+        "tipo": 5,
+        "nome": "GE TESTE 920084"
+      },
+      {
+        "id": 920085,
+        "tipo": 6,
+        "nome": "GE TESTE 920085"
+      },
+      {
+        "id": 920086,
+        "tipo": 1,
+        "nome": "GE TESTE 920086"
+      },
+      {
+        "id": 920087,
+        "tipo": 5,
+        "nome": "GE TESTE 920087"
+      },
+      {
+        "id": 920089,
+        "tipo": 5,
+        "nome": "GE TESTE 920089"
+      },
+      {
+        "id": 920088,
+        "tipo": 1,
+        "nome": "GE TESTE 920088"
+      },
+      {
+        "id": 920091,
+        "tipo": 1,
+        "nome": "GE TESTE 920091"
+      },
+      {
+        "id": 920090,
+        "tipo": 1,
+        "nome": "GE TESTE 920090"
+      },
+      {
+        "id": 920092,
+        "tipo": 1,
+        "nome": "GE TESTE 920092"
+      },
+      {
+        "id": 920093,
+        "tipo": 5,
+        "nome": "GE TESTE 920093"
+      },
+      {
+        "id": 920094,
+        "tipo": 6,
+        "nome": "GE TESTE 920094"
+      },
+      {
+        "id": 920095,
+        "tipo": 1,
+        "nome": "GE TESTE 920095"
+      },
+      {
+        "id": 920096,
+        "tipo": 6,
+        "nome": "GE TESTE 920096"
+      },
+      {
+        "id": 920098,
+        "tipo": 6,
+        "nome": "GE TESTE 920098"
+      },
+      {
+        "id": 920097,
+        "tipo": 1,
+        "nome": "GE TESTE 920097"
+      },
+      {
+        "id": 920099,
+        "tipo": 6,
+        "nome": "GE TESTE 920099"
+      },
+      {
+        "id": 920100,
+        "tipo": 6,
+        "nome": "GE TESTE 920100"
+      },
+      {
+        "id": 920101,
+        "tipo": 5,
+        "nome": "GE TESTE 920101"
+      },
+      {
+        "id": 920102,
+        "tipo": 6,
+        "nome": "GE TESTE 920102"
+      },
+      {
+        "id": 920104,
+        "tipo": 6,
+        "nome": "GE TESTE 920104"
+      },
+      {
+        "id": 920103,
+        "tipo": 5,
+        "nome": "GE TESTE 920103"
+      },
+      {
+        "id": 920105,
+        "tipo": 1,
+        "nome": "GE TESTE 920105"
+      },
+      {
+        "id": 920106,
+        "tipo": 5,
+        "nome": "GE TESTE 920106"
+      },
+      {
+        "id": 920107,
+        "tipo": 1,
+        "nome": "GE TESTE 920107"
+      },
+      {
+        "id": 920108,
+        "tipo": 5,
+        "nome": "GE TESTE 920108"
+      },
+      {
+        "id": 920109,
+        "tipo": 1,
+        "nome": "GE TESTE 920109"
+      },
+      {
+        "id": 920110,
+        "tipo": 5,
+        "nome": "GE TESTE 920110"
+      },
+      {
+        "id": 920111,
+        "tipo": 1,
+        "nome": "GE TESTE 920111"
+      },
+      {
+        "id": 920112,
+        "tipo": 5,
+        "nome": "GE TESTE 920112"
+      },
+      {
+        "id": 920113,
+        "tipo": 1,
+        "nome": "GE TESTE 920113"
+      },
+      {
+        "id": 920114,
+        "tipo": 5,
+        "nome": "GE TESTE 920114"
+      },
+      {
+        "id": 920115,
+        "tipo": 1,
+        "nome": "GE TESTE 920115"
+      },
+      {
+        "id": 920116,
+        "tipo": 5,
+        "nome": "GE TESTE 920116"
+      },
+      {
+        "id": 920117,
+        "tipo": 1,
+        "nome": "GE TESTE 920117"
+      },
+      {
+        "id": 920118,
+        "tipo": 5,
+        "nome": "GE TESTE 920118"
+      },
+      {
+        "id": 920119,
+        "tipo": 1,
+        "nome": "GE TESTE 920119"
+      },
+      {
+        "id": 920120,
+        "tipo": 5,
+        "nome": "GE TESTE 920120"
+      },
+      {
+        "id": 920121,
+        "tipo": 1,
+        "nome": "GE TESTE 920121"
+      },
+      {
+        "id": 920122,
+        "tipo": 5,
+        "nome": "GE TESTE 920122"
+      }
+    ],
+    "componentes": [
+      {
+        "grupo": 920079,
+        "id": 62
+      },
+      {
+        "grupo": 920079,
+        "id": 88
+      },
+      {
+        "grupo": 920079,
+        "id": 111
+      },
+      {
+        "grupo": 920080,
+        "id": 116
+      },
+      {
+        "grupo": 920080,
+        "id": 115
+      },
+      {
+        "grupo": 920081,
+        "id": 66
+      },
+      {
+        "grupo": 920081,
+        "id": 64
+      },
+      {
+        "grupo": 920081,
+        "id": 215
+      },
+      {
+        "grupo": 920082,
+        "id": 92
+      },
+      {
+        "grupo": 920082,
+        "id": 101
+      },
+      {
+        "grupo": 920083,
+        "id": 80
+      },
+      {
+        "grupo": 920083,
+        "id": 76
+      },
+      {
+        "grupo": 920083,
+        "id": 105
+      },
+      {
+        "grupo": 920084,
+        "id": 82
+      },
+      {
+        "grupo": 920084,
+        "id": 103
+      },
+      {
+        "grupo": 920085,
+        "id": 104
+      },
+      {
+        "grupo": 920085,
+        "id": 106
+      },
+      {
+        "grupo": 920085,
+        "id": 125
+      },
+      {
+        "grupo": 920086,
+        "id": 98
+      },
+      {
+        "grupo": 920086,
+        "id": 96
+      },
+      {
+        "grupo": 920086,
+        "id": 121
+      },
+      {
+        "grupo": 920087,
+        "id": 102
+      },
+      {
+        "grupo": 920087,
+        "id": 119
+      },
+      {
+        "grupo": 920089,
+        "id": 114
+      },
+      {
+        "grupo": 920089,
+        "id": 127
+      },
+      {
+        "grupo": 920088,
+        "id": 122
+      },
+      {
+        "grupo": 920088,
+        "id": 120
+      },
+      {
+        "grupo": 920088,
+        "id": 129
+      },
+      {
+        "grupo": 920091,
+        "id": 128
+      },
+      {
+        "grupo": 920091,
+        "id": 126
+      },
+      {
+        "grupo": 920091,
+        "id": 133
+      },
+      {
+        "grupo": 920090,
+        "id": 132
+      },
+      {
+        "grupo": 920090,
+        "id": 135
+      },
+      {
+        "grupo": 920090,
+        "id": 130
+      },
+      {
+        "grupo": 920092,
+        "id": 138
+      },
+      {
+        "grupo": 920092,
+        "id": 134
+      },
+      {
+        "grupo": 920092,
+        "id": 141
+      },
+      {
+        "grupo": 920093,
+        "id": 144
+      },
+      {
+        "grupo": 920093,
+        "id": 139
+      },
+      {
+        "grupo": 920094,
+        "id": 142
+      },
+      {
+        "grupo": 920094,
+        "id": 140
+      },
+      {
+        "grupo": 920094,
+        "id": 137
+      },
+      {
+        "grupo": 920095,
+        "id": 152
+      },
+      {
+        "grupo": 920095,
+        "id": 148
+      },
+      {
+        "grupo": 920095,
+        "id": 145
+      },
+      {
+        "grupo": 920096,
+        "id": 156
+      },
+      {
+        "grupo": 920096,
+        "id": 154
+      },
+      {
+        "grupo": 920096,
+        "id": 143
+      },
+      {
+        "grupo": 920098,
+        "id": 162
+      },
+      {
+        "grupo": 920098,
+        "id": 160
+      },
+      {
+        "grupo": 920098,
+        "id": 147
+      },
+      {
+        "grupo": 920097,
+        "id": 166
+      },
+      {
+        "grupo": 920097,
+        "id": 164
+      },
+      {
+        "grupo": 920097,
+        "id": 149
+      },
+      {
+        "grupo": 920099,
+        "id": 172
+      },
+      {
+        "grupo": 920099,
+        "id": 170
+      },
+      {
+        "grupo": 920099,
+        "id": 153
+      },
+      {
+        "grupo": 920100,
+        "id": 176
+      },
+      {
+        "grupo": 920100,
+        "id": 174
+      },
+      {
+        "grupo": 920100,
+        "id": 151
+      },
+      {
+        "grupo": 920101,
+        "id": 178
+      },
+      {
+        "grupo": 920101,
+        "id": 157
+      },
+      {
+        "grupo": 920102,
+        "id": 184
+      },
+      {
+        "grupo": 920102,
+        "id": 182
+      },
+      {
+        "grupo": 920102,
+        "id": 155
+      },
+      {
+        "grupo": 920104,
+        "id": 190
+      },
+      {
+        "grupo": 920104,
+        "id": 186
+      },
+      {
+        "grupo": 920104,
+        "id": 159
+      },
+      {
+        "grupo": 920103,
+        "id": 192
+      },
+      {
+        "grupo": 920103,
+        "id": 161
+      },
+      {
+        "grupo": 920105,
+        "id": 196
+      },
+      {
+        "grupo": 920105,
+        "id": 194
+      },
+      {
+        "grupo": 920105,
+        "id": 165
+      },
+      {
+        "grupo": 920106,
+        "id": 198
+      },
+      {
+        "grupo": 920106,
+        "id": 163
+      },
+      {
+        "grupo": 920107,
+        "id": 202
+      },
+      {
+        "grupo": 920107,
+        "id": 200
+      },
+      {
+        "grupo": 920107,
+        "id": 169
+      },
+      {
+        "grupo": 920108,
+        "id": 204
+      },
+      {
+        "grupo": 920108,
+        "id": 167
+      },
+      {
+        "grupo": 920109,
+        "id": 210
+      },
+      {
+        "grupo": 920109,
+        "id": 208
+      },
+      {
+        "grupo": 920109,
+        "id": 173
+      },
+      {
+        "grupo": 920110,
+        "id": 212
+      },
+      {
+        "grupo": 920110,
+        "id": 171
+      },
+      {
+        "grupo": 920111,
+        "id": 218
+      },
+      {
+        "grupo": 920111,
+        "id": 214
+      },
+      {
+        "grupo": 920111,
+        "id": 177
+      },
+      {
+        "grupo": 920112,
+        "id": 220
+      },
+      {
+        "grupo": 920112,
+        "id": 175
+      },
+      {
+        "grupo": 920113,
+        "id": 224
+      },
+      {
+        "grupo": 920113,
+        "id": 222
+      },
+      {
+        "grupo": 920113,
+        "id": 181
+      },
+      {
+        "grupo": 920114,
+        "id": 230
+      },
+      {
+        "grupo": 920114,
+        "id": 179
+      },
+      {
+        "grupo": 920115,
+        "id": 234
+      },
+      {
+        "grupo": 920115,
+        "id": 232
+      },
+      {
+        "grupo": 920115,
+        "id": 185
+      },
+      {
+        "grupo": 920116,
+        "id": 236
+      },
+      {
+        "grupo": 920116,
+        "id": 183
+      },
+      {
+        "grupo": 920117,
+        "id": 242
+      },
+      {
+        "grupo": 920117,
+        "id": 238
+      },
+      {
+        "grupo": 920117,
+        "id": 189
+      },
+      {
+        "grupo": 920118,
+        "id": 244
+      },
+      {
+        "grupo": 920118,
+        "id": 187
+      },
+      {
+        "grupo": 920119,
+        "id": 248
+      },
+      {
+        "grupo": 920119,
+        "id": 246
+      },
+      {
+        "grupo": 920119,
+        "id": 193
+      },
+      {
+        "grupo": 920120,
+        "id": 250
+      },
+      {
+        "grupo": 920120,
+        "id": 191
+      },
+      {
+        "grupo": 920121,
+        "id": 90
+      },
+      {
+        "grupo": 920121,
+        "id": 72
+      },
+      {
+        "grupo": 920121,
+        "id": 197
+      },
+      {
+        "grupo": 920122,
+        "id": 252
+      },
+      {
+        "grupo": 920122,
+        "id": 195
+      },
+      {
+        "grupo": 920122,
+        "id": 90
+      }
+    ],
+    "qsa": [
+      {
+        "titular": 116,
+        "socio": 111,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 116,
+        "socio": 115,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 62,
+        "socio": 111,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 62,
+        "socio": 115,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 88,
+        "socio": 111,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 88,
+        "socio": 115,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 92,
+        "socio": 215,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 92,
+        "socio": 101,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 66,
+        "socio": 215,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 66,
+        "socio": 101,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 64,
+        "socio": 215,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 64,
+        "socio": 101,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 82,
+        "socio": 103,
+        "percentual": "60.00"
+      },
+      {
+        "titular": 82,
+        "socio": 68,
+        "percentual": "40.00"
+      },
+      {
+        "titular": 104,
+        "socio": 109,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 104,
+        "socio": 105,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 106,
+        "socio": 68,
+        "percentual": "49.99"
+      },
+      {
+        "titular": 106,
+        "socio": 113,
+        "percentual": "50.01"
+      },
+      {
+        "titular": 80,
+        "socio": 70,
+        "percentual": "70.00"
+      },
+      {
+        "titular": 80,
+        "socio": 107,
+        "percentual": "30.00"
+      },
+      {
+        "titular": 76,
+        "socio": 68,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 102,
+        "socio": 119,
+        "percentual": "60.00"
+      },
+      {
+        "titular": 102,
+        "socio": 86,
+        "percentual": "40.00"
+      },
+      {
+        "titular": 98,
+        "socio": 94,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 96,
+        "socio": 86,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 94,
+        "socio": 117,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 122,
+        "socio": 112,
+        "percentual": "70.00"
+      },
+      {
+        "titular": 122,
+        "socio": 123,
+        "percentual": "30.00"
+      },
+      {
+        "titular": 120,
+        "socio": 108,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 114,
+        "socio": 127,
+        "percentual": "60.00"
+      },
+      {
+        "titular": 114,
+        "socio": 108,
+        "percentual": "40.00"
+      },
+      {
+        "titular": 132,
+        "socio": 133,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 132,
+        "socio": 135,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 130,
+        "socio": 133,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 130,
+        "socio": 135,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 128,
+        "socio": 133,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 128,
+        "socio": 135,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 126,
+        "socio": 133,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 126,
+        "socio": 135,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 124,
+        "socio": 131,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 144,
+        "socio": 141,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 144,
+        "socio": 139,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 142,
+        "socio": 141,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 142,
+        "socio": 139,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 140,
+        "socio": 141,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 140,
+        "socio": 139,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 138,
+        "socio": 141,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 138,
+        "socio": 139,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 134,
+        "socio": 141,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 134,
+        "socio": 139,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 156,
+        "socio": 145,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 156,
+        "socio": 143,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 154,
+        "socio": 145,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 154,
+        "socio": 143,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 152,
+        "socio": 145,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 152,
+        "socio": 143,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 148,
+        "socio": 145,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 148,
+        "socio": 143,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 166,
+        "socio": 147,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 166,
+        "socio": 149,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 164,
+        "socio": 147,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 164,
+        "socio": 149,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 162,
+        "socio": 147,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 162,
+        "socio": 149,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 160,
+        "socio": 147,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 160,
+        "socio": 149,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 176,
+        "socio": 153,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 176,
+        "socio": 151,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 174,
+        "socio": 153,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 174,
+        "socio": 151,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 172,
+        "socio": 153,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 172,
+        "socio": 151,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 170,
+        "socio": 153,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 170,
+        "socio": 151,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 184,
+        "socio": 157,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 184,
+        "socio": 155,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 182,
+        "socio": 157,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 182,
+        "socio": 155,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 178,
+        "socio": 157,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 178,
+        "socio": 155,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 192,
+        "socio": 159,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 192,
+        "socio": 161,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 190,
+        "socio": 159,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 190,
+        "socio": 161,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 186,
+        "socio": 159,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 186,
+        "socio": 161,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 198,
+        "socio": 165,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 196,
+        "socio": 165,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 194,
+        "socio": 165,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 204,
+        "socio": 169,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 204,
+        "socio": 167,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 202,
+        "socio": 169,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 202,
+        "socio": 167,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 200,
+        "socio": 169,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 200,
+        "socio": 167,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 212,
+        "socio": 173,
+        "percentual": "50.01"
+      },
+      {
+        "titular": 212,
+        "socio": 171,
+        "percentual": "49.99"
+      },
+      {
+        "titular": 210,
+        "socio": 173,
+        "percentual": "49.99"
+      },
+      {
+        "titular": 210,
+        "socio": 171,
+        "percentual": "50.01"
+      },
+      {
+        "titular": 208,
+        "socio": 173,
+        "percentual": "50.01"
+      },
+      {
+        "titular": 208,
+        "socio": 171,
+        "percentual": "49.99"
+      },
+      {
+        "titular": 220,
+        "socio": 175,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 218,
+        "socio": 175,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 214,
+        "socio": 177,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 230,
+        "socio": 181,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 230,
+        "socio": 179,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 224,
+        "socio": 181,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 224,
+        "socio": 179,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 222,
+        "socio": 181,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 222,
+        "socio": 179,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 236,
+        "socio": 185,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 236,
+        "socio": 183,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 232,
+        "socio": 185,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 232,
+        "socio": 183,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 244,
+        "socio": 189,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 244,
+        "socio": 187,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 242,
+        "socio": 189,
+        "percentual": "49.00"
+      },
+      {
+        "titular": 242,
+        "socio": 187,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 238,
+        "socio": 189,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 238,
+        "socio": 187,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 250,
+        "socio": 193,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 248,
+        "socio": 193,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 246,
+        "socio": 193,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 252,
+        "socio": 197,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 252,
+        "socio": 195,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 90,
+        "socio": 197,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 90,
+        "socio": 195,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 72,
+        "socio": 197,
+        "percentual": "50.00"
+      },
+      {
+        "titular": 72,
+        "socio": 195,
+        "percentual": "50.00"
+      }
+    ]
+  },
+  "politica": "Somente os três conjuntos auxiliares podem ser preparados. Dados fixos são somente leitura. Não há repetição de documento entre solicitações distintas da mesma rodada integrada; trilha isolada não cria solicitações no Backend."
+}
