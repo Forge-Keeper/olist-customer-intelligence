@@ -5,7 +5,8 @@ A revisão v1.5, na pasta `revisao_dv/`, é o planejamento vigente. Os arquivos 
 ## Arquivos vigentes
 - `revisao_dv/docs/PLANO_TESTES_DV.md`: escopo e critérios de aceite.
 - `revisao_dv/docs/RESUMO_COBERTURA_POR_RODADA.md`: lista de casos por rodada, objetivo e impedimentos.
-- `revisao_dv/docs/MATRIZ_TESTES_DV.csv`: 237 etapas.
+- `revisao_dv/docs/Matriz_Testes_DV_v1.5.xlsx`: planilha vigente (resumo, matriz e orientações).
+- `revisao_dv/docs/MATRIZ_TESTES_DV.csv`: 237 etapas e detalhes das condições.
 - `revisao_dv/docs/RESUMO_RODADAS.csv`: dimensionamento.
 - `revisao_dv/dados/rodadas/`: 21 rodadas integradas R e 6 conjuntos de ensaios isolados T, exclusivamente DV.
 - `revisao_dv/materializar_rodada.py`: materialização das três massas auxiliares a partir das três listas fixas, sem escrita.
