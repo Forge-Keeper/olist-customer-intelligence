@@ -5,3 +5,5 @@ Versão de compartilhamento sem documentos cadastrais ou código corporativo. Co
 Para revisar as condições por cenário, consulte docs/GUIA_CATALOGO.md e docs/CATALOGO_CENARIOS_DV.csv ou JSON. Documentos Office entregues separadamente; o repositório mantém fontes Markdown/CSV/JSON.
 
 Resumo para alinhamento das equipes: [Cobertura por rodada](docs/RESUMO_COBERTURA_POR_RODADA.md), com códigos e objetivos dos casos, separado por estado.
+
+Atualização 30/11/2026: [Auditoria cadastral PF](docs/AUDITORIA_PF_20261130.md). Cadastro PF integral recuperado; documentos individuais permanecem apenas na referência privada. Matriz pública e alocações inalteradas; campanha não liberada.
