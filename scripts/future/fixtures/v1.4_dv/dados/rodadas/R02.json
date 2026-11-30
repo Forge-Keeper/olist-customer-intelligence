@@ -1,0 +1,1396 @@
+{
+  "rodada": "R02",
+  "ambiente": "DV",
+  "estado": "PLANEJAMENTO_NAO_EXECUTAVEL",
+  "casos": [
+    {
+      "cenario": "F01",
+      "estado": "SEGREGADO",
+      "lote": null,
+      "motivos": [
+        "SOLICITACAO_SEM_COMPONENTES"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F01-01",
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F02",
+      "estado": "CANDIDATO",
+      "lote": 1,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F02-01",
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [
+            281
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F03",
+      "estado": "CANDIDATO",
+      "lote": 2,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F03-01",
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [
+            101,
+            283
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F04",
+      "estado": "CANDIDATO",
+      "lote": 3,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F04-01",
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [
+            103,
+            105,
+            285
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F05",
+      "estado": "CANDIDATO",
+      "lote": 4,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F05-01",
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [
+            112
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F07",
+      "estado": "CANDIDATO",
+      "lote": 5,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F07-01",
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [
+            62,
+            107,
+            109
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F08",
+      "estado": "CANDIDATO",
+      "lote": 6,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F08-01",
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [
+            64,
+            111,
+            113,
+            115
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F09",
+      "estado": "CANDIDATO",
+      "lote": 7,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F09-01",
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [
+            66,
+            118
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F10",
+      "estado": "CANDIDATO",
+      "lote": 8,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F10-01",
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [
+            68,
+            70,
+            117
+          ],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F11",
+      "estado": "CANDIDATO",
+      "lote": 9,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F11-01",
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [
+            72,
+            74,
+            119,
+            121
+          ],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F12",
+      "estado": "CANDIDATO",
+      "lote": 10,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F12-01",
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [
+            76,
+            78,
+            123,
+            125,
+            127
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F13",
+      "estado": "CANDIDATO",
+      "lote": 11,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F13-01",
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [
+            80,
+            82,
+            120
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F14",
+      "estado": "CANDIDATO",
+      "lote": 12,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F14-01",
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [
+            84,
+            86,
+            88,
+            129
+          ],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F15",
+      "estado": "CANDIDATO",
+      "lote": 13,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F15-01",
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [
+            90,
+            92,
+            94,
+            131,
+            133
+          ],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F16",
+      "estado": "CANDIDATO",
+      "lote": 14,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F16-01",
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [
+            96,
+            98,
+            100,
+            135,
+            137,
+            139
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F17",
+      "estado": "SEGREGADO",
+      "lote": null,
+      "motivos": [
+        "SOLICITACAO_SEM_COMPONENTES"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F17-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F18",
+      "estado": "CANDIDATO",
+      "lote": 15,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F18-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            141
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F19",
+      "estado": "CANDIDATO",
+      "lote": 16,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F19-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            143,
+            145
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F20",
+      "estado": "CANDIDATO",
+      "lote": 17,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F20-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            147,
+            149,
+            151
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F21",
+      "estado": "CANDIDATO",
+      "lote": 18,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F21-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            102
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F23",
+      "estado": "CANDIDATO",
+      "lote": 19,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F23-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            104,
+            153,
+            155
+          ],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F24",
+      "estado": "CANDIDATO",
+      "lote": 20,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F24-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            106,
+            157,
+            159,
+            161
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F25",
+      "estado": "CANDIDATO",
+      "lote": 21,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F25-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            108,
+            110
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F26",
+      "estado": "CANDIDATO",
+      "lote": 22,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F26-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            114,
+            116,
+            163
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F27",
+      "estado": "CANDIDATO",
+      "lote": 23,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F27-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            122,
+            124,
+            165,
+            167
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F28",
+      "estado": "CANDIDATO",
+      "lote": 24,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F28-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            126,
+            128,
+            169,
+            171,
+            173
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F29",
+      "estado": "CANDIDATO",
+      "lote": 25,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F29-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            130,
+            132,
+            134
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F30",
+      "estado": "CANDIDATO",
+      "lote": 26,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F30-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            136,
+            138,
+            140,
+            175
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F31",
+      "estado": "CANDIDATO",
+      "lote": 27,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F31-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            142,
+            144,
+            146,
+            177,
+            179
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F32",
+      "estado": "CANDIDATO",
+      "lote": 28,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F32-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            148,
+            150,
+            152,
+            181,
+            183,
+            185
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F33",
+      "estado": "SEGREGADO",
+      "lote": null,
+      "motivos": [
+        "SOLICITACAO_SEM_COMPONENTES"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-F33-01",
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F34",
+      "estado": "CANDIDATO",
+      "lote": 29,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F34-01",
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo_referencia": null,
+          "componentes": [
+            187
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F35",
+      "estado": "CANDIDATO",
+      "lote": 30,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F35-01",
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo_referencia": null,
+          "componentes": [
+            189,
+            191
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F36",
+      "estado": "CANDIDATO",
+      "lote": 31,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F36-01",
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo_referencia": null,
+          "componentes": [
+            193,
+            195,
+            197
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F37",
+      "estado": "CANDIDATO",
+      "lote": 32,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F37-01",
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo_referencia": null,
+          "componentes": [
+            154
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F38",
+      "estado": "CANDIDATO",
+      "lote": 33,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F38-01",
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo_referencia": null,
+          "componentes": [
+            156,
+            199
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F39",
+      "estado": "CANDIDATO",
+      "lote": 34,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F39-01",
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo_referencia": null,
+          "componentes": [
+            158,
+            201,
+            203
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F40",
+      "estado": "CANDIDATO",
+      "lote": 35,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F40-01",
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo_referencia": null,
+          "componentes": [
+            160,
+            205,
+            207,
+            209
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F41",
+      "estado": "CANDIDATO",
+      "lote": 36,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F41-01",
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo_referencia": null,
+          "componentes": [
+            162,
+            164
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F42",
+      "estado": "CANDIDATO",
+      "lote": 37,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F42-01",
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo_referencia": null,
+          "componentes": [
+            166,
+            168,
+            211
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F43",
+      "estado": "CANDIDATO",
+      "lote": 38,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F43-01",
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo_referencia": null,
+          "componentes": [
+            170,
+            172,
+            213,
+            215
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F44",
+      "estado": "CANDIDATO",
+      "lote": 39,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F44-01",
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo_referencia": null,
+          "componentes": [
+            174,
+            176,
+            217,
+            219,
+            221
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F45",
+      "estado": "CANDIDATO",
+      "lote": 40,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F45-01",
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo_referencia": null,
+          "componentes": [
+            178,
+            180,
+            182
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F46",
+      "estado": "CANDIDATO",
+      "lote": 41,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F46-01",
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo_referencia": null,
+          "componentes": [
+            184,
+            186,
+            188,
+            223
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F47",
+      "estado": "CANDIDATO",
+      "lote": 42,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F47-01",
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo_referencia": null,
+          "componentes": [
+            190,
+            192,
+            194,
+            225,
+            227
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "F48",
+      "estado": "CANDIDATO",
+      "lote": 43,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-F48-01",
+          "acao": 1,
+          "tipo_grupo": 6,
+          "grupo_referencia": null,
+          "componentes": [
+            196,
+            198,
+            200,
+            229,
+            231,
+            233
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "FX01",
+      "estado": "CANDIDATO",
+      "lote": 44,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-FX01-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            202,
+            235
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "FX02",
+      "estado": "CANDIDATO",
+      "lote": 45,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-FX02-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            204,
+            237
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "FX03",
+      "estado": "CANDIDATO",
+      "lote": 46,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-FX03-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            206,
+            239
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "FX04",
+      "estado": "CANDIDATO",
+      "lote": 47,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-FX04-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            208,
+            241
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "FX05",
+      "estado": "CANDIDATO",
+      "lote": 48,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-FX05-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            210,
+            243
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "FX06",
+      "estado": "CANDIDATO",
+      "lote": 49,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-FX06-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            212,
+            245
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "FX07",
+      "estado": "CANDIDATO",
+      "lote": 50,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-FX07-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            214,
+            247
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "FX08",
+      "estado": "CANDIDATO",
+      "lote": 51,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-FX08-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            216,
+            249
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "FX09",
+      "estado": "CANDIDATO",
+      "lote": 52,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-FX09-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            218,
+            251
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "FX10",
+      "estado": "CANDIDATO",
+      "lote": 53,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-FX10-01",
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [
+            220,
+            222,
+            253
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "FX11",
+      "estado": "CANDIDATO",
+      "lote": 54,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-FX11-01",
+          "acao": 1,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [
+            224,
+            226,
+            255
+          ],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        },
+        {
+          "etapa": "E2E-FX11-02",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            228,
+            257
+          ],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "FX12",
+      "estado": "CANDIDATO",
+      "lote": 55,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-FX12-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            230,
+            259
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "FX13",
+      "estado": "CANDIDATO",
+      "lote": 56,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-FX13-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            232,
+            261
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "FX14",
+      "estado": "CANDIDATO",
+      "lote": 57,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-FX14-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            234,
+            263
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "B24",
+      "estado": "BLOQUEADO",
+      "lote": 58,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-B24-01",
+          "acao": 1,
+          "tipo_grupo": null,
+          "grupo_referencia": null,
+          "componentes": [
+            265
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "B25",
+      "estado": "BLOQUEADO",
+      "lote": 59,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-B25-01",
+          "acao": 1,
+          "tipo_grupo": null,
+          "grupo_referencia": null,
+          "componentes": [
+            236
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "B26",
+      "estado": "BLOQUEADO",
+      "lote": 60,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-B26-01",
+          "acao": 1,
+          "tipo_grupo": null,
+          "grupo_referencia": null,
+          "componentes": [
+            238,
+            267,
+            269,
+            271
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    }
+  ]
+}

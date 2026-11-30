@@ -1,0 +1,506 @@
+{
+  "rodada": "R06",
+  "ambiente": "DV",
+  "estado": "PLANEJAMENTO_NAO_EXECUTAVEL",
+  "casos": [
+    {
+      "cenario": "C01",
+      "estado": "SEGREGADO",
+      "lote": null,
+      "motivos": [
+        "REUTILIZACAO_INTENCIONAL_ENTRE_SOLICITACOES"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-C01-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        },
+        {
+          "etapa": "E2E-C01-02",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "C02",
+      "estado": "CANDIDATO",
+      "lote": 1,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-C02-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            112,
+            281
+          ],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        },
+        {
+          "etapa": "E2E-C02-02",
+          "acao": 2,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            118
+          ],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "C03",
+      "estado": "SEGREGADO",
+      "lote": null,
+      "motivos": [
+        "REUTILIZACAO_INTENCIONAL_ENTRE_SOLICITACOES"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-C03-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        },
+        {
+          "etapa": "E2E-C03-02",
+          "acao": 3,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "C04",
+      "estado": "CANDIDATO",
+      "lote": 2,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-C04-01",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            62,
+            101
+          ],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        },
+        {
+          "etapa": "E2E-C04-02",
+          "acao": 4,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            92,
+            115
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "C05",
+      "estado": "SEGREGADO",
+      "lote": null,
+      "motivos": [
+        "REUTILIZACAO_INTENCIONAL_ENTRE_SOLICITACOES"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-C05-01",
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        },
+        {
+          "etapa": "E2E-C05-02",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "C06",
+      "estado": "SEGREGADO",
+      "lote": null,
+      "motivos": [
+        "REUTILIZACAO_INTENCIONAL_ENTRE_SOLICITACOES"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-C06-01",
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        },
+        {
+          "etapa": "E2E-C06-02",
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "C07",
+      "estado": "SEGREGADO",
+      "lote": null,
+      "motivos": [
+        "REUTILIZACAO_INTENCIONAL_ENTRE_SOLICITACOES"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-C07-01",
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        },
+        {
+          "etapa": "E2E-C07-02",
+          "acao": 3,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "C08",
+      "estado": "CANDIDATO",
+      "lote": 3,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-C08-01",
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo_referencia": 910106,
+          "componentes": [
+            64
+          ],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        },
+        {
+          "etapa": "E2E-C08-02",
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo_referencia": 910106,
+          "componentes": [
+            66,
+            103
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "C09",
+      "estado": "CANDIDATO",
+      "lote": 4,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-C09-01",
+          "acao": 3,
+          "tipo_grupo": 1,
+          "grupo_referencia": 910106,
+          "componentes": [
+            84
+          ],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        },
+        {
+          "etapa": "E2E-C09-02",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [
+            68,
+            105
+          ],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "C10",
+      "estado": "SEGREGADO",
+      "lote": null,
+      "motivos": [
+        "REUTILIZACAO_INTENCIONAL_ENTRE_SOLICITACOES"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-C10-01",
+          "acao": 3,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        },
+        {
+          "etapa": "E2E-C10-02",
+          "acao": 2,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "C11",
+      "estado": "SEGREGADO",
+      "lote": null,
+      "motivos": [
+        "REUTILIZACAO_INTENCIONAL_ENTRE_SOLICITACOES"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-C11-01",
+          "acao": 3,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        },
+        {
+          "etapa": "E2E-C11-02",
+          "acao": 3,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "C12",
+      "estado": "CANDIDATO",
+      "lote": 5,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-C12-01",
+          "acao": 3,
+          "tipo_grupo": 1,
+          "grupo_referencia": 910106,
+          "componentes": [
+            70
+          ],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        },
+        {
+          "etapa": "E2E-C12-02",
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo_referencia": 910106,
+          "componentes": [
+            72,
+            107
+          ],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "C13",
+      "estado": "SEGREGADO",
+      "lote": null,
+      "motivos": [
+        "REUTILIZACAO_INTENCIONAL_ENTRE_SOLICITACOES"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-C13-01",
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        },
+        {
+          "etapa": "E2E-C13-02",
+          "acao": 1,
+          "tipo_grupo": 5,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "C14",
+      "estado": "CANDIDATO",
+      "lote": 6,
+      "motivos": [],
+      "passos": [
+        {
+          "etapa": "E2E-C14-01",
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo_referencia": 910106,
+          "componentes": [
+            74,
+            109
+          ],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        },
+        {
+          "etapa": "E2E-C14-02",
+          "acao": 2,
+          "tipo_grupo": 1,
+          "grupo_referencia": 910106,
+          "componentes": [
+            76
+          ],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "C15",
+      "estado": "SEGREGADO",
+      "lote": null,
+      "motivos": [
+        "REUTILIZACAO_INTENCIONAL_ENTRE_SOLICITACOES"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-C15-01",
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        },
+        {
+          "etapa": "E2E-C15-02",
+          "acao": 3,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "cenario": "C16",
+      "estado": "SEGREGADO",
+      "lote": null,
+      "motivos": [
+        "REUTILIZACAO_INTENCIONAL_ENTRE_SOLICITACOES"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-C16-01",
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "APROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        },
+        {
+          "etapa": "E2E-C16-02",
+          "acao": 4,
+          "tipo_grupo": 1,
+          "grupo_referencia": null,
+          "componentes": [],
+          "esperado_motor": "REPROVADO",
+          "documentos": null,
+          "estado_execucao": "NOT_RUN"
+        }
+      ]
+    }
+  ]
+}
