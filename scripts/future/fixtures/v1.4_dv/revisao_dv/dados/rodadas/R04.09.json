@@ -1,0 +1,338 @@
+{
+  "versao": "1.5",
+  "rodada": "R04.09",
+  "ambiente": "DV",
+  "fase": 4,
+  "objetivo": "Exclusão",
+  "rota": "E2E_DV",
+  "estado": "PLANEJADO_NAO_EXECUTADO",
+  "casos": [
+    {
+      "cenario": "E23",
+      "descricao": "Excluir ambas as PJs do Normal",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 1,
+      "identidades_reservadas": [
+        101,
+        105,
+        110,
+        113,
+        115,
+        206
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 206,
+          "tipo": "PJ",
+          "resp": false,
+          "statusQualquer": [
+            "BAIXADA",
+            "INAPTA"
+          ]
+        },
+        {
+          "id": 110,
+          "tipo": "PJ",
+          "resp": false,
+          "statusQualquer": [
+            "BAIXADA",
+            "INAPTA"
+          ]
+        },
+        {
+          "id": 105,
+          "tipo": "PF"
+        },
+        {
+          "id": 101,
+          "tipo": "PF"
+        },
+        {
+          "id": 113,
+          "tipo": "PF"
+        },
+        {
+          "id": 115,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [
+        "QSA auxiliar de referência criado para titular sem quadro recuperado",
+        "Composição/exclusão: BAIXADA ou INAPTA são equivalentes para a regra de elegibilidade; testes literais separados preservados"
+      ],
+      "impedimentos": [],
+      "gates": [
+        "Conferir flag de responsabilidade no enriquecimento; filtro de filial recuperado não coincide com a massa fixa",
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-E23-01",
+          "passo": 1,
+          "acao": 3,
+          "tipo_grupo": 1,
+          "grupo": 920071,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            206,
+            110
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "cancelamento_ge_sem_pj",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 206,
+              "esperado": "APROVADO"
+            },
+            {
+              "id": 110,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              206,
+              110,
+              105
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 206,
+                "campo": "rsit_docto_recta",
+                "valor": "BAIXADA"
+              },
+              {
+                "id": 110,
+                "campo": "rsit_docto_recta",
+                "valor": "BAIXADA"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [
+              {
+                "id": 206,
+                "modo": "SEM_REGISTRO",
+                "flag_esperada": false
+              },
+              {
+                "id": 110,
+                "modo": "SEM_REGISTRO",
+                "flag_esperada": false
+              }
+            ],
+            "acoes_mesmo_pedido": [
+              {
+                "id": 206,
+                "inclusao": false,
+                "grupo_destino": null
+              },
+              {
+                "id": 110,
+                "inclusao": false,
+                "grupo_destino": null
+              }
+            ],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    },
+    {
+      "cenario": "E04",
+      "descricao": "Normal com 2 PJ, remove uma",
+      "rota": "E2E_DV",
+      "estado": "CANDIDATO_CONDICIONADO",
+      "lote": 2,
+      "identidades_reservadas": [
+        64,
+        103,
+        107,
+        109,
+        254
+      ],
+      "condicoes_dados_fixos": [
+        {
+          "id": 254,
+          "tipo": "PJ",
+          "resp": false,
+          "statusQualquer": [
+            "BAIXADA",
+            "INAPTA"
+          ]
+        },
+        {
+          "id": 64,
+          "tipo": "PJ"
+        },
+        {
+          "id": 103,
+          "tipo": "PF"
+        },
+        {
+          "id": 109,
+          "tipo": "PF"
+        },
+        {
+          "id": 107,
+          "tipo": "PF"
+        }
+      ],
+      "adaptacoes": [
+        "Composição/exclusão: BAIXADA ou INAPTA são equivalentes para a regra de elegibilidade; testes literais separados preservados"
+      ],
+      "impedimentos": [],
+      "gates": [
+        "Conferir flag de responsabilidade no enriquecimento; filtro de filial recuperado não coincide com a massa fixa",
+        "Oráculo funcional/efeitos a homologar"
+      ],
+      "passos": [
+        {
+          "etapa": "E2E-E04-01",
+          "passo": 1,
+          "acao": 3,
+          "tipo_grupo": 1,
+          "grupo": 920072,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "componentes": [
+            254
+          ],
+          "esperado_motor": "APROVADO",
+          "regra_referencia": "conversao_normal_isolado",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "esperado_por_componente": [
+            {
+              "id": 254,
+              "esperado": "APROVADO"
+            }
+          ],
+          "precondicoes": {
+            "vinculos_antes": [
+              254,
+              64,
+              103
+            ],
+            "vinculos_secundarios_antes": [],
+            "qsa": [],
+            "cadastro_referencia_nao_alterar": [
+              {
+                "id": 254,
+                "campo": "rsit_docto_recta",
+                "valor": "BAIXADA"
+              }
+            ],
+            "responsabilidade_referencia_nao_alterar": [
+              {
+                "id": 254,
+                "modo": "SEM_REGISTRO",
+                "flag_esperada": false
+              }
+            ],
+            "acoes_mesmo_pedido": [
+              {
+                "id": 254,
+                "inclusao": false,
+                "grupo_destino": null
+              }
+            ],
+            "vinculos": []
+          },
+          "preparo_intermediario": null,
+          "estado_execucao": "NOT_RUN",
+          "observacao": "Conferir dados, disponibilidade e oráculo antes de submeter."
+        }
+      ]
+    }
+  ],
+  "quantidade_casos": 2,
+  "quantidade_etapas": 2,
+  "quantidade_documentos_submissao": 3,
+  "identidades_reservadas": [
+    64,
+    101,
+    103,
+    105,
+    107,
+    109,
+    110,
+    113,
+    115,
+    206,
+    254
+  ],
+  "massa_auxiliar": {
+    "grupos": [
+      {
+        "id": 920071,
+        "tipo": 1,
+        "nome": "GE TESTE 920071"
+      },
+      {
+        "id": 920072,
+        "tipo": 1,
+        "nome": "GE TESTE 920072"
+      }
+    ],
+    "componentes": [
+      {
+        "grupo": 920071,
+        "id": 206
+      },
+      {
+        "grupo": 920071,
+        "id": 110
+      },
+      {
+        "grupo": 920071,
+        "id": 105
+      },
+      {
+        "grupo": 920072,
+        "id": 254
+      },
+      {
+        "grupo": 920072,
+        "id": 64
+      },
+      {
+        "grupo": 920072,
+        "id": 103
+      }
+    ],
+    "qsa": [
+      {
+        "titular": 206,
+        "socio": 101,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 110,
+        "socio": 113,
+        "percentual": "60.00"
+      },
+      {
+        "titular": 110,
+        "socio": 115,
+        "percentual": "40.00"
+      },
+      {
+        "titular": 254,
+        "socio": 109,
+        "percentual": "100.00"
+      },
+      {
+        "titular": 64,
+        "socio": 107,
+        "percentual": "100.00"
+      }
+    ]
+  },
+  "politica": "Somente os três conjuntos auxiliares podem ser preparados. Dados fixos são somente leitura. Não há repetição de documento entre solicitações distintas da mesma rodada integrada; trilha isolada não cria solicitações no Backend."
+}
