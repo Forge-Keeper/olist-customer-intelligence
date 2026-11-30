@@ -1,9 +1,14 @@
-# GRUP v1.4 RC1 — pacote DV
+# Campanha de testes — DV
 
-Versão de compartilhamento sem documentos cadastrais ou código corporativo. Comece por docs/PLANO_TESTES_DV.md; apresentação em Markdown (docs/APRESENTACAO.md), roteiro em docs/ROTEIRO_EXECUCAO_DV.md, matriz e controle em CSV compatível com Excel. Sete JSONs de planejamento, exclusivamente DV, não executáveis. Nenhum teste funcional realizado. A fonte interna e os overlays completos ficam no ambiente autorizado. A v1.3 e a v2.0 não foram alteradas.
+A revisão v1.5, na pasta `revisao_dv/`, é o planejamento vigente. Os arquivos da v1.4 na pasta original são históricos e não devem ser utilizados na preparação ou submissão de solicitações.
 
-Para revisar as condições por cenário, consulte docs/GUIA_CATALOGO.md e docs/CATALOGO_CENARIOS_DV.csv ou JSON. Documentos Office entregues separadamente; o repositório mantém fontes Markdown/CSV/JSON.
+## Arquivos vigentes
+- `revisao_dv/docs/PLANO_TESTES_DV.md`: escopo e critérios de aceite.
+- `revisao_dv/docs/RESUMO_COBERTURA_POR_RODADA.md`: lista de casos por rodada, objetivo e impedimentos.
+- `revisao_dv/docs/MATRIZ_TESTES_DV.csv`: 237 etapas.
+- `revisao_dv/docs/RESUMO_RODADAS.csv`: dimensionamento.
+- `revisao_dv/dados/rodadas/`: 21 rodadas integradas R e 6 conjuntos de ensaios isolados T, exclusivamente DV.
+- `revisao_dv/materializar_rodada.py`: materialização das três massas auxiliares a partir das três listas fixas, sem escrita.
+- `revisao_dv/docs/INTEGRACAO_DV.md`: roteiro e condições de execução.
 
-Resumo para alinhamento das equipes: [Cobertura por rodada](docs/RESUMO_COBERTURA_POR_RODADA.md), com códigos e objetivos dos casos, separado por estado.
-
-Atualização 30/11/2026: [Auditoria cadastral PF](docs/AUDITORIA_PF_20261130.md). Cadastro PF integral recuperado; documentos individuais permanecem apenas na referência privada. Matriz pública e alocações inalteradas; campanha não liberada.
+217 casos, 237 etapas, 174 casos integrados e 43 isolados. Conferência após publicação: os 27 arquivos foram lidos, 217 casos e 237 etapas contabilizados; 367 ocorrências de documentos nas rodadas integradas, zero duplicações documentais na mesma rodada. A trilha isolada não contém componentes para submissão. Nenhum teste funcional executado. A disponibilidade e liberação dos documentos entre rodadas, a flag de responsabilidade e a integração física ainda exigem validação.

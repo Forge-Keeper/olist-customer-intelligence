@@ -1,0 +1,15 @@
+{
+  "ambiente": "DV",
+  "rodadas_integradas": 21,
+  "conjuntos_isolados": 6,
+  "arquivos_rodadas_verificados": 27,
+  "casos_verificados": 217,
+  "etapas_verificadas": 237,
+  "ocorrencias_documentos_integrados": 367,
+  "colisoes_documentais_na_rodada": 0,
+  "chaves_auxiliares_integradas": "PASS",
+  "trilha_isolada_sem_submissao": "PASS",
+  "execucao_funcional": "NOT_RUN",
+  "preparo_fisico": "NOT_RUN",
+  "integracao_job": "PENDENTE"
+}
