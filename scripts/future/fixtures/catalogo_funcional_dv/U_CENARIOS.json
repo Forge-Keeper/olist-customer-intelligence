@@ -1,0 +1,3938 @@
+{
+  "ambiente": "DV",
+  "versao": "catalogo-funcional-1.0",
+  "categoria": "Unificação",
+  "quantidade_cenarios": 30,
+  "quantidade_etapas": 30,
+  "cenarios": [
+    {
+      "cenario": "U01",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_4",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_5",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U01-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1",
+            "PJ_2"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_4",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_3",
+            "PJ_4",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1",
+            "PJ_2"
+          ],
+          "condicoes_vinculos": [
+            {
+              "grupo": "GE_2",
+              "papel": "PJ_2",
+              "condicao": "VINCULO_PRESENTE"
+            },
+            {
+              "grupo": "GE_2",
+              "papel": "PJ_5",
+              "condicao": "VINCULO_AUSENTE"
+            }
+          ],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_grupo_economico",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Controle comum 50/50 em todas as PJs; conferir eventos e tipo final",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U02",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U02-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_grupo_economico",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Controle comum 50/50 em todas as PJs; conferir eventos e tipo final",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U03",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_4",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 6
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U03-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_4",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_3",
+            "PJ_4",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_grupo_economico",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Controle comum 50/50 em todas as PJs; conferir eventos e tipo final",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U04",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U04-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_grupo_economico",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Primário Isolado não atende o requisito atual de >=2 PJ no próprio GE",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U05",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U05-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_grupo_economico",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Primário Isolado não atende o requisito atual de >=2 PJ no próprio GE",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U06",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 6
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U06-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_grupo_economico",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Primário Isolado não atende o requisito atual de >=2 PJ no próprio GE",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U07",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_4",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 6
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U07-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_4",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_3",
+            "PJ_4",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_grupo_economico",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Controle comum 50/50 em todas as PJs; conferir eventos e tipo final",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U08",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 6
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U08-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_grupo_economico",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Controle comum 50/50 em todas as PJs; conferir eventos e tipo final",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U09",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_4",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 6
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 6
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U09-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_4",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_3",
+            "PJ_4",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_grupo_economico",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Controle comum 50/50 em todas as PJs; conferir eventos e tipo final",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U10",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U10-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Apenas a PF primária controla todas as PJs",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U11",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U11-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Duas PFs com 50% em todas as PJs",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U12",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U12-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "49.99"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.01"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.01"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "49.99"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.01"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "49.99"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Sem PF com >=50% em todas as PJs",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U13",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U13-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Sem controlador comum para todas as PJs",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U14",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U14-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Dois controladores 50/50",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U15",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U15-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": []
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "QSA ausente de uma PJ",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U16",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U16-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "49.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "QSA 99% de uma PJ",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U17",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U17-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "QSA com repetição e total 150%",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U18",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U18-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "PF secundária não elegível",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U19",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U19-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [
+            {
+              "grupo": "GE_2",
+              "papel": "PJ_2",
+              "condicao": "VINCULO_PRESENTE"
+            }
+          ],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "left_anti_componentes_unificacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Sobreposição PJ_2 entre primário e secundário no snapshot",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U20",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_4",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_5",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        },
+        {
+          "papel": "GE_3",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 6
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U20-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2",
+            "GE_3"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1",
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "quantidade_componentes": 5,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_4",
+              "socios": [
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_5",
+              "socios": [
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_4",
+            "PJ_5",
+            "PF_3"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Unificação de três grupos com terceira PF potencialmente não elegível",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U21",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "INEXISTENTE",
+          "tipo_referencia_historico": null
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-U21-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": null,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "flag_ge_primario",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "regra_tecnica": "flag_ge_primario",
+          "objetivo": "Primário ausente; confirmar falha controlada | Código inexistente proposital; não criar GE para corrigir o caso.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX01",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-UX01-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "cindcd_cnpj_valid",
+              "valor_requerido": "0"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_ativo_receita",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CNPJ inválido na unificação",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX02",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-UX02-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "INAPTA"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_ativo_receita",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CNPJ INAPTA na unificação",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX03",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-UX03-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rmtriz_flial_cnpj",
+              "valor_requerido": "2"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_matriz",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CNPJ filial em unificação",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX04",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-UX04-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "49.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Soma de QSA 99 na unificação",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX05",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-UX05-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PF_2",
+              "campo_origem": "cindcd_cpf_valid",
+              "valor_requerido": "0"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cpf_ativo_receita",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CPF do primário inválido",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX06",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-UX06-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "flag_ge_primario",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Inversão de grupo primário passa a Isolado com 1 PJ",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX07",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-UX07-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Controle comum 50/50 em todas as PJs",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX08",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-UX08-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "49.99"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.01"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.01"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "49.99"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.01"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "49.99"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "PF primária 49,99 em uma PJ; nenhum controlador comum",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX09",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-UX09-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": []
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "regra_tecnica": null,
+          "objetivo": "QSA nulo/ausente no enriquecimento",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    }
+  ]
+}
