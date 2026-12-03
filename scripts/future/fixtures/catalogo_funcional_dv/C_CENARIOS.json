@@ -1,0 +1,2297 @@
+{
+  "ambiente": "DV",
+  "versao": "catalogo-funcional-1.0",
+  "categoria": "Sequências",
+  "quantidade_cenarios": 16,
+  "quantidade_etapas": 32,
+  "cenarios": [
+    {
+      "cenario": "C01",
+      "categoria": "Sequência",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-C01-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_formalizacao",
+          "objetivo": "Formalizar novamente os mesmos componentes | Preparar estado inicial autorizado.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-C01-02",
+          "passo": 2,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_formalizacao",
+          "objetivo": "Formalizar novamente os mesmos componentes | Preservar estado efetivo após o passo 1.",
+          "pendencias": [],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C02",
+      "categoria": "Sequência",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-C02-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_formalizacao",
+          "objetivo": "Incluir PJ_2 no GE recém-formalizado | Preparar estado inicial autorizado.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-C02-02",
+          "passo": 2,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": "GE gerado no passo 1",
+          "participantes": [
+            "PJ_2"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_em_outro_grupo",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_cnpj_em_outro_grupo",
+          "objetivo": "Incluir PJ_2 no GE recém-formalizado | Preservar estado efetivo após o passo 1. | Manter dados-base, salvo estado do passo anterior. | Resolver GE gerado no passo 1 após executar o passo anterior.",
+          "pendencias": [],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C03",
+      "categoria": "Sequência",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-C03-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_formalizacao",
+          "objetivo": "Excluir PJ_1 do GE recém-formalizado | Preparar estado inicial autorizado.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-C03-02",
+          "passo": 2,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": "GE gerado no passo 1",
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_baixado",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_cnpj_baixado",
+          "objetivo": "Excluir PJ_1 do GE recém-formalizado | Preservar estado efetivo após o passo 1. | Resolver GE gerado no passo 1 após executar o passo anterior.",
+          "pendencias": [],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C04",
+      "categoria": "Sequência",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_4",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-C04-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_formalizacao",
+          "objetivo": "Unificar com GE recém-formalizado como primário | Preparar estado inicial autorizado.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-C04-02",
+          "passo": 2,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [
+            "GE_1"
+          ],
+          "grupo_dinamico": "GE gerado no passo 1",
+          "participantes": [
+            "PJ_2",
+            "PF_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_4",
+              "socios": [
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_unificacao",
+          "objetivo": "Unificar com GE recém-formalizado como primário | Preservar estado efetivo após o passo 1. | Resolver GE gerado no passo 1 após executar o passo anterior.",
+          "pendencias": [],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C05",
+      "categoria": "Sequência",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_4",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-C05-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_em_outro_grupo",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_cnpj_em_outro_grupo",
+          "objetivo": "Formalizar PJ_1 após sua inclusão | Preparar estado inicial autorizado. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-C05-02",
+          "passo": 2,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_4",
+              "socios": [
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_formalizacao",
+          "objetivo": "Formalizar PJ_1 após sua inclusão | Preservar estado efetivo após o passo 1. | QSA do passo aponta PJ_4, diferente da PJ solicitada; conferir se é intencional.",
+          "pendencias": [
+            "Passo 2 solicita PJ_1, mas overlay aponta PJ_4. Confirmar se intencional."
+          ],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C06",
+      "categoria": "Sequência",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-C06-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_em_outro_grupo",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_cnpj_em_outro_grupo",
+          "objetivo": "Repetir inclusão de PJ_1 | Preparar estado inicial autorizado. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-C06-02",
+          "passo": 2,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_em_outro_grupo",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_cnpj_em_outro_grupo",
+          "objetivo": "Repetir inclusão de PJ_1 | Preservar estado efetivo após o passo 1. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C07",
+      "categoria": "Sequência",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-C07-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_em_outro_grupo",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_cnpj_em_outro_grupo",
+          "objetivo": "Excluir PJ_1 recém-incluída | Preparar estado inicial autorizado. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-C07-02",
+          "passo": 2,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_baixado",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_cnpj_baixado",
+          "objetivo": "Excluir PJ_1 recém-incluída | Preservar estado efetivo após o passo 1.",
+          "pendencias": [],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C08",
+      "categoria": "Sequência",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_4",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-C08-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_em_outro_grupo",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_cnpj_em_outro_grupo",
+          "objetivo": "Unificar após inclusão de PJ_1 | Preparar estado inicial autorizado. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-C08-02",
+          "passo": 2,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_4",
+            "PF_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_4",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_unificacao",
+          "objetivo": "Unificar após inclusão de PJ_1 | Preservar estado efetivo após o passo 1.",
+          "pendencias": [],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C09",
+      "categoria": "Sequência",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-C09-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_baixado",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_cnpj_baixado",
+          "objetivo": "Formalizar após exclusão | Preparar estado inicial autorizado.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-C09-02",
+          "passo": 2,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_3",
+            "PF_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_formalizacao",
+          "objetivo": "Formalizar após exclusão | Preservar estado efetivo após o passo 1.",
+          "pendencias": [],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C10",
+      "categoria": "Sequência",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-C10-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_baixado",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_cnpj_baixado",
+          "objetivo": "Tentar incluir PJ_1 que permanece BAIXADA | Preparar estado inicial autorizado.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-C10-02",
+          "passo": 2,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": "GE_2",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            },
+            {
+              "papel": "PJ_1",
+              "campo_origem": "cindcd_cnpj_valid",
+              "valor_requerido": "1"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_em_outro_grupo",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_cnpj_em_outro_grupo",
+          "objetivo": "Tentar incluir PJ_1 que permanece BAIXADA | Preservar estado efetivo após o passo 1.",
+          "pendencias": [],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C11",
+      "categoria": "Sequência",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-C11-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_baixado",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_cnpj_baixado",
+          "objetivo": "Repetir exclusão de PJ_1 | Preparar estado inicial autorizado.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-C11-02",
+          "passo": 2,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_baixado",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_cnpj_baixado",
+          "objetivo": "Repetir exclusão de PJ_1 | Preservar estado efetivo após o passo 1.",
+          "pendencias": [],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C12",
+      "categoria": "Sequência",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-C12-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_baixado",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_cnpj_baixado",
+          "objetivo": "Unificar após exclusão de PJ_1 | Preparar estado inicial autorizado.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-C12-02",
+          "passo": 2,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_3",
+            "PF_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_unificacao",
+          "objetivo": "Unificar após exclusão de PJ_1 | Preservar estado efetivo após o passo 1.",
+          "pendencias": [],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C13",
+      "categoria": "Sequência",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_4",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_4",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-C13-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_unificacao",
+          "objetivo": "Formalizar PJ_1 após migração | Preparar estado inicial autorizado.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-C13-02",
+          "passo": 2,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_3"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_4",
+              "socios": [
+                {
+                  "papel": "PF_4",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_formalizacao",
+          "objetivo": "Formalizar PJ_1 após migração | Preservar estado efetivo após o passo 1. | QSA do passo aponta PJ_4, diferente da PJ solicitada; conferir se é intencional.",
+          "pendencias": [
+            "Passo 2 solicita PJ_1, mas overlay aponta PJ_4. Confirmar se intencional."
+          ],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C14",
+      "categoria": "Sequência",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_4",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-C14-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_unificacao",
+          "objetivo": "Incluir PJ_4 após unificação | Preparar estado inicial autorizado.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-C14-02",
+          "passo": 2,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_4"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_em_outro_grupo",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_cnpj_em_outro_grupo",
+          "objetivo": "Incluir PJ_4 após unificação | Preservar estado efetivo após o passo 1. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C15",
+      "categoria": "Sequência",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-C15-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_unificacao",
+          "objetivo": "Excluir PJ_1 após migração | Preparar estado inicial autorizado.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-C15-02",
+          "passo": 2,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_baixado",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_cnpj_baixado",
+          "objetivo": "Excluir PJ_1 após migração | Preservar estado efetivo após o passo 1.",
+          "pendencias": [],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C16",
+      "categoria": "Sequência",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-C16-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_unificacao",
+          "objetivo": "Repetir unificação do secundário já processado | Preparar estado inicial autorizado.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-C16-02",
+          "passo": 2,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_SEQUENCIA_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_unificacao",
+          "objetivo": "Repetir unificação do secundário já processado | Preservar estado efetivo após o passo 1.",
+          "pendencias": [],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    }
+  ]
+}
