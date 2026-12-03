@@ -1,0 +1,4777 @@
+{
+  "ambiente": "DV",
+  "versao": "catalogo-funcional-1.0",
+  "categoria": "Formalização",
+  "quantidade_cenarios": 62,
+  "quantidade_etapas": 63,
+  "cenarios": [
+    {
+      "cenario": "F01",
+      "categoria": "Principal",
+      "papeis": [],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F01-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [],
+          "quantidade_componentes": 0,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | aCompoGrpEconm=[]; teste negativo de entrada vazia; pode ser barrado antes do Motor. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [
+            "Pedido vazio: se a UI impedir envio, registrar cobertura de interface; regra do Motor fica para integração."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F02",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F02-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F03",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F03-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1",
+            "PF_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F04",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F04-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1",
+            "PF_2",
+            "PF_3"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F05",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F05-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PJ_2",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F06",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F06-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F07",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F07-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1",
+            "PF_2"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F08",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F08-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1",
+            "PF_2",
+            "PF_3"
+          ],
+          "quantidade_componentes": 4,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F09",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F09-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PJ_3",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PJ_3",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F10",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F10-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F11",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F11-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1",
+            "PF_2"
+          ],
+          "quantidade_componentes": 4,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F12",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F12-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1",
+            "PF_2",
+            "PF_3"
+          ],
+          "quantidade_componentes": 5,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F13",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_4",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F13-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PJ_3"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PJ_4",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PJ_4",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PJ_4",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F14",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F14-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "quantidade_componentes": 4,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F15",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F15-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PJ_3",
+            "PF_1",
+            "PF_2"
+          ],
+          "quantidade_componentes": 5,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F16",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F16-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PJ_3",
+            "PF_1",
+            "PF_2",
+            "PF_3"
+          ],
+          "quantidade_componentes": 6,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F17",
+      "categoria": "Principal",
+      "papeis": [],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F17-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [],
+          "quantidade_componentes": 0,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | aCompoGrpEconm=[]; teste negativo de entrada vazia; pode ser barrado antes do Motor. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [
+            "Pedido vazio: se a UI impedir envio, registrar cobertura de interface; regra do Motor fica para integração."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F18",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F18-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F19",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F19-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1",
+            "PF_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F20",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F20-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1",
+            "PF_2",
+            "PF_3"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F21",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F21-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PJ_2",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F22",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F22-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F23",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F23-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1",
+            "PF_2"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F24",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F24-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1",
+            "PF_2",
+            "PF_3"
+          ],
+          "quantidade_componentes": 4,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F25",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F25-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PJ_3",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PJ_3",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F26",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F26-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F27",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F27-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1",
+            "PF_2"
+          ],
+          "quantidade_componentes": 4,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F28",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F28-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1",
+            "PF_2",
+            "PF_3"
+          ],
+          "quantidade_componentes": 5,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F29",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_4",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F29-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PJ_3"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PJ_4",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PJ_4",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PJ_4",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F30",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F30-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "quantidade_componentes": 4,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F31",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F31-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PJ_3",
+            "PF_1",
+            "PF_2"
+          ],
+          "quantidade_componentes": 5,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F32",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F32-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PJ_3",
+            "PF_1",
+            "PF_2",
+            "PF_3"
+          ],
+          "quantidade_componentes": 6,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F33",
+      "categoria": "Principal",
+      "papeis": [],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F33-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [],
+          "quantidade_componentes": 0,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | aCompoGrpEconm=[]; teste negativo de entrada vazia; pode ser barrado antes do Motor. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [
+            "Pedido vazio: se a UI impedir envio, registrar cobertura de interface; regra do Motor fica para integração."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F34",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F34-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F35",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F35-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1",
+            "PF_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F36",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F36-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1",
+            "PF_2",
+            "PF_3"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F37",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F37-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PJ_2",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F38",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F38-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F39",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F39-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1",
+            "PF_2"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F40",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F40-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1",
+            "PF_2",
+            "PF_3"
+          ],
+          "quantidade_componentes": 4,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F41",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F41-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PJ_3",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PJ_3",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F42",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F42-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F43",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F43-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1",
+            "PF_2"
+          ],
+          "quantidade_componentes": 4,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F44",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F44-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1",
+            "PF_2",
+            "PF_3"
+          ],
+          "quantidade_componentes": 5,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F45",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_4",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F45-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PJ_3"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PJ_4",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PJ_4",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PJ_4",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F46",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F46-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "quantidade_componentes": 4,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F47",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F47-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PJ_3",
+            "PF_1",
+            "PF_2"
+          ],
+          "quantidade_componentes": 5,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F48",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-F48-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PJ_3",
+            "PF_1",
+            "PF_2",
+            "PF_3"
+          ],
+          "quantidade_componentes": 6,
+          "cadastro_padrao": "VALIDO_ATIVO_MATRIZ_SE_PJ",
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX01",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-FX01-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_em_outro_grupo",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "PJ já em GE ativo (GE_1)",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX02",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-FX02-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "cindcd_cnpj_valid",
+              "valor_requerido": "0"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_ativo_receita",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Indicador CNPJ inválido",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX03",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-FX03-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "INAPTA"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_ativo_receita",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CNPJ inativo",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX04",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-FX04-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rmtriz_flial_cnpj",
+              "valor_requerido": "2"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_matriz",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "PJ filial",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX05",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-FX05-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rnatur_jurid",
+              "valor_requerido": "Organização Religiosa"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_natureza_jurid",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Natureza jurídica não permitida",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX06",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-FX06-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "90.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "QSA com soma 90%",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX07",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-FX07-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cpf_em_outro_grupo",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "PF já ativa em GE_1",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX08",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-FX08-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PF_1",
+              "campo_origem": "cindcd_cpf_valid",
+              "valor_requerido": "0"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cpf_ativo_receita",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CPF com indicador inválido",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX09",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-FX09-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "40.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "60.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_socio_major_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CPF minoritário com 40%",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX10",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-FX10-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_2",
+              "campo_origem": "cindcd_cnpj_valid",
+              "valor_requerido": "0"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_status_componente_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Propagação: uma PJ irregular recusa toda solicitação",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX11",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-FX11-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "gera_codigo_grupo_formalizacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": "gera_codigo_grupo_formalizacao",
+          "objetivo": "Duas solicitações de Formalização independentes devem produzir códigos distintos | Criar GE novo com chave de solicitação exclusiva. Comparar os códigos gerados nos dois pedidos.",
+          "pendencias": [],
+          "avisos": [
+            "Preservar o primeiro GE até comparar os dois códigos gerados."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-FX11-02",
+          "passo": 2,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_3",
+            "PF_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "gera_codigo_grupo_formalizacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": "gera_codigo_grupo_formalizacao",
+          "objetivo": "Segundo GE independente; não reutilizar cSoltcAtdmt. | Criar GE novo com chave de solicitação exclusiva. Comparar os códigos gerados nos dois pedidos.",
+          "pendencias": [],
+          "avisos": [
+            "Preservar o primeiro GE até comparar os dois códigos gerados.",
+            "Preservar estado real do passo anterior; não restaurar baseline."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX12",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-FX12-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PF_1",
+              "campo_origem": "cindcd_cpf_valid",
+              "valor_requerido": "null"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cpf_ativo_receita",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "regra_tecnica": null,
+          "objetivo": "Flag de CPF nula e sem resultado explícito de null",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX13",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-FX13-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rnatur_jurid",
+              "valor_requerido": "null"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_natureza_jurid",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "regra_tecnica": null,
+          "objetivo": "Natureza jurídica nula",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX14",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-FX14-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": []
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "regra_tecnica": null,
+          "objetivo": "QSA não encontrado",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    }
+  ]
+}
