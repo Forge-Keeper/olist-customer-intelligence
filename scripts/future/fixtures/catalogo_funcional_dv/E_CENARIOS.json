@@ -1,0 +1,3008 @@
+{
+  "ambiente": "DV",
+  "versao": "catalogo-funcional-1.0",
+  "categoria": "Exclusão",
+  "quantidade_cenarios": 35,
+  "quantidade_etapas": 35,
+  "cenarios": [
+    {
+      "cenario": "E01",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E01-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1",
+            "PJ_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [
+            {
+              "grupo": "GE_1",
+              "papel": "PJ_1",
+              "condicao": "VINCULO_PRESENTE"
+            }
+          ],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "exclusao_pj_parcial",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Normal com 3 PJ, remove 1 PJ",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E02",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E02-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            },
+            {
+              "papel": "PJ_2",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            },
+            {
+              "papel": "PJ_2",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_3",
+            "PF_1",
+            "PJ_2"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [
+            {
+              "grupo": "GE_1",
+              "papel": "PJ_2",
+              "condicao": "VINCULO_PRESENTE"
+            }
+          ],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            },
+            {
+              "papel": "PJ_2",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "conversao_normal_isolado",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Normal com 3 PJ, remove 2; resta 1 PJ",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E03",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E03-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PJ_3"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            },
+            {
+              "papel": "PJ_2",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            },
+            {
+              "papel": "PJ_3",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            },
+            {
+              "papel": "PJ_2",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            },
+            {
+              "papel": "PJ_3",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1",
+            "PJ_3"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [
+            {
+              "grupo": "GE_1",
+              "papel": "PJ_3",
+              "condicao": "VINCULO_PRESENTE"
+            }
+          ],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            },
+            {
+              "papel": "PJ_2",
+              "inclusao": false
+            },
+            {
+              "papel": "PJ_3",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "cancelamento_ge_sem_pj",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Normal com 3 PJ, remove todas",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E04",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E04-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "conversao_normal_isolado",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Normal com 2 PJ, remove uma",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E05",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E05-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            },
+            {
+              "papel": "PJ_2",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            },
+            {
+              "papel": "PJ_2",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            },
+            {
+              "papel": "PJ_2",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "cancelamento_ge_sem_pj",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Normal com 2 PJ, remove as duas",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E06",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E06-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [
+            {
+              "grupo": "GE_1",
+              "papel": "PJ_2",
+              "condicao": "VINCULO_AUSENTE"
+            }
+          ],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "cancelamento_ge_sem_pj",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Normal anômalo com 1 PJ, remove última",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E07",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E07-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "cancelamento_ge_sem_pj",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Isolado com 1 PJ, remove última",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E08",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E08-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PF_1",
+            "PJ_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [
+            {
+              "grupo": "GE_1",
+              "papel": "PJ_1",
+              "condicao": "VINCULO_PRESENTE"
+            }
+          ],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "exclusao_isolado_anomalo",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Isolado anômalo com 2 PJs, remove uma",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E09",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E09-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            },
+            {
+              "papel": "PJ_2",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            },
+            {
+              "papel": "PJ_2",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PF_1",
+            "PJ_2"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [
+            {
+              "grupo": "GE_1",
+              "papel": "PJ_2",
+              "condicao": "VINCULO_PRESENTE"
+            }
+          ],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            },
+            {
+              "papel": "PJ_2",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "cancelamento_ge_sem_pj",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Isolado anômalo com 2 PJ, remove ambas",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E10",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 6
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E10-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1",
+            "PJ_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [
+            {
+              "grupo": "GE_1",
+              "papel": "PJ_1",
+              "condicao": "VINCULO_PRESENTE"
+            }
+          ],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "exclusao_gerencial",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Gerencial com 3 PJ, remove uma",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E11",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 6
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E11-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            },
+            {
+              "papel": "PJ_2",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            },
+            {
+              "papel": "PJ_2",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_3",
+            "PF_1",
+            "PJ_2"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [
+            {
+              "grupo": "GE_1",
+              "papel": "PJ_2",
+              "condicao": "VINCULO_PRESENTE"
+            }
+          ],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            },
+            {
+              "papel": "PJ_2",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "exclusao_gerencial",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Gerencial com 3 PJ, remove duas",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E12",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 6
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E12-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PJ_3"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            },
+            {
+              "papel": "PJ_2",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            },
+            {
+              "papel": "PJ_3",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            },
+            {
+              "papel": "PJ_2",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            },
+            {
+              "papel": "PJ_3",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1",
+            "PJ_3"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [
+            {
+              "grupo": "GE_1",
+              "papel": "PJ_3",
+              "condicao": "VINCULO_PRESENTE"
+            }
+          ],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            },
+            {
+              "papel": "PJ_2",
+              "inclusao": false
+            },
+            {
+              "papel": "PJ_3",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "cancelamento_ge_sem_pj",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Gerencial com 3 PJ, remove todas",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E13",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 6
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E13-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "exclusao_gerencial",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Gerencial com 2 PJ, remove uma",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E14",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 6
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E14-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            },
+            {
+              "papel": "PJ_2",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            },
+            {
+              "papel": "PJ_2",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            },
+            {
+              "papel": "PJ_2",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "cancelamento_ge_sem_pj",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Gerencial com 2 PJ, remove ambas",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E15",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E15-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "exclusao_pf",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Excluir PF de grupo Normal | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E16",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E16-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "composicao_ge_sem_pf",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Excluir última PF de Normal | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E17",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E17-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "exclusao_pf_isolado",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Excluir PF de Isolado | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E18",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 6
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E18-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "exclusao_pf_gerencial",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Excluir PF de Gerencial | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E19",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E19-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "exclusao_mista",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Excluir PJ + PF simultaneamente",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E20",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E20-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "cancelamento_ge_sem_pj",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Excluir grupo todo PJ+PF",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E21",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E21-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "componente_inexistente_no_ge",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "regra_tecnica": null,
+          "objetivo": "Componente livre não pertence ao GE",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E22",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E22-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "componente_de_outro_ge",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "regra_tecnica": null,
+          "objetivo": "PJ pertence ao GE_2",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E23",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E23-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            },
+            {
+              "papel": "PJ_2",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            },
+            {
+              "papel": "PJ_2",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            },
+            {
+              "papel": "PJ_2",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "cancelamento_ge_sem_pj",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Excluir ambas as PJs do Normal",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E24",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E24-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1",
+            "PF_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [
+            {
+              "grupo": "GE_1",
+              "papel": "PF_2",
+              "condicao": "VINCULO_PRESENTE"
+            }
+          ],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "exclusao_multiplas_pf",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Excluir duas PFs em snapshot com 2 PFs | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E25",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E25-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "ATIVA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_baixado",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CNPJ ATIVA sem ação 2 e sem responsabilidade",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E26",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E26-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_baixado",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CNPJ BAIXADA sem responsabilidade",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E27",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E27-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "EXIGIR_ATIVA",
+              "flag_esperada": true
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_responsabilidade",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CNPJ BAIXADA mas com contrato aberto",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E28",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E28-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "INAPTA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_1",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_responsabilidade",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CNPJ INAPTA e sem responsabilidade",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E29",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E29-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "ATIVA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "EXIGIR_ATIVA",
+              "flag_esperada": true
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": true
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "flag_troca_componente",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "regra_tecnica": "flag_troca_componente",
+          "objetivo": "CNPJ ATIVA+contrato, porém troca via inclusão na mesma solicitação | Obrigatório: ação 2 do mesmo documento na mesma solicitação. GE destino não definido no catálogo.",
+          "pendencias": [
+            "Confirmar regra de troca e GE destino da Inclusão no mesmo pedido."
+          ],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E30",
+      "categoria": "Principal",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-E30-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            },
+            {
+              "papel": "PJ_2",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "EXIGIR_ATIVA",
+              "flag_esperada": true
+            },
+            {
+              "papel": "PJ_2",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            },
+            {
+              "papel": "PJ_2",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_responsabilidade",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "PJ_1 recusada por contrato; PJ_2 elegível",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "EX01",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-EX01-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_baixado",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "PJ BAIXADA e sem responsabilidade",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "EX02",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-EX02-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "INAPTA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_1",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_baixado",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "PJ INAPTA e sem responsabilidade",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "EX03",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-EX03-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "ATIVA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_baixado",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "PJ ATIVA sem ação 2",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "EX04",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-EX04-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "EXIGIR_ATIVA",
+              "flag_esperada": true
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_responsabilidade",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "PJ BAIXADA com operação aberta",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "EX05",
+      "categoria": "Variante",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-EX05-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "ATIVA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "EXIGIR_ATIVA",
+              "flag_esperada": true
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": true
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "flag_troca_componente",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "regra_tecnica": "flag_troca_componente",
+          "objetivo": "PJ ativa e responsável com Inclusão no mesmo pedido | Obrigatório: ação 2 do mesmo documento na mesma solicitação. GE destino não definido no catálogo.",
+          "pendencias": [
+            "Confirmar regra de troca e GE destino da Inclusão no mesmo pedido."
+          ],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    }
+  ]
+}
