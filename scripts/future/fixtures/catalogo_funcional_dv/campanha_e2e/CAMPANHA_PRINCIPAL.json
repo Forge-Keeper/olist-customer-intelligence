@@ -11648,5 +11648,35 @@
       },
       "validacoes_acopladas": []
     }
-  ]
+  ],
+  "contrato_fonte_societaria": {
+    "chave_relacionamento": "CCLUB",
+    "semantica_confirmada": "Registros com CCLUB igual possuem ligação na massa fictícia.",
+    "colunas_observadas": [
+      "CCLUB",
+      "DCAD_PSSOA",
+      "DULT_RENOV",
+      "DT_ATUL",
+      "PARTICIPACAO",
+      "CPF_CNPJ",
+      "FILIAL",
+      "DIGITO"
+    ],
+    "participacao": {
+      "escala_proposta": 100,
+      "confirmacao_obrigatoria": true,
+      "exemplos": {
+        "4999": "49,99%",
+        "5000": "50%",
+        "5001": "50,01%",
+        "10000": "100%"
+      }
+    },
+    "pendencias": [
+      "Confirmar chave de junção do CCLUB ao titular PJ e granularidade do relacionamento.",
+      "Confirmar escala, vigência, duplicidades e completude do QSA antes de agregar.",
+      "Confirmar tipo PF/PJ e reconstrução documental usando cadastro e contrato; não inferir apenas pelo comprimento numérico ou filial.",
+      "CCLUB igual não prova pertencimento a GE ativo; consultar grupos e componentes."
+    ]
+  }
 }
