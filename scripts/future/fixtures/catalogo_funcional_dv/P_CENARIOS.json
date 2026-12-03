@@ -1,0 +1,1609 @@
+{
+  "ambiente": "DV",
+  "versao": "catalogo-funcional-1.0",
+  "categoria": "Integração",
+  "quantidade_cenarios": 18,
+  "quantidade_etapas": 21,
+  "cenarios": [
+    {
+      "cenario": "P01",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-P01-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "init_validacao",
+          "objetivo": "Campos de processamento começam em OK / mensagem vazia | Referência: I01 | Manter dados-base, salvo estado do passo anterior. | Caso de referência: I01",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": "I01",
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P02",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-P02-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_ativo_receita",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "finish_validacao",
+          "objetivo": "Recusa preserva motivo e data do retorno | Referência: I12 | Caso de referência: I12",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": "I12",
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P03",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-P03-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_2",
+              "campo_origem": "cindcd_cnpj_valid",
+              "valor_requerido": "0"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_status_componente_formalizacao",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "valida_status_componente_formalizacao",
+          "objetivo": "Reprovar uma PF e propagar rejeição da Formalização | Referência: FX10 | Inconsistência de referência: descrição menciona PF, FX10 invalida PJ_2. Confirmar teste pretendido. | Caso de referência: FX10",
+          "pendencias": [
+            "Descrição indica PF; referência FX10 invalida PJ_2. Confirmar o alvo."
+          ],
+          "avisos": [],
+          "referencia_cenario": "FX10",
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P04",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-P04-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_em_outro_grupo",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "ORACULO_CHAVE_ACAO_DOCUMENTO",
+          "objetivo": "Múltiplas ações no mesmo documento sem colisão | Referência: C06 | Preparar estado inicial autorizado. | C06 contém duas Inclusões, não ações distintas. Confirmar variante de correlação. | Manter dados-base, salvo estado do passo anterior. | Caso de referência: C06",
+          "pendencias": [
+            "C06 possui duas Inclusões; definir variante de ações no mesmo pedido."
+          ],
+          "avisos": [],
+          "referencia_cenario": "C06",
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-P04-02",
+          "passo": 2,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_em_outro_grupo",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "ORACULO_CHAVE_ACAO_DOCUMENTO",
+          "objetivo": "Múltiplas ações no mesmo documento sem colisão | Referência: C06 | Preservar estado efetivo após o passo 1. | C06 contém duas Inclusões, não ações distintas. Confirmar variante de correlação. | Manter dados-base, salvo estado do passo anterior. | Confirmar se o teste exige pedidos distintos ou ações no mesmo pedido. | Caso de referência: C06",
+          "pendencias": [
+            "C06 possui duas Inclusões; definir variante de ações no mesmo pedido."
+          ],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline.",
+            "Usar a estratégia de correlação/concorrência confirmada, não inferir a ordem dos resultados."
+          ],
+          "referencia_cenario": "C06",
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P05",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-P05-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_em_outro_grupo",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "ORACULO_ISOLAMENTO_SOLICITACAO",
+          "objetivo": "Mesmo documento em solicitações diferentes | Referência: C06 | Preparar estado inicial autorizado. | Manter dados-base, salvo estado do passo anterior. | Caso de referência: C06",
+          "pendencias": [
+            "Confirmar isolamento entre pedidos distintos e ausência de efeitos concorrentes."
+          ],
+          "avisos": [],
+          "referencia_cenario": "C06",
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-P05-02",
+          "passo": 2,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_em_outro_grupo",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "ORACULO_ISOLAMENTO_SOLICITACAO",
+          "objetivo": "Mesmo documento em solicitações diferentes | Referência: C06 | Preservar estado efetivo após o passo 1. | Manter dados-base, salvo estado do passo anterior. | Confirmar se o teste exige pedidos distintos ou ações no mesmo pedido. | Caso de referência: C06",
+          "pendencias": [
+            "Confirmar isolamento entre pedidos distintos e ausência de efeitos concorrentes."
+          ],
+          "avisos": [
+            "Preservar estado real do passo anterior; não restaurar baseline.",
+            "Usar a estratégia de correlação/concorrência confirmada, não inferir a ordem dos resultados."
+          ],
+          "referencia_cenario": "C06",
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P06",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-P06-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "ORACULO_MERGE_SOLICITACAO",
+          "objetivo": "MERGE por _id e cSoltcAtdmt | Referência: I01 | Manter dados-base, salvo estado do passo anterior. | Caso de referência: I01",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": "I01",
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P07",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-P07-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "ORACULO_MERGE_SEM_MATCH",
+          "objetivo": "Solicitação sem destino no MERGE | Referência: I01 | Manter dados-base, salvo estado do passo anterior. | Injetar ausência de destino do MERGE; não é um terceiro resultado do Motor. | Caso de referência: I01",
+          "pendencias": [
+            "Definir injeção autorizada de ausência de destino no MERGE."
+          ],
+          "avisos": [],
+          "referencia_cenario": "I01",
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P08",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_4",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_5",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-P08-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1",
+            "PJ_2"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_4",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_3",
+            "PJ_4",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1",
+            "PJ_2"
+          ],
+          "condicoes_vinculos": [
+            {
+              "grupo": "GE_2",
+              "papel": "PJ_2",
+              "condicao": "VINCULO_PRESENTE"
+            },
+            {
+              "grupo": "GE_2",
+              "papel": "PJ_5",
+              "condicao": "VINCULO_AUSENTE"
+            }
+          ],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_grupo_economico",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "flag_ge_primario",
+          "objetivo": "Seleção do primário em Unificação | Referência: U01 | Caso de referência: U01",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": "U01",
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P09",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-P09-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "cancelamento_ge_sem_pj",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "ORACULO_CRT_DELETE_GRUPO",
+          "objetivo": "Cancelar grupo e componentes no consumidor | Referência: E20 | Caso de referência: E20",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": "E20",
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P10",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-P10-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1",
+            "PJ_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [
+            {
+              "grupo": "GE_1",
+              "papel": "PJ_1",
+              "condicao": "VINCULO_PRESENTE"
+            }
+          ],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "exclusao_pj_parcial",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "ORACULO_CRT_DELETE_COMPONENTE",
+          "objetivo": "Excluir componente e preservar GE | Referência: E01 | Caso de referência: E01",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": "E01",
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P11",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-P11-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PJ_3",
+                  "tipo": "PJ",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_socio_major",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "ORACULO_CRT_INCLUSAO_SEM_DUPLICIDADE",
+          "objetivo": "Adicionar PF+PJ, apenas um UPDATE de GE | Referência: I17 | Caso de referência: I17",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": "I17",
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P12",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-P12-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_3",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            },
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [
+            {
+              "grupo": "GE_2",
+              "papel": "PJ_2",
+              "condicao": "VINCULO_PRESENTE"
+            }
+          ],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "left_anti_componentes_unificacao",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "ORACULO_CRT_UNIFICACAO_LEFT_ANTI",
+          "objetivo": "Componente já presente no primário | Referência: U19 | Caso de referência: U19",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": "U19",
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P13",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-P13-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "ORACULO_IDEMPOTENCIA_CRT",
+          "objetivo": "Reexecutar a mesma solicitação sem evento duplicado | Referência: I01 | Criar uma solicitação e reexecutar com os mesmos _id e cSoltcAtdmt; não criar outro pedido. | Manter dados-base, salvo estado do passo anterior. | Caso de referência: I01",
+          "pendencias": [],
+          "avisos": [
+            "Reprocessar os mesmos identificadores; não criar nova solicitação."
+          ],
+          "referencia_cenario": "I01",
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P14",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-P14-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": null,
+          "oraculo_concorrencia": [
+            "APROVADO",
+            "REPROVADO"
+          ],
+          "regra": "valida_cnpj_em_outro_grupo",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "ORACULO_CONCORRENCIA",
+          "objetivo": "Executar duas solicitações concorrentes | Referência: C06 | Executar dois pedidos distintos concorrentemente no mesmo snapshot. Esperado do par: um APROVADO e um REPROVADO; não predeterminar qual vence. | Caso de referência: C06",
+          "pendencias": [],
+          "avisos": [
+            "Preparar uma vez; enviar dois pedidos em paralelo. Não atribuir aprovação a um pedido específico antes da execução."
+          ],
+          "referencia_cenario": "C06",
+          "preservar_estado_anterior": false
+        },
+        {
+          "etapa": "E2E-P14-02",
+          "passo": 2,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": null,
+          "oraculo_concorrencia": [
+            "APROVADO",
+            "REPROVADO"
+          ],
+          "regra": "valida_cnpj_em_outro_grupo",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "ORACULO_CONCORRENCIA",
+          "objetivo": "Executar duas solicitações concorrentes | Referência: C06 | Executar dois pedidos distintos concorrentemente no mesmo snapshot. Esperado do par: um APROVADO e um REPROVADO; não predeterminar qual vence. | Caso de referência: C06",
+          "pendencias": [],
+          "avisos": [
+            "Preparar uma vez; enviar dois pedidos em paralelo. Não atribuir aprovação a um pedido específico antes da execução.",
+            "Usar a estratégia de correlação/concorrência confirmada, não inferir a ordem dos resultados."
+          ],
+          "referencia_cenario": "C06",
+          "preservar_estado_anterior": true
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P15",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-P15-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "ORACULO_RECUPERACAO_PARCIAL",
+          "objetivo": "Falha após MERGE e antes dos eventos | Referência: I01 | Manter dados-base, salvo estado do passo anterior. | Injetar falha após MERGE e antes dos eventos. | Caso de referência: I01",
+          "pendencias": [
+            "Definir injeção autorizada de falha após MERGE e antes de eventos."
+          ],
+          "avisos": [],
+          "referencia_cenario": "I01",
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P16",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-P16-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "ORACULO_EVENTOS_INTEGRIDADE",
+          "objetivo": "Evento sem correspondente ativo | Referência: I01 | Manter dados-base, salvo estado do passo anterior. | Injetar evento sem vínculo ativo correspondente. | Caso de referência: I01",
+          "pendencias": [
+            "Definir injeção autorizada de evento sem vínculo ativo."
+          ],
+          "avisos": [],
+          "referencia_cenario": "I01",
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P17",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-P17-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "ORACULO_ISOLAMENTO_AMBIENTE",
+          "objetivo": "Roteamento DV/HO sem acesso ao produtivo | Referência: I01 | Manter dados-base, salvo estado do passo anterior. | Validar isolamento e roteamento DV/HO; nunca acessar PR. | Caso de referência: I01",
+          "pendencias": [],
+          "avisos": [
+            "Conferir roteamento de todos os sistemas; não executar em PR."
+          ],
+          "referencia_cenario": "I01",
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P18",
+      "categoria": "Integração",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-P18-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "CENARIO_MOTOR_DE_REFERENCIA",
+          "regra_tecnica": "ORACULO_RETORNO_PONTA_A_PONTA",
+          "objetivo": "Decisão correta na interface e bases persistidas | Referência: I01 | Manter dados-base, salvo estado do passo anterior. | Conferir retorno no frontend/backend e nas bases. | Caso de referência: I01",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": "I01",
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    }
+  ]
+}
