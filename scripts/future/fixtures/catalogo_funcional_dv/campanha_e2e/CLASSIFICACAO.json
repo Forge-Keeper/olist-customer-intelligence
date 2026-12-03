@@ -1,0 +1,3745 @@
+{
+  "ambiente": "DV",
+  "estado": "PROPOSTA_CONDICIONAL",
+  "contagens": {
+    "TECNICA": {
+      "cenarios": 33,
+      "etapas": 46
+    },
+    "PRINCIPAL": {
+      "cenarios": 106,
+      "etapas": 110
+    },
+    "REGRESSAO_CONDICIONAL": {
+      "cenarios": 70,
+      "etapas": 73
+    },
+    "VALIDACAO_ACOPLADA": {
+      "cenarios": 8,
+      "etapas": 8
+    }
+  },
+  "cenarios": [
+    {
+      "cenario": "F01",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | aCompoGrpEconm=[]; teste negativo de entrada vazia; pode ser barrado antes do Motor. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F02",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F03",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F02",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F04",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F02",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F05",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F06",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F07",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F06",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F08",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F06",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F09",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F10",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P0",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Fluxo positivo representativo e efeitos de estado.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F11",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F12",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F13",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F09",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F14",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F15",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F11",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F16",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F12",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F17",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | aCompoGrpEconm=[]; teste negativo de entrada vazia; pode ser barrado antes do Motor. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F18",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F19",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F18",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F20",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F18",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F21",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F22",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P0",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Fluxo positivo representativo e efeitos de estado.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F23",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F24",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F25",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F21",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F26",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F27",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F26",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F28",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F26",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F29",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F21",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F30",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F26",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F31",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F26",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F32",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F26",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F33",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | aCompoGrpEconm=[]; teste negativo de entrada vazia; pode ser barrado antes do Motor. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F34",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F38",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F35",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F38",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F36",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F38",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F37",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F38",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F38",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F39",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F38",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F40",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F38",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F41",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F42",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F42",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F43",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F42",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F44",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F42",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F45",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F42",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F46",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F42",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F47",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F42",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Não há ramo de aprovação tipo 6 no código recuperado. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "F48",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F42",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Uma ou mais PFs minoritárias; composição inválida. | Cadastro válido, ativo e matriz se PJ. Novo código GE gerado pelo motor.",
+      "justificativa": "Variação combinatória de composição; candidato a regressão, não equivalência provada.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX01",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_cnpj_em_outro_grupo"
+      ],
+      "objetivo": "PJ já em GE ativo (GE_1)",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX02",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_cnpj_ativo_receita"
+      ],
+      "objetivo": "Indicador CNPJ inválido",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX03",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_cnpj_ativo_receita"
+      ],
+      "objetivo": "CNPJ inativo",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX04",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_cnpj_matriz"
+      ],
+      "objetivo": "PJ filial",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX05",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_cnpj_natureza_jurid"
+      ],
+      "objetivo": "Natureza jurídica não permitida",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX06",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "QSA com soma 90%",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX07",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_cpf_em_outro_grupo"
+      ],
+      "objetivo": "PF já ativa em GE_1",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX08",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_cpf_ativo_receita"
+      ],
+      "objetivo": "CPF com indicador inválido",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX09",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_socio_major_formalizacao"
+      ],
+      "objetivo": "CPF minoritário com 40%",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX10",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_status_componente_formalizacao"
+      ],
+      "objetivo": "Propagação: uma PJ irregular recusa toda solicitação",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX11",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 2,
+      "acoes": [
+        "Formalização",
+        "Formalização"
+      ],
+      "regras": [
+        "gera_codigo_grupo_formalizacao"
+      ],
+      "objetivo": "Duas solicitações de Formalização independentes devem produzir códigos distintos | Criar GE novo com chave de solicitação exclusiva. Comparar os códigos gerados nos dois pedidos. → Segundo GE independente; não reutilizar cSoltcAtdmt. | Criar GE novo com chave de solicitação exclusiva. Comparar os códigos gerados nos dois pedidos.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX12",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_cpf_ativo_receita"
+      ],
+      "objetivo": "Flag de CPF nula e sem resultado explícito de null",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX13",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_cnpj_natureza_jurid"
+      ],
+      "objetivo": "Natureza jurídica nula",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "FX14",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "QSA não encontrado",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I01",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P0",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "PJ nova, QSA 100% com controladora PJ_3 | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Fluxo positivo representativo e efeitos de estado.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I02",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "B01",
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_socio_major"
+      ],
+      "objetivo": "PF majoritária 50% na PJ_1",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I03",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P0",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "PJ nova em Isolado; confirmar conversão 5→1 | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Fluxo positivo representativo e efeitos de estado.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I04",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_socio_major"
+      ],
+      "objetivo": "PF majoritária 50% em Isolado; manter tipo 5?",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I05",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P0",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_natureza_jurid"
+      ],
+      "objetivo": "PJ em Gerencial; regra permite PJ, eventos por tipo 6 pendentes | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Fluxo positivo representativo e efeitos de estado.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I06",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "B23",
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_socios_sao_pf"
+      ],
+      "objetivo": "PF em tipo 6 apesar de ser majoritária",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I07",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_em_outro_grupo"
+      ],
+      "objetivo": "PJ já pertence ao próprio GE | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I08",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_em_outro_grupo"
+      ],
+      "objetivo": "PJ pertence ao GE_2 | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I09",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cpf_em_outro_grupo"
+      ],
+      "objetivo": "PF pertence ao GE_2 e possui 60% da PJ_2 | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I10",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cpf_ativo_receita"
+      ],
+      "objetivo": "CPF inválido; os demais atributos são válidos",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I11",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "FX02",
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_ativo_receita"
+      ],
+      "objetivo": "CNPJ inválido e demais condições favoráveis",
+      "justificativa": "Regra/condição semelhante em ação distinta; testar chamada e tratamento do resultado no processador omitido.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I12",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "B10",
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_ativo_receita"
+      ],
+      "objetivo": "PJ não ativa na Receita",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I13",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "FX04",
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_matriz"
+      ],
+      "objetivo": "PJ filial",
+      "justificativa": "Regra/condição semelhante em ação distinta; testar chamada e tratamento do resultado no processador omitido.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I14",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "FX05",
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_natureza_jurid"
+      ],
+      "objetivo": "Natureza jurídica fora da lista permitida no shared_rules",
+      "justificativa": "Regra/condição semelhante em ação distinta; testar chamada e tratamento do resultado no processador omitido.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I15",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "FX06",
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "QSA soma 90% apenas no caso",
+      "justificativa": "Regra/condição semelhante em ação distinta; testar chamada e tratamento do resultado no processador omitido.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I16",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_socio_major"
+      ],
+      "objetivo": "PF participa com 40% na PJ_1",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I17",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_socio_major"
+      ],
+      "objetivo": "Inclusão conjunta PJ+PF sem eventos duplicados",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "I18",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "deduplicacao_solicitacao_inclusao"
+      ],
+      "objetivo": "PJ duplicada em uma única solicitação | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "IX01",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_natureza_jurid"
+      ],
+      "objetivo": "PJ natureza permitida e QSA 100",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "IX02",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "B01",
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_socio_major"
+      ],
+      "objetivo": "PF 50% em PJ_1; isolando participação",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E01",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P0",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "exclusao_pj_parcial"
+      ],
+      "objetivo": "Normal com 3 PJ, remove 1 PJ",
+      "justificativa": "Fluxo positivo representativo e efeitos de estado.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E02",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "E04",
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "conversao_normal_isolado"
+      ],
+      "objetivo": "Normal com 3 PJ, remove 2; resta 1 PJ",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E03",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "cancelamento_ge_sem_pj"
+      ],
+      "objetivo": "Normal com 3 PJ, remove todas",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E04",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P0",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "conversao_normal_isolado"
+      ],
+      "objetivo": "Normal com 2 PJ, remove uma",
+      "justificativa": "Fluxo positivo representativo e efeitos de estado.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E05",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "E03",
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "cancelamento_ge_sem_pj"
+      ],
+      "objetivo": "Normal com 2 PJ, remove as duas",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E06",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "E03",
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "cancelamento_ge_sem_pj"
+      ],
+      "objetivo": "Normal anômalo com 1 PJ, remove última",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E07",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P0",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "cancelamento_ge_sem_pj"
+      ],
+      "objetivo": "Isolado com 1 PJ, remove última",
+      "justificativa": "Fluxo positivo representativo e efeitos de estado.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E08",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "exclusao_isolado_anomalo"
+      ],
+      "objetivo": "Isolado anômalo com 2 PJs, remove uma",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E09",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "E07",
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "cancelamento_ge_sem_pj"
+      ],
+      "objetivo": "Isolado anômalo com 2 PJ, remove ambas",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E10",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "exclusao_gerencial"
+      ],
+      "objetivo": "Gerencial com 3 PJ, remove uma",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E11",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "exclusao_gerencial"
+      ],
+      "objetivo": "Gerencial com 3 PJ, remove duas",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E12",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "cancelamento_ge_sem_pj"
+      ],
+      "objetivo": "Gerencial com 3 PJ, remove todas",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E13",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "E11",
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "exclusao_gerencial"
+      ],
+      "objetivo": "Gerencial com 2 PJ, remove uma",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E14",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "E12",
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "cancelamento_ge_sem_pj"
+      ],
+      "objetivo": "Gerencial com 2 PJ, remove ambas",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E15",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "exclusao_pf"
+      ],
+      "objetivo": "Excluir PF de grupo Normal | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E16",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "composicao_ge_sem_pf"
+      ],
+      "objetivo": "Excluir última PF de Normal | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E17",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "exclusao_pf_isolado"
+      ],
+      "objetivo": "Excluir PF de Isolado | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E18",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "exclusao_pf_gerencial"
+      ],
+      "objetivo": "Excluir PF de Gerencial | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E19",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "exclusao_mista"
+      ],
+      "objetivo": "Excluir PJ + PF simultaneamente",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E20",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "cancelamento_ge_sem_pj"
+      ],
+      "objetivo": "Excluir grupo todo PJ+PF",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E21",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "componente_inexistente_no_ge"
+      ],
+      "objetivo": "Componente livre não pertence ao GE",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E22",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "componente_de_outro_ge"
+      ],
+      "objetivo": "PJ pertence ao GE_2",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E23",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "E03",
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "cancelamento_ge_sem_pj"
+      ],
+      "objetivo": "Excluir ambas as PJs do Normal",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E24",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "exclusao_multiplas_pf"
+      ],
+      "objetivo": "Excluir duas PFs em snapshot com 2 PFs | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E25",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_cnpj_baixado"
+      ],
+      "objetivo": "CNPJ ATIVA sem ação 2 e sem responsabilidade",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E26",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_cnpj_baixado"
+      ],
+      "objetivo": "CNPJ BAIXADA sem responsabilidade",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E27",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_cnpj_responsabilidade"
+      ],
+      "objetivo": "CNPJ BAIXADA mas com contrato aberto",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E28",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_cnpj_responsabilidade"
+      ],
+      "objetivo": "CNPJ INAPTA e sem responsabilidade",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E29",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "flag_troca_componente"
+      ],
+      "objetivo": "CNPJ ATIVA+contrato, porém troca via inclusão na mesma solicitação | Obrigatório: ação 2 do mesmo documento na mesma solicitação. GE destino não definido no catálogo.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "E30",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_cnpj_responsabilidade"
+      ],
+      "objetivo": "PJ_1 recusada por contrato; PJ_2 elegível",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "EX01",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "E26",
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_cnpj_baixado"
+      ],
+      "objetivo": "PJ BAIXADA e sem responsabilidade",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "EX02",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "E28",
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_cnpj_baixado"
+      ],
+      "objetivo": "PJ INAPTA e sem responsabilidade",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "EX03",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "E25",
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_cnpj_baixado"
+      ],
+      "objetivo": "PJ ATIVA sem ação 2",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "EX04",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "E27",
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_cnpj_responsabilidade"
+      ],
+      "objetivo": "PJ BAIXADA com operação aberta",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "EX05",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "flag_troca_componente"
+      ],
+      "objetivo": "PJ ativa e responsável com Inclusão no mesmo pedido | Obrigatório: ação 2 do mesmo documento na mesma solicitação. GE destino não definido no catálogo.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U01",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P0",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_grupo_economico"
+      ],
+      "objetivo": "Controle comum 50/50 em todas as PJs; conferir eventos e tipo final",
+      "justificativa": "Fluxo positivo representativo e efeitos de estado.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U02",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_grupo_economico"
+      ],
+      "objetivo": "Controle comum 50/50 em todas as PJs; conferir eventos e tipo final",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U03",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_grupo_economico"
+      ],
+      "objetivo": "Controle comum 50/50 em todas as PJs; conferir eventos e tipo final",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U04",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_grupo_economico"
+      ],
+      "objetivo": "Primário Isolado não atende o requisito atual de >=2 PJ no próprio GE",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U05",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_grupo_economico"
+      ],
+      "objetivo": "Primário Isolado não atende o requisito atual de >=2 PJ no próprio GE",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U06",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_grupo_economico"
+      ],
+      "objetivo": "Primário Isolado não atende o requisito atual de >=2 PJ no próprio GE",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U07",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P0",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_grupo_economico"
+      ],
+      "objetivo": "Controle comum 50/50 em todas as PJs; conferir eventos e tipo final",
+      "justificativa": "Fluxo positivo representativo e efeitos de estado.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U08",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_grupo_economico"
+      ],
+      "objetivo": "Controle comum 50/50 em todas as PJs; conferir eventos e tipo final",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U09",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_grupo_economico"
+      ],
+      "objetivo": "Controle comum 50/50 em todas as PJs; conferir eventos e tipo final",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U10",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_unificacao"
+      ],
+      "objetivo": "Apenas a PF primária controla todas as PJs",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U11",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_unificacao"
+      ],
+      "objetivo": "Duas PFs com 50% em todas as PJs",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U12",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_unificacao"
+      ],
+      "objetivo": "Sem PF com >=50% em todas as PJs",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U13",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_unificacao"
+      ],
+      "objetivo": "Sem controlador comum para todas as PJs",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U14",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "U11",
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_unificacao"
+      ],
+      "objetivo": "Dois controladores 50/50",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U15",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "QSA ausente de uma PJ",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U16",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "QSA 99% de uma PJ",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U17",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "QSA com repetição e total 150%",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U18",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_unificacao"
+      ],
+      "objetivo": "PF secundária não elegível",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U19",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "left_anti_componentes_unificacao"
+      ],
+      "objetivo": "Sobreposição PJ_2 entre primário e secundário no snapshot",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U20",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_unificacao"
+      ],
+      "objetivo": "Unificação de três grupos com terceira PF potencialmente não elegível",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "U21",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "flag_ge_primario"
+      ],
+      "objetivo": "Primário ausente; confirmar falha controlada | Código inexistente proposital; não criar GE para corrigir o caso.",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX01",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "FX02",
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_cnpj_ativo_receita"
+      ],
+      "objetivo": "CNPJ inválido na unificação",
+      "justificativa": "Regra/condição semelhante em ação distinta; testar chamada e tratamento do resultado no processador omitido.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX02",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_cnpj_ativo_receita"
+      ],
+      "objetivo": "CNPJ INAPTA na unificação",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX03",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "FX04",
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_cnpj_matriz"
+      ],
+      "objetivo": "CNPJ filial em unificação",
+      "justificativa": "Regra/condição semelhante em ação distinta; testar chamada e tratamento do resultado no processador omitido.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX04",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "U16",
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "Soma de QSA 99 na unificação",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX05",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_cpf_ativo_receita"
+      ],
+      "objetivo": "CPF do primário inválido",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX06",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "flag_ge_primario"
+      ],
+      "objetivo": "Inversão de grupo primário passa a Isolado com 1 PJ",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX07",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "U11",
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_unificacao"
+      ],
+      "objetivo": "Controle comum 50/50 em todas as PJs",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX08",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "U12",
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_unificacao"
+      ],
+      "objetivo": "PF primária 49,99 em uma PJ; nenhum controlador comum",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "UX09",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_unificacao"
+      ],
+      "objetivo": "QSA nulo/ausente no enriquecimento",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B01",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_socio_major"
+      ],
+      "objetivo": "CPF >=50% limite inclusivo | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição de fronteira ou estado distinto; manter oráculo próprio.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B02",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_socio_major"
+      ],
+      "objetivo": "CPF 49,99% | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição de fronteira ou estado distinto; manter oráculo próprio.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B03",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_socio_major"
+      ],
+      "objetivo": "CPF 50,01% | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição de fronteira ou estado distinto; manter oráculo próprio.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B04",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_socio_major"
+      ],
+      "objetivo": "CPF 0% ausente do QSA | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição de fronteira ou estado distinto; manter oráculo próprio.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B05",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cpf_ativo_receita"
+      ],
+      "objetivo": "CPF com indicador nulo | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B06",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "ORACULO_CPF_AUSENTE"
+      ],
+      "objetivo": "CPF não cadastrado; join vazio | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B07",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_ativo_receita"
+      ],
+      "objetivo": "CNPJ matriz e ativo; positivo base | Confirmar a condição na fonte disponível. | Campo rscit reproduzido do catálogo; conferir nome físico.",
+      "justificativa": "Condição de fronteira ou estado distinto; manter oráculo próprio.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B08",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "FX02",
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_ativo_receita"
+      ],
+      "objetivo": "CNPJ com validade 0 | Confirmar a condição na fonte disponível.",
+      "justificativa": "Regra/condição semelhante em ação distinta; testar chamada e tratamento do resultado no processador omitido.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B09",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_ativo_receita"
+      ],
+      "objetivo": "CNPJ INAPTA | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição de fronteira ou estado distinto; manter oráculo próprio.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B10",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_ativo_receita"
+      ],
+      "objetivo": "CNPJ BAIXADA | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição de fronteira ou estado distinto; manter oráculo próprio.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B11",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "FX04",
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_matriz"
+      ],
+      "objetivo": "PJ filial | Confirmar a condição na fonte disponível.",
+      "justificativa": "Regra/condição semelhante em ação distinta; testar chamada e tratamento do resultado no processador omitido.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B12",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "FX05",
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_natureza_jurid"
+      ],
+      "objetivo": "Natureza jurídica não permitida | Confirmar a condição na fonte disponível.",
+      "justificativa": "Regra/condição semelhante em ação distinta; testar chamada e tratamento do resultado no processador omitido.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B13",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_natureza_jurid"
+      ],
+      "objetivo": "Natureza jurídica nula | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição de fronteira ou estado distinto; manter oráculo próprio.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B14",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "FX14",
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "Empresa sem registro QSA | Confirmar a condição na fonte disponível.",
+      "justificativa": "Regra/condição semelhante em ação distinta; testar chamada e tratamento do resultado no processador omitido.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B15",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "QSA soma 99,99% | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição de fronteira ou estado distinto; manter oráculo próprio.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B16",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "QSA soma exatamente 100% | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição de fronteira ou estado distinto; manter oráculo próprio.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B17",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "QSA soma 100,01% | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição de fronteira ou estado distinto; manter oráculo próprio.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B18",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "Sócio PJ controladora | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição de fronteira ou estado distinto; manter oráculo próprio.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B19",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_socio_major"
+      ],
+      "objetivo": "PF duplicada no QSA | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B20",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_unificacao"
+      ],
+      "objetivo": "Controle indireto PJ-PJ; sem PF comum demonstrada | Confirmar a condição na fonte disponível. | Secundário(s) inferido(s) dos vínculos ativos; confirmar no pedido.",
+      "justificativa": "Condição de fronteira ou estado distinto; manter oráculo próprio.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B21",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "I08",
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_em_outro_grupo"
+      ],
+      "objetivo": "CNPJ já está em GE_2 | Confirmar a condição na fonte disponível. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B22",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cpf_em_outro_grupo"
+      ],
+      "objetivo": "PF já está no próprio GE | Confirmar a condição na fonte disponível. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Condição de fronteira ou estado distinto; manter oráculo próprio.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B23",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_socios_sao_pf"
+      ],
+      "objetivo": "PF em Gerencial apesar do controle | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição de fronteira ou estado distinto; manter oráculo próprio.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B24",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F02",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Formalização sem PJ | Confirmar a condição na fonte disponível. | Tipo de GE não definido no catálogo; preencher antes de executar. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B25",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F05",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Formalização sem PF | Confirmar a condição na fonte disponível. | Tipo de GE não definido no catálogo; preencher antes de executar. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B26",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "F24",
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Formalização com três PFs | Confirmar a condição na fonte disponível. | Tipo de GE não definido no catálogo; preencher antes de executar.",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B27",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "E27",
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_cnpj_responsabilidade"
+      ],
+      "objetivo": "Contrato aberto bloqueia exclusão | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B28",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "E26",
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_cnpj_responsabilidade"
+      ],
+      "objetivo": "Ausência de contrato permite excluir PJ BAIXADA | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B29",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_cnpj_responsabilidade"
+      ],
+      "objetivo": "Operação encerrada não representa responsabilidade ativa | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição de fronteira ou estado distinto; manter oráculo próprio.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B30",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_cnpj_responsabilidade"
+      ],
+      "objetivo": "Última versão de contrato excluída | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B31",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "E25",
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_cnpj_baixado"
+      ],
+      "objetivo": "PJ ATIVA sem ação 2 | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B32",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "flag_troca_componente"
+      ],
+      "objetivo": "Exclusão + Inclusão do mesmo componente | Confirmar a condição na fonte disponível. | Obrigatório: ação 2 do mesmo documento na mesma solicitação. GE destino não definido no catálogo.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B33",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "U04",
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_grupo_economico"
+      ],
+      "objetivo": "Primário Isolado 1 PJ com composição exigida >=2 | Confirmar a condição na fonte disponível. | Manter dados-base, salvo estado do passo anterior. | Secundário(s) inferido(s) dos vínculos ativos; confirmar no pedido.",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B34",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "U20",
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_unificacao"
+      ],
+      "objetivo": "Unificação de três GEs, migração e parcialidade | Confirmar a condição na fonte disponível. | Manter dados-base, salvo estado do passo anterior. | Secundário(s) inferido(s) dos vínculos ativos; confirmar no pedido.",
+      "justificativa": "Condição ou efeito semelhante; validar diferenças de cardinalidade, tipo, vínculo, QSA e resultado.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B35",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "ORACULO_DEDUPLICACAO_SOLICITACAO"
+      ],
+      "objetivo": "Mesmo documento repetido em um lote | Confirmar a condição na fonte disponível. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B36",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_cnpj_responsabilidade"
+      ],
+      "objetivo": "Contrato vence no instante de execução | Confirmar a condição na fonte disponível.",
+      "justificativa": "Condição de fronteira ou estado distinto; manter oráculo próprio.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C01",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 2,
+      "acoes": [
+        "Formalização",
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Formalizar novamente os mesmos componentes | Preparar estado inicial autorizado. → Formalizar novamente os mesmos componentes | Preservar estado efetivo após o passo 1.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C02",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 2,
+      "acoes": [
+        "Formalização",
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao",
+        "valida_cnpj_em_outro_grupo"
+      ],
+      "objetivo": "Incluir PJ_2 no GE recém-formalizado | Preparar estado inicial autorizado. → Incluir PJ_2 no GE recém-formalizado | Preservar estado efetivo após o passo 1. | Manter dados-base, salvo estado do passo anterior. | Resolver GE gerado no passo 1 após executar o passo anterior.",
+      "justificativa": "Dependência entre ações; preservar estado e resolver referências dinâmicas.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C03",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 2,
+      "acoes": [
+        "Formalização",
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao",
+        "valida_cnpj_baixado"
+      ],
+      "objetivo": "Excluir PJ_1 do GE recém-formalizado | Preparar estado inicial autorizado. → Excluir PJ_1 do GE recém-formalizado | Preservar estado efetivo após o passo 1. | Resolver GE gerado no passo 1 após executar o passo anterior.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C04",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "C02",
+      "etapas": 2,
+      "acoes": [
+        "Formalização",
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_formalizacao",
+        "valida_composicao_unificacao"
+      ],
+      "objetivo": "Unificar com GE recém-formalizado como primário | Preparar estado inicial autorizado. → Unificar com GE recém-formalizado como primário | Preservar estado efetivo após o passo 1. | Resolver GE gerado no passo 1 após executar o passo anterior.",
+      "justificativa": "Sequência adicional mantida em regressão; representante cobre parte da transição, não o par completo.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C05",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 2,
+      "acoes": [
+        "Inclusão",
+        "Formalização"
+      ],
+      "regras": [
+        "valida_cnpj_em_outro_grupo",
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Formalizar PJ_1 após sua inclusão | Preparar estado inicial autorizado. | Manter dados-base, salvo estado do passo anterior. → Formalizar PJ_1 após sua inclusão | Preservar estado efetivo após o passo 1. | QSA do passo aponta PJ_4, diferente da PJ solicitada; conferir se é intencional.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C06",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 2,
+      "acoes": [
+        "Inclusão",
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_em_outro_grupo"
+      ],
+      "objetivo": "Repetir inclusão de PJ_1 | Preparar estado inicial autorizado. | Manter dados-base, salvo estado do passo anterior. → Repetir inclusão de PJ_1 | Preservar estado efetivo após o passo 1. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C07",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 2,
+      "acoes": [
+        "Inclusão",
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_cnpj_em_outro_grupo",
+        "valida_cnpj_baixado"
+      ],
+      "objetivo": "Excluir PJ_1 recém-incluída | Preparar estado inicial autorizado. | Manter dados-base, salvo estado do passo anterior. → Excluir PJ_1 recém-incluída | Preservar estado efetivo após o passo 1.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C08",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "C14",
+      "etapas": 2,
+      "acoes": [
+        "Inclusão",
+        "Unificação"
+      ],
+      "regras": [
+        "valida_cnpj_em_outro_grupo",
+        "valida_composicao_unificacao"
+      ],
+      "objetivo": "Unificar após inclusão de PJ_1 | Preparar estado inicial autorizado. | Manter dados-base, salvo estado do passo anterior. → Unificar após inclusão de PJ_1 | Preservar estado efetivo após o passo 1.",
+      "justificativa": "Sequência adicional mantida em regressão; representante cobre parte da transição, não o par completo.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C09",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 2,
+      "acoes": [
+        "Exclusão",
+        "Formalização"
+      ],
+      "regras": [
+        "valida_cnpj_baixado",
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Formalizar após exclusão | Preparar estado inicial autorizado. → Formalizar após exclusão | Preservar estado efetivo após o passo 1.",
+      "justificativa": "Dependência entre ações; preservar estado e resolver referências dinâmicas.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C10",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 2,
+      "acoes": [
+        "Exclusão",
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_baixado",
+        "valida_cnpj_em_outro_grupo"
+      ],
+      "objetivo": "Tentar incluir PJ_1 que permanece BAIXADA | Preparar estado inicial autorizado. → Tentar incluir PJ_1 que permanece BAIXADA | Preservar estado efetivo após o passo 1.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C11",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 2,
+      "acoes": [
+        "Exclusão",
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_cnpj_baixado"
+      ],
+      "objetivo": "Repetir exclusão de PJ_1 | Preparar estado inicial autorizado. → Repetir exclusão de PJ_1 | Preservar estado efetivo após o passo 1.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C12",
+      "campanha": "REGRESSAO_CONDICIONAL",
+      "prioridade": "P3",
+      "representante": "C09",
+      "etapas": 2,
+      "acoes": [
+        "Exclusão",
+        "Unificação"
+      ],
+      "regras": [
+        "valida_cnpj_baixado",
+        "valida_composicao_unificacao"
+      ],
+      "objetivo": "Unificar após exclusão de PJ_1 | Preparar estado inicial autorizado. → Unificar após exclusão de PJ_1 | Preservar estado efetivo após o passo 1.",
+      "justificativa": "Sequência adicional mantida em regressão; representante cobre parte da transição, não o par completo.",
+      "gate": "Somente adiar após confirmar equivalência ou aceitar explicitamente risco de cobertura parcial; promover se ramo, granularidade, cardinalidade, ordem, evento ou oráculo diferir.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C13",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 2,
+      "acoes": [
+        "Unificação",
+        "Formalização"
+      ],
+      "regras": [
+        "valida_composicao_unificacao",
+        "valida_composicao_formalizacao"
+      ],
+      "objetivo": "Formalizar PJ_1 após migração | Preparar estado inicial autorizado. → Formalizar PJ_1 após migração | Preservar estado efetivo após o passo 1. | QSA do passo aponta PJ_4, diferente da PJ solicitada; conferir se é intencional.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C14",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 2,
+      "acoes": [
+        "Unificação",
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_composicao_unificacao",
+        "valida_cnpj_em_outro_grupo"
+      ],
+      "objetivo": "Incluir PJ_4 após unificação | Preparar estado inicial autorizado. → Incluir PJ_4 após unificação | Preservar estado efetivo após o passo 1. | Manter dados-base, salvo estado do passo anterior.",
+      "justificativa": "Dependência entre ações; preservar estado e resolver referências dinâmicas.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C15",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 2,
+      "acoes": [
+        "Unificação",
+        "Exclusão"
+      ],
+      "regras": [
+        "valida_composicao_unificacao",
+        "valida_cnpj_baixado"
+      ],
+      "objetivo": "Excluir PJ_1 após migração | Preparar estado inicial autorizado. → Excluir PJ_1 após migração | Preservar estado efetivo após o passo 1.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "C16",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 2,
+      "acoes": [
+        "Unificação",
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_unificacao"
+      ],
+      "objetivo": "Repetir unificação do secundário já processado | Preparar estado inicial autorizado. → Repetir unificação do secundário já processado | Preservar estado efetivo após o passo 1.",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P01",
+      "campanha": "VALIDACAO_ACOPLADA",
+      "prioridade": "P2",
+      "representante": "I01",
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "Campos de processamento começam em OK / mensagem vazia | Referência: I01 | Manter dados-base, salvo estado do passo anterior. | Caso de referência: I01",
+      "justificativa": "Reaproveitar a solicitação do representante para verificar o objetivo técnico/funcional adicional, sem criar novo pedido.",
+      "gate": "Confirmar que o representante produz o mesmo evento/estado e permite observar todos os efeitos; se não, promover caso original.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P02",
+      "campanha": "VALIDACAO_ACOPLADA",
+      "prioridade": "P2",
+      "representante": "B10",
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_ativo_receita"
+      ],
+      "objetivo": "Recusa preserva motivo e data do retorno | Referência: I12 | Caso de referência: I12",
+      "justificativa": "Reaproveitar a solicitação do representante para verificar o objetivo técnico/funcional adicional, sem criar novo pedido.",
+      "gate": "Confirmar que o representante produz o mesmo evento/estado e permite observar todos os efeitos; se não, promover caso original.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P03",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Formalização"
+      ],
+      "regras": [
+        "valida_status_componente_formalizacao"
+      ],
+      "objetivo": "Reprovar uma PF e propagar rejeição da Formalização | Referência: FX10 | Inconsistência de referência: descrição menciona PF, FX10 invalida PJ_2. Confirmar teste pretendido. | Caso de referência: FX10",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P04",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 2,
+      "acoes": [
+        "Inclusão",
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_em_outro_grupo"
+      ],
+      "objetivo": "Múltiplas ações no mesmo documento sem colisão | Referência: C06 | Preparar estado inicial autorizado. | C06 contém duas Inclusões, não ações distintas. Confirmar variante de correlação. | Manter dados-base, salvo estado do passo anterior. | Caso de referência: C06 → Múltiplas ações no mesmo documento sem colisão | Referência: C06 | Preservar estado efetivo após o passo 1. | C06 contém duas Inclusões, não ações distintas. Confirmar variante de correlação. | Manter dados-base, salvo estado do passo anterior. | Confirmar se o teste exige pedidos distintos ou ações no mesmo pedido. | Caso de referência: C06",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P05",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 2,
+      "acoes": [
+        "Inclusão",
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_em_outro_grupo"
+      ],
+      "objetivo": "Mesmo documento em solicitações diferentes | Referência: C06 | Preparar estado inicial autorizado. | Manter dados-base, salvo estado do passo anterior. | Caso de referência: C06 → Mesmo documento em solicitações diferentes | Referência: C06 | Preservar estado efetivo após o passo 1. | Manter dados-base, salvo estado do passo anterior. | Confirmar se o teste exige pedidos distintos ou ações no mesmo pedido. | Caso de referência: C06",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P06",
+      "campanha": "PRINCIPAL",
+      "prioridade": "P1",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "MERGE por _id e cSoltcAtdmt | Referência: I01 | Manter dados-base, salvo estado do passo anterior. | Caso de referência: I01",
+      "justificativa": "Cobertura de comportamento, condição negativa ou ramo de composição distinto; manter até validar equivalências.",
+      "gate": "Confirmar contrato, pré-condições, oráculo e massa; se depender de estado artificial, encaminhar à trilha técnica autorizada.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P07",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "Solicitação sem destino no MERGE | Referência: I01 | Manter dados-base, salvo estado do passo anterior. | Injetar ausência de destino do MERGE; não é um terceiro resultado do Motor. | Caso de referência: I01",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P08",
+      "campanha": "VALIDACAO_ACOPLADA",
+      "prioridade": "P2",
+      "representante": "U01",
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "valida_composicao_grupo_economico"
+      ],
+      "objetivo": "Seleção do primário em Unificação | Referência: U01 | Caso de referência: U01",
+      "justificativa": "Reaproveitar a solicitação do representante para verificar o objetivo técnico/funcional adicional, sem criar novo pedido.",
+      "gate": "Confirmar que o representante produz o mesmo evento/estado e permite observar todos os efeitos; se não, promover caso original.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P09",
+      "campanha": "VALIDACAO_ACOPLADA",
+      "prioridade": "P2",
+      "representante": "E20",
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "cancelamento_ge_sem_pj"
+      ],
+      "objetivo": "Cancelar grupo e componentes no consumidor | Referência: E20 | Caso de referência: E20",
+      "justificativa": "Reaproveitar a solicitação do representante para verificar o objetivo técnico/funcional adicional, sem criar novo pedido.",
+      "gate": "Confirmar que o representante produz o mesmo evento/estado e permite observar todos os efeitos; se não, promover caso original.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P10",
+      "campanha": "VALIDACAO_ACOPLADA",
+      "prioridade": "P2",
+      "representante": "E01",
+      "etapas": 1,
+      "acoes": [
+        "Exclusão"
+      ],
+      "regras": [
+        "exclusao_pj_parcial"
+      ],
+      "objetivo": "Excluir componente e preservar GE | Referência: E01 | Caso de referência: E01",
+      "justificativa": "Reaproveitar a solicitação do representante para verificar o objetivo técnico/funcional adicional, sem criar novo pedido.",
+      "gate": "Confirmar que o representante produz o mesmo evento/estado e permite observar todos os efeitos; se não, promover caso original.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P11",
+      "campanha": "VALIDACAO_ACOPLADA",
+      "prioridade": "P2",
+      "representante": "I17",
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_socio_major"
+      ],
+      "objetivo": "Adicionar PF+PJ, apenas um UPDATE de GE | Referência: I17 | Caso de referência: I17",
+      "justificativa": "Reaproveitar a solicitação do representante para verificar o objetivo técnico/funcional adicional, sem criar novo pedido.",
+      "gate": "Confirmar que o representante produz o mesmo evento/estado e permite observar todos os efeitos; se não, promover caso original.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P12",
+      "campanha": "VALIDACAO_ACOPLADA",
+      "prioridade": "P2",
+      "representante": "U19",
+      "etapas": 1,
+      "acoes": [
+        "Unificação"
+      ],
+      "regras": [
+        "left_anti_componentes_unificacao"
+      ],
+      "objetivo": "Componente já presente no primário | Referência: U19 | Caso de referência: U19",
+      "justificativa": "Reaproveitar a solicitação do representante para verificar o objetivo técnico/funcional adicional, sem criar novo pedido.",
+      "gate": "Confirmar que o representante produz o mesmo evento/estado e permite observar todos os efeitos; se não, promover caso original.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P13",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "Reexecutar a mesma solicitação sem evento duplicado | Referência: I01 | Criar uma solicitação e reexecutar com os mesmos _id e cSoltcAtdmt; não criar outro pedido. | Manter dados-base, salvo estado do passo anterior. | Caso de referência: I01",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P14",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 2,
+      "acoes": [
+        "Inclusão",
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_cnpj_em_outro_grupo"
+      ],
+      "objetivo": "Executar duas solicitações concorrentes | Referência: C06 | Executar dois pedidos distintos concorrentemente no mesmo snapshot. Esperado do par: um APROVADO e um REPROVADO; não predeterminar qual vence. | Caso de referência: C06 → Executar duas solicitações concorrentes | Referência: C06 | Executar dois pedidos distintos concorrentemente no mesmo snapshot. Esperado do par: um APROVADO e um REPROVADO; não predeterminar qual vence. | Caso de referência: C06",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P15",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "Falha após MERGE e antes dos eventos | Referência: I01 | Manter dados-base, salvo estado do passo anterior. | Injetar falha após MERGE e antes dos eventos. | Caso de referência: I01",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P16",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "Evento sem correspondente ativo | Referência: I01 | Manter dados-base, salvo estado do passo anterior. | Injetar evento sem vínculo ativo correspondente. | Caso de referência: I01",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P17",
+      "campanha": "TECNICA",
+      "prioridade": "T",
+      "representante": null,
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "Roteamento DV/HO sem acesso ao produtivo | Referência: I01 | Manter dados-base, salvo estado do passo anterior. | Validar isolamento e roteamento DV/HO; nunca acessar PR. | Caso de referência: I01",
+      "justificativa": "Condição excepcional, barreira, reuso intencional, transição cadastral, concorrência ou falha técnica; não submeter automaticamente na campanha integrada.",
+      "gate": "Definir estratégia autorizada, sem adulterar PSDC; executar separadamente se viável.",
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "P18",
+      "campanha": "VALIDACAO_ACOPLADA",
+      "prioridade": "P2",
+      "representante": "I01",
+      "etapas": 1,
+      "acoes": [
+        "Inclusão"
+      ],
+      "regras": [
+        "valida_qsa"
+      ],
+      "objetivo": "Decisão correta na interface e bases persistidas | Referência: I01 | Manter dados-base, salvo estado do passo anterior. | Conferir retorno no frontend/backend e nas bases. | Caso de referência: I01",
+      "justificativa": "Reaproveitar a solicitação do representante para verificar o objetivo técnico/funcional adicional, sem criar novo pedido.",
+      "gate": "Confirmar que o representante produz o mesmo evento/estado e permite observar todos os efeitos; se não, promover caso original.",
+      "status": "NOT_RUN"
+    }
+  ]
+}
