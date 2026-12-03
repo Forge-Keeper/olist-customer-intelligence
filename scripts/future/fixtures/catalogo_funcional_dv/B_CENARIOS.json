@@ -1,0 +1,2811 @@
+{
+  "ambiente": "DV",
+  "versao": "catalogo-funcional-1.0",
+  "categoria": "Fronteiras e condições especiais",
+  "quantidade_cenarios": 36,
+  "quantidade_etapas": 36,
+  "cenarios": [
+    {
+      "cenario": "B01",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B01-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_socio_major",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CPF >=50% limite inclusivo | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B02",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B02-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.01"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "49.99"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_socio_major",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CPF 49,99% | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B03",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B03-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "49.99"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.01"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_socio_major",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CPF 50,01% | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B04",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B04-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_socio_major",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "CPF 0% ausente do QSA | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B05",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B05-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PF_1",
+              "campo_origem": "cindcd_cpf_valid",
+              "valor_requerido": "null"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cpf_ativo_receita",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "regra_tecnica": null,
+          "objetivo": "CPF com indicador nulo | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B06",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B06-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PF_1",
+              "campo_origem": "remover_cadastro",
+              "valor_requerido": "true"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "ORACULO_CPF_AUSENTE",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "regra_tecnica": null,
+          "objetivo": "CPF não cadastrado; join vazio | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B07",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B07-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rscit",
+              "valor_requerido": "ATIVA"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_ativo_receita",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CNPJ matriz e ativo; positivo base | Confirmar a condição na fonte disponível. | Campo rscit reproduzido do catálogo; conferir nome físico.",
+          "pendencias": [],
+          "avisos": [
+            "Campo rscit é alias textual; confirmar mapeamento para situação cadastral."
+          ],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B08",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B08-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "cindcd_cnpj_valid",
+              "valor_requerido": "0"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_ativo_receita",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CNPJ com validade 0 | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B09",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B09-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "INAPTA"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_ativo_receita",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CNPJ INAPTA | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B10",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B10-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_ativo_receita",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CNPJ BAIXADA | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B11",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B11-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rmtriz_flial_cnpj",
+              "valor_requerido": "2"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_matriz",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "PJ filial | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B12",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B12-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rnatur_jurid",
+              "valor_requerido": "Organização Religiosa"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_natureza_jurid",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Natureza jurídica não permitida | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B13",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B13-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rnatur_jurid",
+              "valor_requerido": "null"
+            }
+          ],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_natureza_jurid",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "regra_tecnica": null,
+          "objetivo": "Natureza jurídica nula | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B14",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B14-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": []
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "regra_tecnica": null,
+          "objetivo": "Empresa sem registro QSA | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B15",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B15-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PJ_3",
+                  "tipo": "PJ",
+                  "percentual": "99.99"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "QSA soma 99,99% | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B16",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B16-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PJ_3",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "QSA soma exatamente 100% | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B17",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B17-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PJ_3",
+                  "tipo": "PJ",
+                  "percentual": "100.01"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "QSA soma 100,01% | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B18",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B18-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PJ_3",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_qsa",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Sócio PJ controladora | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B19",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B19-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_socio_major",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "regra_tecnica": null,
+          "objetivo": "PF duplicada no QSA | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B20",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_4",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B20-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PJ_4",
+                  "tipo": "PJ",
+                  "percentual": "100.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_unificacao",
+          "objetivo": "Controle indireto PJ-PJ; sem PF comum demonstrada | Confirmar a condição na fonte disponível. | Secundário(s) inferido(s) dos vínculos ativos; confirmar no pedido.",
+          "pendencias": [
+            "Confirmar GE secundário inferido a partir dos vínculos."
+          ],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B21",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B21-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_em_outro_grupo",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "CNPJ já está em GE_2 | Confirmar a condição na fonte disponível. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B22",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B22-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cpf_em_outro_grupo",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "PF já está no próprio GE | Confirmar a condição na fonte disponível. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B23",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 6
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B23-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 6,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_2",
+              "socios": [
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_socios_sao_pf",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "PF em Gerencial apesar do controle | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B24",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-B24-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": null,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PF_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": "valida_composicao_formalizacao",
+          "objetivo": "Formalização sem PJ | Confirmar a condição na fonte disponível. | Tipo de GE não definido no catálogo; preencher antes de executar. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [
+            "Definir tipo de GE antes do envio."
+          ],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B25",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-B25-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": null,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": "valida_composicao_formalizacao",
+          "objetivo": "Formalização sem PF | Confirmar a condição na fonte disponível. | Tipo de GE não definido no catálogo; preencher antes de executar. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [
+            "Definir tipo de GE antes do envio."
+          ],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B26",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [],
+      "etapas": [
+        {
+          "etapa": "E2E-B26-01",
+          "passo": 1,
+          "acao": "Formalização",
+          "codigo_acao": 1,
+          "tipo_ge_codigo": null,
+          "grupo_alvo": null,
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1",
+            "PF_2",
+            "PF_3"
+          ],
+          "quantidade_componentes": 4,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [
+            {
+              "titular": "PJ_1",
+              "socios": [
+                {
+                  "papel": "PF_1",
+                  "tipo": "PF",
+                  "percentual": "50.00"
+                },
+                {
+                  "papel": "PF_2",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                },
+                {
+                  "papel": "PF_3",
+                  "tipo": "PF",
+                  "percentual": "25.00"
+                }
+              ]
+            }
+          ],
+          "vinculos_iniciais": null,
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_formalizacao",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": "valida_composicao_formalizacao",
+          "objetivo": "Formalização com três PFs | Confirmar a condição na fonte disponível. | Tipo de GE não definido no catálogo; preencher antes de executar.",
+          "pendencias": [
+            "Definir tipo de GE antes do envio."
+          ],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B27",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B27-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "EXIGIR_ATIVA",
+              "flag_esperada": true
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_responsabilidade",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Contrato aberto bloqueia exclusão | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B28",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B28-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_responsabilidade",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Ausência de contrato permite excluir PJ BAIXADA | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B29",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B29-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "ULTIMA_VERSAO_D",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_responsabilidade",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "Operação encerrada não representa responsabilidade ativa | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B30",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B30-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "INDEFINIDO",
+              "flag_esperada": null
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_responsabilidade",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "regra_tecnica": null,
+          "objetivo": "Última versão de contrato excluída | Confirmar a condição na fonte disponível.",
+          "pendencias": [
+            "Flag nula não é produzida por isNotNull(); revisar cenário e regra vigente."
+          ],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B31",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B31-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "ATIVA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "SEM_REGISTRO",
+              "flag_esperada": false
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": false
+            }
+          ],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_baixado",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": null,
+          "objetivo": "PJ ATIVA sem ação 2 | Confirmar a condição na fonte disponível.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B32",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B32-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "ATIVA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "EXIGIR_ATIVA",
+              "flag_esperada": true
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [
+            {
+              "papel": "PJ_1",
+              "inclusao": true
+            }
+          ],
+          "resultado_esperado": "APROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "flag_troca_componente",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "regra_tecnica": "flag_troca_componente",
+          "objetivo": "Exclusão + Inclusão do mesmo componente | Confirmar a condição na fonte disponível. | Obrigatório: ação 2 do mesmo documento na mesma solicitação. GE destino não definido no catálogo.",
+          "pendencias": [
+            "Confirmar regra de troca e GE destino da Inclusão no mesmo pedido."
+          ],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B33",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B33-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 5,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "quantidade_componentes": 3,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_3",
+            "PF_2"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_grupo_economico",
+          "fundamento": "REGRA_DO_CODIGO_RECUPERADO",
+          "regra_tecnica": "valida_composicao_grupo_economico",
+          "objetivo": "Primário Isolado 1 PJ com composição exigida >=2 | Confirmar a condição na fonte disponível. | Manter dados-base, salvo estado do passo anterior. | Secundário(s) inferido(s) dos vínculos ativos; confirmar no pedido.",
+          "pendencias": [
+            "Confirmar GE secundário inferido a partir dos vínculos."
+          ],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B34",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_2",
+          "tipo": "PF"
+        },
+        {
+          "papel": "PJ_4",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_5",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_3",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        },
+        {
+          "papel": "GE_2",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 5
+        },
+        {
+          "papel": "GE_3",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 6
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B34-01",
+          "passo": 1,
+          "acao": "Unificação",
+          "codigo_acao": 4,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [
+            "GE_2",
+            "GE_3"
+          ],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PF_1",
+            "PJ_2",
+            "PJ_3",
+            "PF_2"
+          ],
+          "quantidade_componentes": 5,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_4",
+            "PJ_5",
+            "PF_3"
+          ],
+          "vinculos_secundarios_iniciais": [
+            "PJ_1",
+            "PF_1"
+          ],
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_composicao_unificacao",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": "valida_composicao_unificacao",
+          "objetivo": "Unificação de três GEs, migração e parcialidade | Confirmar a condição na fonte disponível. | Manter dados-base, salvo estado do passo anterior. | Secundário(s) inferido(s) dos vínculos ativos; confirmar no pedido.",
+          "pendencias": [
+            "Confirmar GEs secundários inferidos a partir dos vínculos."
+          ],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B35",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_3",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B35-01",
+          "passo": 1,
+          "acao": "Inclusão",
+          "codigo_acao": 2,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1",
+            "PJ_1"
+          ],
+          "quantidade_componentes": 2,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [],
+          "condicoes_responsabilidade": [],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_2",
+            "PJ_3",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "ORACULO_DEDUPLICACAO_SOLICITACAO",
+          "fundamento": "HIPOTESE_FUNCIONAL_A_HOMOLOGAR",
+          "regra_tecnica": null,
+          "objetivo": "Mesmo documento repetido em um lote | Confirmar a condição na fonte disponível. | Manter dados-base, salvo estado do passo anterior.",
+          "pendencias": [],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    },
+    {
+      "cenario": "B36",
+      "categoria": "Limite",
+      "papeis": [
+        {
+          "papel": "PJ_1",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PJ_2",
+          "tipo": "PJ"
+        },
+        {
+          "papel": "PF_1",
+          "tipo": "PF"
+        }
+      ],
+      "grupos": [
+        {
+          "papel": "GE_1",
+          "condicao": "RESOLVER_ESTADO_CONFORME_CENARIO",
+          "tipo_referencia_historico": 1
+        }
+      ],
+      "etapas": [
+        {
+          "etapa": "E2E-B36-01",
+          "passo": 1,
+          "acao": "Exclusão",
+          "codigo_acao": 3,
+          "tipo_ge_codigo": 1,
+          "grupo_alvo": "GE_1",
+          "grupos_secundarios": [],
+          "grupo_dinamico": null,
+          "participantes": [
+            "PJ_1"
+          ],
+          "quantidade_componentes": 1,
+          "cadastro_padrao": null,
+          "condicoes_cadastrais": [
+            {
+              "papel": "PJ_1",
+              "campo_origem": "rsit_docto_recta",
+              "valor_requerido": "BAIXADA"
+            }
+          ],
+          "condicoes_responsabilidade": [
+            {
+              "papel": "PJ_1",
+              "condicao": "VENCIMENTO_A_CONFIRMAR",
+              "data_referencia": "2026-11-19"
+            }
+          ],
+          "qsa": [],
+          "vinculos_iniciais": [
+            "PJ_1",
+            "PJ_2",
+            "PF_1"
+          ],
+          "vinculos_secundarios_iniciais": null,
+          "condicoes_vinculos": [],
+          "acoes_mesmo_pedido": [],
+          "resultado_esperado": "REPROVADO",
+          "oraculo_concorrencia": null,
+          "regra": "valida_cnpj_responsabilidade",
+          "fundamento": "CRITERIO_FUNCIONAL_PROPOSTO",
+          "regra_tecnica": null,
+          "objetivo": "Contrato vence no instante de execução | Confirmar a condição na fonte disponível.",
+          "pendencias": [
+            "Preparação recuperada não filtra vencimento; confirmar contrato e oráculo antes de alterar."
+          ],
+          "avisos": [],
+          "referencia_cenario": null,
+          "preservar_estado_anterior": false
+        }
+      ],
+      "status": "NOT_RUN"
+    }
+  ]
+}
